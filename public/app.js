@@ -329,9 +329,7 @@ function renderAll() {
   const dB = shortD(DATA.dates[DATE_B]);
   const depth = DATA.meta.depth || 50;
 
-  document.getElementById("th-date-a").textContent = dA;
-  document.getElementById("th-date-b").textContent = dB;
-  document.getElementById("sets-sub").textContent = `So sánh ${dA} → ${dB} · Độ biến động (Volatility) = trung bình |Δ bậc| của toàn bộ KW`;
+  document.getElementById("th-delta").textContent = `Δ ${dA}→${dB}`;
 
   // KPI Strip (chỉ số chính, không dòng phụ)
   const avgDiff = st.avgA != null && st.avgB != null ? +(st.avgB - st.avgA).toFixed(2) : null;
@@ -373,49 +371,53 @@ function renderAll() {
 function renderCompTable() {
   const dA = shortD(DATA.dates[DATE_A]);
   document.getElementById("cmp-date-b").textContent = shortD(DATA.dates[DATE_B]);
-  const dpp = (b, a) => {
+  document.getElementById("cmp-date-a").textContent = dA;
+  // Tăng giảm = chênh lệch tỉ trọng (điểm %) so với mốc A
+  const chg = (b, a) => {
     if (b == null || a == null) return "";
     const d = b - a;
-    return `<span class="${d < 0 ? "down" : d > 0 ? "up" : "flat"}" title="so với ${dA}">(${d > 0 ? "+" : ""}${d})</span>`;
+    if (d === 0) return '<span class="chg flat">0%</span>';
+    return `<span class="chg ${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"}${Math.abs(d)}%</span>`;
   };
-  const cell = (stB, stA) =>
-    stB.meas
-      ? `<div><strong>Top 3: ${stB.top3}%</strong> ${dpp(stB.top3, stA.top3)}</div>
-         <div>Top 5: ${stB.top5}% ${dpp(stB.top5, stA.top5)}</div>
-         <div>Top 10: ${stB.top10}% ${dpp(stB.top10, stA.top10)}</div>`
-      : '<span class="flat">—</span>';
-
-  const rowFor = (label, sub, kws, comps) => {
-    const crvB = domStats(kws, (k) => rankAt(k, DATE_B));
-    const crvA = domStats(kws, (k) => rankAt(k, DATE_A));
-    const cells = COMP.map((c) => {
-      if (!comps.some((x) => x.key === c.key)) return '<td class="num"><span class="flat" title="Dự án SpySERP chưa khai domain này">Chưa khai</span></td>';
-      const stB = domStats(kws, (k) => compAt(k, c.key, DATE_B));
-      const stA = domStats(kws, (k) => compAt(k, c.key, DATE_A));
-      return `<td class="num">${cell(stB, stA)}</td>`;
-    }).join("");
-    return `<tr>
-      <td>${label}<div style="font-size:11px;color:var(--text-light)">${sub}</div></td>
-      <td class="num">${fmt(kws.length)}</td>
-      <td class="num">${cell(crvB, crvA)}</td>
-      ${cells}
-    </tr>`;
-  };
+  const metrics = [["top3", "Top 3"], ["top5", "Top 5"], ["top10", "Top 10"]];
 
   const sets = ACTIVE_SET === "all" ? DATA.clusters : DATA.clusters.filter((c) => c.id === ACTIVE_SET);
   const warn = (c) =>
     [DATE_A, DATE_B]
       .map((di) => ((c.anomalies || {})[String(di)] || []).map((t) => `<div style="font-size:11px;color:#b45309">⚠ ${shortD(DATA.dates[di])}: ${esc(t)}</div>`).join(""))
       .join("");
+
   document.getElementById("tbl-comp").innerHTML = sets
-    .map((c) =>
-      rowFor(
-        `<strong class="clickable" onclick="selectSet('${c.id}')">${esc(c.label)}</strong>`,
-        `${esc(c.device || "")} · SpySERP #${c.pid} · mốc ${shortD(c.latest)}${warn(c)}`,
-        DATA.keywords.filter((k) => k.c === c.id),
-        compsOf(c.id)
-      )
-    )
+    .map((c) => {
+      const kws = DATA.keywords.filter((k) => k.c === c.id);
+      const comps = compsOf(c.id);
+      const doms = [{ key: "crv" }].concat(COMP);
+      const stats = doms.map((d) => {
+        if (d.key !== "crv" && !comps.some((x) => x.key === d.key)) return null;
+        const get = (di) => (k) => (d.key === "crv" ? rankAt(k, di) : compAt(k, d.key, di));
+        return { B: domStats(kws, get(DATE_B)), A: domStats(kws, get(DATE_A)) };
+      });
+      return metrics
+        .map(([m, lbl], mi) => {
+          const head =
+            mi === 0
+              ? `<td rowspan="3" class="grp-cell"><strong class="clickable" onclick="selectSet('${c.id}')">${esc(c.label)}</strong>
+                   <div style="font-size:11px;color:var(--text-light)">${esc(c.device || "")} · SpySERP #${c.pid}</div>${warn(c)}</td>
+                 <td rowspan="3" class="num grp-cell">${fmt(kws.length)}</td>`
+              : "";
+          const cells = stats
+            .map((st) =>
+              !st
+                ? '<td class="num"><span class="flat">Chưa khai</span></td>'
+                : !st.B.meas
+                ? '<td class="num"><span class="flat">—</span></td>'
+                : `<td class="num"><strong>${st.B[m]}%</strong> ${chg(st.B[m], st.A[m])}</td>`
+            )
+            .join("");
+          return `<tr class="${mi === 0 ? "grp-first" : ""}">${head}<td class="metric-lbl">${lbl}</td>${cells}</tr>`;
+        })
+        .join("");
+    })
     .join("");
 }
 
@@ -633,9 +635,13 @@ function renderSetsTable() {
     .join("");
 }
 
+let MOVERS = { losers: [], gainers: [] };
+const MOVER_PAGE = { losers: 1, gainers: 1 };
+const MOVER_TOTAL = 20;
+const MOVER_SIZE = 10;
+
 function renderMovers(kws) {
   const depth = DATA.meta.depth || 50;
-  const clMap = Object.fromEntries(DATA.clusters.map((c) => [c.id, c.label]));
   const items = [];
   kws.forEach((k) => {
     const a = rankAt(k, DATE_A);
@@ -643,33 +649,51 @@ function renderMovers(kws) {
     if (a == null || b == null) return;
     const va = a > depth ? depth + 1 : a;
     const vb = b > depth ? depth + 1 : b;
-    const delta = vb - va; // + = dropped, - = gained
+    const delta = vb - va; // + = tụt, - = tăng
     if (delta === 0) return;
-    const score = Math.abs(delta) * Math.log10(Math.max(50, k.v || 50));
-    items.push({ k, a, b, delta, score });
+    items.push({ k, a, b, delta });
   });
+  // Lấy 20 KW volume cao nhất mỗi chiều
+  const byVol = (x, y) => (y.k.v || 0) - (x.k.v || 0) || Math.abs(y.delta) - Math.abs(x.delta);
+  MOVERS = {
+    losers: items.filter((x) => x.delta > 0).sort(byVol).slice(0, MOVER_TOTAL),
+    gainers: items.filter((x) => x.delta < 0).sort(byVol).slice(0, MOVER_TOTAL),
+  };
+  MOVER_PAGE.losers = 1;
+  MOVER_PAGE.gainers = 1;
+  renderMoverList("losers");
+  renderMoverList("gainers");
+}
 
-  const losers = items.filter((x) => x.delta > 0).sort((x, y) => y.score - x.score).slice(0, 10);
-  const gainers = items.filter((x) => x.delta < 0).sort((x, y) => y.score - x.score).slice(0, 10);
+function renderMoverList(which) {
+  const depth = DATA.meta.depth || 50;
+  const clMap = Object.fromEntries(DATA.clusters.map((c) => [c.id, c.label]));
   const rTxt = (v) => (v > depth ? `>${depth}` : v);
-
-  const renderList = (arr, elId, isLoser) => {
-    document.getElementById(elId).innerHTML =
-      arr
-        .map(
-          (x) => `
+  const isLoser = which === "losers";
+  const arr = MOVERS[which];
+  const maxP = Math.max(1, Math.ceil(arr.length / MOVER_SIZE));
+  const p = Math.min(MOVER_PAGE[which], maxP);
+  const start = (p - 1) * MOVER_SIZE;
+  document.getElementById(`tbl-${which}`).innerHTML =
+    arr
+      .slice(start, start + MOVER_SIZE)
+      .map(
+        (x, i) => `
       <tr class="clickable" onclick="openDrawerByKw('${esc(x.k.c)}','${esc(x.k.k).replace(/'/g, "\\'")}')">
+        <td class="num" style="color:var(--text-light)">${start + i + 1}</td>
         <td><strong>${esc(x.k.k)}</strong></td>
         <td><span class="badge b-muted">${esc((clMap[x.k.c] || x.k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
         <td class="num">${fmt(x.k.v)}</td>
         <td class="num">${rTxt(x.a)} → <strong>${rTxt(x.b)}</strong></td>
         <td class="num"><span class="badge ${isLoser ? "b-red" : "b-green"}">${isLoser ? "▼ " + x.delta : "▲ " + Math.abs(x.delta)}</span></td>
       </tr>`
-        )
-        .join("") || '<tr><td colspan="5" style="text-align:center;color:var(--text-light)">Không có biến động</td></tr>';
-  };
-  renderList(losers, "tbl-losers", true);
-  renderList(gainers, "tbl-gainers", false);
+      )
+      .join("") || '<tr><td colspan="6" style="text-align:center;color:var(--text-light)">Không có biến động</td></tr>';
+  document.getElementById(`pg-${which}`).innerHTML =
+    arr.length > MOVER_SIZE
+      ? `<div>${start + 1}–${Math.min(start + MOVER_SIZE, arr.length)} / ${arr.length}</div>
+         <div style="display:flex;gap:6px">${Array.from({ length: maxP }, (_, i) => `<button class="btn btn-sm ${i + 1 === p ? "btn-primary" : "btn-surface"}" onclick="MOVER_PAGE.${which}=${i + 1};renderMoverList('${which}')">${i + 1}</button>`).join("")}</div>`
+      : "";
 }
 
 function setChip(c) {
@@ -709,6 +733,17 @@ function renderKwTable() {
   const clMap = Object.fromEntries(DATA.clusters.map((c) => [c.id, c.label]));
   const q = (document.getElementById("f-q").value || "").trim().toLowerCase();
   const sort = document.getElementById("f-sort").value;
+
+  // 3 mốc gần nhất (tính tới mốc B) của bộ đang xem
+  const KW_COLS = getAvailableDates(ACTIVE_SET).filter((di) => di <= DATE_B).slice(-3);
+  KW_COLS.forEach((di, i) => {
+    const th = document.getElementById(`th-d${i}`);
+    if (th) th.textContent = shortD(DATA.dates[di]) + (isAnomalous(ACTIVE_SET, di) ? " ⚠" : "");
+  });
+  for (let i = KW_COLS.length; i < 3; i++) {
+    const th = document.getElementById(`th-d${i}`);
+    if (th) th.textContent = "—";
+  }
 
   const base = ACTIVE_SET === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === ACTIVE_SET);
   CURRENT_ROWS = base
@@ -774,8 +809,7 @@ function renderKwTable() {
         <td><strong>${esc(k.k)}</strong><div style="font-size:11px;color:var(--text-light)">${esc([k.i, k.l].filter(Boolean).join(" · "))}</div></td>
         <td><span class="badge b-blue">${esc((clMap[k.c] || k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
         <td class="num">${fmt(k.v)}</td>
-        <td class="num">${rTxt(a)}</td>
-        <td class="num">${rTxt(b)}</td>
+        ${[0, 1, 2].map((i) => `<td class="num">${KW_COLS[i] == null ? "—" : rTxt(rankAt(k, KW_COLS[i], false))}</td>`).join("")}
         <td class="num">${dBadge}</td>
         <td>${miniSparkline(k)}</td>
         ${compCells}

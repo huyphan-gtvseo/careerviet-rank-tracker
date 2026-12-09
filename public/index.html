@@ -63,8 +63,7 @@
     <div class="card">
       <div class="card-hdr">
         <div>
-          <h2 class="card-title">CareerViet vs Đối thủ theo từng bộ (mốc <span id="cmp-date-b">—</span>)</h2>
-          <div class="card-sub" id="cmp-sub">Cùng lần quét SpySERP, cùng thiết bị với CRV · % Top 3 / Top 5 / Top 10 tính trên số KW có số, làm tròn số nguyên · Số trong ngoặc = chênh lệch điểm % so với mốc A · ⚠ = mốc có domain tụt Top 50 bất thường (kiểm lại trên SpySERP trước khi kết luận)</div>
+          <h2 class="card-title">CareerViet vs Đối thủ theo từng bộ: <span id="cmp-date-b">—</span> so với <span id="cmp-date-a">—</span></h2>
         </div>
       </div>
       <div class="table-wrap">
@@ -73,6 +72,7 @@
             <tr>
               <th>Bộ Keywords</th>
               <th class="num">Số KW</th>
+              <th>Chỉ số</th>
               <th class="num"><i class="ldot" style="background:#1d4ed8;display:inline-block;margin-right:5px"></i>CareerViet</th>
               <th class="num"><i class="ldot" style="background:#16a34a;display:inline-block;margin-right:5px"></i>TopCV</th>
               <th class="num"><i class="ldot" style="background:#7c3aed;display:inline-block;margin-right:5px"></i>VietnamWorks</th>
@@ -90,7 +90,6 @@
         <div class="card-hdr">
           <div>
             <h2 class="card-title" id="trend-title">Biến động Thứ hạng theo Thời gian</h2>
-            <div class="card-sub">Mỗi brand 1 màu · Đường dọc vàng = mốc Golive / Deploy</div>
           </div>
           <div class="seg-tabs">
             <button class="seg-tab active" data-tmetric="avg" onclick="setTrendMetric('avg')">Avg Pos</button>
@@ -107,7 +106,6 @@
         <div class="card-hdr">
           <div>
             <h2 class="card-title">Phân bổ vị trí theo domain (mốc <span id="dist-date">—</span>)</h2>
-            <div class="card-sub">Số KW theo vùng hạng ở mốc B, cùng bộ keyword đang lọc · Vị trí TB tính trên KW trong Top 50</div>
           </div>
         </div>
         <div id="chart-dist"></div>
@@ -119,7 +117,6 @@
       <div class="card-hdr">
         <div>
           <h2 class="card-title">Tổng quan Biến động 8 Bộ Keywords (Bấm tên bộ để lọc nhanh)</h2>
-          <div class="card-sub" id="sets-sub">So sánh giữa 2 mốc đã chọn — hiển thị Độ biến động (Volatility = TB |Δ bậc|), Tăng/Giảm & Sai URL</div>
         </div>
       </div>
       <div class="table-wrap">
@@ -149,31 +146,31 @@
       <div class="card">
         <div class="card-hdr">
           <div>
-            <h2 class="card-title" style="color:var(--red)">🔻 Top 10 Từ khóa Tụt mạnh nhất (Volume × Δ)</h2>
-            <div class="card-sub">Ưu tiên soi nguyên nhân tụt hạng trong kỳ so sánh</div>
+            <h2 class="card-title" style="color:var(--red)">🔻 Top 20 từ khóa tụt hạng (volume cao nhất)</h2>
           </div>
         </div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Từ khóa</th><th>Bộ</th><th class="num">Vol</th><th class="num">A → B</th><th class="num">Δ</th></tr></thead>
+            <thead><tr><th class="num">#</th><th>Từ khóa</th><th>Bộ</th><th class="num">Vol</th><th class="num">A → B</th><th class="num">Δ</th></tr></thead>
             <tbody id="tbl-losers"></tbody>
           </table>
         </div>
+        <div class="pagination" id="pg-losers"></div>
       </div>
 
       <div class="card">
         <div class="card-hdr">
           <div>
-            <h2 class="card-title" style="color:var(--green)">🔺 Top 10 Từ khóa Tăng mạnh nhất (Volume × Δ)</h2>
-            <div class="card-sub">Ghi nhận các từ khóa đang hồi phục / bứt phá</div>
+            <h2 class="card-title" style="color:var(--green)">🔺 Top 20 từ khóa tăng hạng (volume cao nhất)</h2>
           </div>
         </div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Từ khóa</th><th>Bộ</th><th class="num">Vol</th><th class="num">A → B</th><th class="num">Δ</th></tr></thead>
+            <thead><tr><th class="num">#</th><th>Từ khóa</th><th>Bộ</th><th class="num">Vol</th><th class="num">A → B</th><th class="num">Δ</th></tr></thead>
             <tbody id="tbl-gainers"></tbody>
           </table>
         </div>
+        <div class="pagination" id="pg-gainers"></div>
       </div>
     </div>
 
@@ -182,7 +179,6 @@
       <div class="card-hdr">
         <div>
           <h2 class="card-title">Bảng Chi tiết Biến động Từ khóa (Bấm dòng để mở lịch sử đầy đủ)</h2>
-          <div class="card-sub">Kèm biểu đồ sparkline ngay trên từng từ khóa & cờ Sai URL nhận diện</div>
         </div>
       </div>
 
@@ -216,9 +212,10 @@
               <th>Từ khóa</th>
               <th>Bộ</th>
               <th class="num">Volume</th>
-              <th class="num" id="th-date-a">Mốc A</th>
-              <th class="num" id="th-date-b">Mốc B</th>
-              <th class="num">Δ Bậc</th>
+              <th class="num" id="th-d0">—</th>
+              <th class="num" id="th-d1">—</th>
+              <th class="num" id="th-d2">—</th>
+              <th class="num" id="th-delta">Δ</th>
               <th>Biến động (Sparkline)</th>
               <th class="num">TopCV</th>
               <th class="num">VNW</th>
