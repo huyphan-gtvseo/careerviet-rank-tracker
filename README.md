@@ -1,0 +1,39 @@
+# CareerViet vs Đối thủ — SpySERP Rank Monitor
+
+Dashboard tĩnh theo dõi ranking 8 bộ keyword CareerViet và 3 đối thủ (TopCV, VietnamWorks, Vieclam24h), lấy thẳng từ SpySERP API, host trên GitHub Pages. Giao diện dựa theo `vuphong-ai/careerviet-rank-tracker`, có thêm phần so sánh đối thủ.
+
+## Data lấy từ đâu
+
+- `build_hosted_data.py` gọi SpySERP API (`projects`, `projectData`, `projectSchedules`, `statistic`) và ghi `public/data/rankings.json`.
+- Mỗi bộ là 1 dự án SpySERP. Đối thủ là domain khai trong dự án đó. Dự án nào chưa khai domain thì dashboard hiện «Chưa khai».
+- Vị trí đối thủ lấy cùng lượt quét và cùng search engine với CRV ở từng mốc. Riêng 1.3 và 1.4 đo trên Google desktop, các bộ còn lại đo trên mobile.
+- Độ sâu theo dõi là Top 50. Vị trí ngoài Top 50 ghi là 101.
+- ⚠ = mốc có domain mà tỉ lệ KW trong Top 50 thấp hơn trung vị của bộ từ 15 điểm % trở lên. Dashboard không tự kết luận đây là lỗi quét. Nút «Tuần gần nhất» bỏ qua mốc có từ 2 domain trở lên cùng bị cảnh báo.
+
+| Bộ | SpySERP project | Thiết bị | Đối thủ đã khai |
+|---|---|---|---|
+| 1.1 Job × Hub | 255675 | Mobile | TopCV, VNW, VL24h |
+| 1.2 Job × Title / Ngành | 255674 | Mobile | TopCV, VNW, VL24h |
+| 1.3 Job × Location | 255658 | Desktop | TopCV, VNW, VL24h |
+| 1.4 Job × Title × Location | 255663 | Desktop | TopCV, VNW, VL24h |
+| 1.5 Job × Company | 255671 | Mobile | TopCV, VNW, VL24h |
+| 1.6 Job × Work mode | 255673 | Mobile | TopCV, VL24h |
+| 2. Blog | 248493 | Mobile | TopCV |
+| 3. Tool / Tạo CV | 253381 | Mobile | TopCV, VNW, VL24h |
+
+## Tự cập nhật
+
+Workflow `.github/workflows/sync-rankings.yml` chạy lúc 08:30 và 14:30 (giờ Việt Nam), sau lượt quét tự động 07:00 của SpySERP. Workflow kéo data mới, commit `public/data/`, rồi deploy lên Pages. Muốn chạy ngay thì vào tab Actions, chọn workflow này và bấm Run workflow.
+
+Token SpySERP nằm trong secret `SPYSERP_API_KEY` của repo. Không ghi token vào code.
+
+## Chạy trên máy
+
+```bash
+export SPYSERP_API_KEY=...        # PowerShell: $env:SPYSERP_API_KEY="..."
+pip install -r requirements.txt
+python build_hosted_data.py
+python -m http.server 8780 --directory public
+```
+
+`metadata_seed.json` chứa Volume, URL Target, Ngành, Khu vực, xuất từ bộ keyword trên Google Sheet. Keyword mới chưa có trong file này sẽ hiện Volume 0.
