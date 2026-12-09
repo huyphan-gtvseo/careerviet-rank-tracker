@@ -60,6 +60,9 @@ function isAnomalous(setId, di) {
   return DATA.clusters.filter((c) => setAnomalous(c, di)).length >= 3; // tất cả bộ: từ 3 bộ trở lên
 }
 
+// Tên bộ, ghi thêm (Desktop) cho bộ không đo trên mobile
+const setLabel = (c) => c.label + (c.device === "Desktop" ? " (Desktop)" : "");
+
 function compsOf(setId) {
   const cls = setId === "all" ? DATA.clusters : DATA.clusters.filter((c) => c.id === setId);
   const keys = new Set();
@@ -272,7 +275,7 @@ function evalSetStats(kws, diA, diB) {
   const depth = DATA.meta.depth || 50;
   let sumA = 0, cntA = 0, sumB = 0, cntB = 0;
   let t3A = 0, t3B = 0, t10A = 0, t10B = 0, t20B = 0, t50B = 0, outA = 0, outB = 0;
-  let up = 0, down = 0, dropT3 = 0, dropT10 = 0, dropOut = 0, wrong = 0;
+  let up = 0, down = 0, dropT3 = 0, enterT3 = 0, dropT10 = 0, dropOut = 0, wrong = 0;
   let absDeltaSum = 0, absDeltaCnt = 0;
 
   kws.forEach((k) => {
@@ -306,6 +309,7 @@ function evalSetStats(kws, diA, diB) {
       if (d < 0) up++;
       else if (d > 0) down++;
       if (a <= 3 && b > 3) dropT3++;
+      if (a > 3 && b <= 3) enterT3++;
       if (a <= 10 && b > 10) dropT10++;
       if (a <= depth && b > depth) dropOut++;
     }
@@ -317,7 +321,7 @@ function evalSetStats(kws, diA, diB) {
     avgA: cntA ? +(sumA / cntA).toFixed(2) : null,
     avgB: cntB ? +(sumB / cntB).toFixed(2) : null,
     t3A, t3B, t10A, t10B: t10TotalB, t4_10B: t10B, t20B, t50B, outA, outB,
-    up, down, dropT3, dropT10, dropOut, wrong,
+    up, down, dropT3, enterT3, dropT10, dropOut, wrong,
     volIndex: absDeltaCnt ? +(absDeltaSum / absDeltaCnt).toFixed(2) : 0,
   };
 }
@@ -331,29 +335,29 @@ function renderAll() {
 
   document.getElementById("th-delta").textContent = `Δ ${dA}→${dB}`;
 
-  // KPI Strip (chỉ số chính, không dòng phụ)
+  // KPI Strip: Tổng KW · Top 3 / tổng · Biến động Top 3 · Vị trí TB · Sai URL
   const avgDiff = st.avgA != null && st.avgB != null ? +(st.avgB - st.avgA).toFixed(2) : null;
   const avgBadge = avgDiff == null ? "" : `<span class="badge ${avgDiff > 0 ? "b-red" : avgDiff < 0 ? "b-green" : "b-muted"}">${avgDiff > 0 ? "▼ +" : avgDiff < 0 ? "▲ " : ""}${avgDiff}</span>`;
   const t3Pct = pctInt(st.t3B, st.n) ?? 0;
-  const t10Pct = pctInt(st.t10B, st.n) ?? 0;
   const wrongPct = pctInt(st.wrong, st.n) ?? 0;
+  const t3Net = st.t3B - st.t3A;
 
   document.getElementById("kpi-strip").innerHTML = `
     <div class="kpi">
-      <div class="kpi-lbl">Avg Position (${dB})</div>
+      <div class="kpi-lbl">Tổng keyword</div>
+      <div class="kpi-val">${fmt(st.n)}</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">Top 3 / Tổng keyword (${dB})</div>
+      <div class="kpi-val">${fmt(st.t3B)} <span style="font-size:15px;color:var(--text-light)">/ ${fmt(st.n)}</span> <span class="badge b-green">${t3Pct}%</span></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">Biến động Top 3 (${dA} → ${dB})</div>
+      <div class="kpi-val"><span class="${t3Net > 0 ? "up" : t3Net < 0 ? "down" : ""}">${t3Net > 0 ? "+" : ""}${fmt(t3Net)}</span> <span class="badge b-muted" title="Số KW vào Top 3 / rớt khỏi Top 3"><span class="up">↑${fmt(st.enterT3)}</span>&nbsp;<span class="down">↓${fmt(st.dropT3)}</span></span></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-lbl">Vị trí trung bình (${dB})</div>
       <div class="kpi-val">${st.avgB ?? "—"} ${avgBadge}</div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-lbl">Top 3 / Top 10 (${dB})</div>
-      <div class="kpi-val">${t3Pct}% <span style="font-size:15px;color:var(--text-light)">/</span> ${t10Pct}%</div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-lbl">Biến động Tăng / Giảm</div>
-      <div class="kpi-val"><span class="up">↑${fmt(st.up)}</span> <span style="font-size:15px;color:var(--text-light)">/</span> <span class="down">↓${fmt(st.down)}</span></div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-lbl">Volatility</div>
-      <div class="kpi-val">${st.volIndex} <span class="badge ${st.volIndex >= 4 ? "b-red" : st.volIndex >= 2 ? "b-amber" : "b-green"}">${st.volIndex >= 4 ? "Rung lắc mạnh" : st.volIndex >= 2 ? "Biến động vừa" : "Ổn định"}</span></div>
     </div>
     <div class="kpi">
       <div class="kpi-lbl">Sai URL / Cannibalization</div>
@@ -401,8 +405,7 @@ function renderCompTable() {
         .map(([m, lbl], mi) => {
           const head =
             mi === 0
-              ? `<td rowspan="3" class="grp-cell"><strong class="clickable" onclick="selectSet('${c.id}')">${esc(c.label)}</strong>
-                   <div style="font-size:11px;color:var(--text-light)">${esc(c.device || "")} · SpySERP #${c.pid}</div>${warn(c)}</td>
+              ? `<td rowspan="3" class="grp-cell"><strong class="clickable" onclick="selectSet('${c.id}')">${esc(setLabel(c))}</strong></td>
                  <td rowspan="3" class="num grp-cell">${fmt(kws.length)}</td>`
               : "";
           const cells = stats
@@ -619,7 +622,7 @@ function renderSetsTable() {
         : `<span style="font-size:11.5px;color:var(--text-light)">${esc(c.next_check || "—")}</span>`;
       return `
       <tr class="clickable" onclick="selectSet('${c.id}')">
-        <td><strong>${esc(c.label)}</strong><div style="font-size:11px;color:var(--text-light)">SpySERP #${c.pid} · ${esc(c.group)} · ${esc(c.device || "")}</div></td>
+        <td><strong>${esc(setLabel(c))}</strong></td>
         <td><strong>${shortD(c.latest)}</strong></td>
         <td class="num">${fmt(c.kw_count)}</td>
         <td class="num">${st.avgA ?? "—"} → <strong>${st.avgB ?? "—"}</strong> ${avgD != null ? `<span class="${avgD > 0 ? "down" : avgD < 0 ? "up" : "flat"}">(${avgD > 0 ? "+" : ""}${avgD})</span>` : ""}</td>

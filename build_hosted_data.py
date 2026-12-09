@@ -341,6 +341,25 @@ def pull_project(client: SpySerpClient, cfg: dict[str, Any], proj_meta: dict[str
             for iso, v in ser.items():
                 if v <= med - 0.15:
                     anomalies.setdefault(iso, []).append(f"{LBL[dk]} {round(v * 100)}% KW trong Top 50 (trung vị {round(med * 100)}%)")
+        # Tỉ lệ Top 3 sụt >= 30 điểm % so với trung vị (vd 1.3 ngày 03/12: TopCV vẫn trong Top 50 nhưng rơi khỏi Top 3 hàng loạt)
+        top3: dict[str, dict[str, float]] = {"crv": {}}
+        for iso in dates:
+            meas = [rec["hist"][iso] for rec in keywords.values() if iso in rec["hist"]]
+            if meas:
+                top3["crv"][iso] = sum(1 for v in meas if v <= 3) / len(meas)
+        for ck in comp_keys:
+            top3[ck] = {}
+            for iso in dates:
+                meas = [c[ck][iso] for c in competitors.values() if ck in c and iso in c[ck]]
+                if meas:
+                    top3[ck][iso] = sum(1 for v in meas if v <= 3) / len(meas)
+        for dk, ser in top3.items():
+            if len(ser) < 4:
+                continue
+            med = statistics.median(ser.values())
+            for iso, v in ser.items():
+                if v <= med - 0.30 and not any(t.startswith(LBL[dk] + " ") for t in anomalies.get(iso, [])):
+                    anomalies.setdefault(iso, []).append(f"{LBL[dk]} Top 3 còn {round(v * 100)}% (trung vị {round(med * 100)}%)")
 
     return {
         "id": cfg["id"],
