@@ -309,3 +309,8 @@ tbody tr.clickable { cursor: pointer; }
   .input { min-width: 0; width: 100%; }
   .card-hdr > div { min-width: 0; }
 }
+
+/* Bảng phân bổ vị trí theo domain: gọn để đủ 8 cột trong thẻ hẹp */
+.grid-charts { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+@media (max-width: 1024px) { .grid-charts { grid-template-columns: 1fr; } }
+.tbl-compact th, .tbl-compact td { padding: 8px 7px; font-size: 12.5px; white-space: nowrap; }

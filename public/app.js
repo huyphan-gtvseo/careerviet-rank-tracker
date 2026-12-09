@@ -19,12 +19,15 @@ const esc = (s) =>
 const shortD = (iso) => (iso && iso.length >= 10 ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : "—");
 const shortUrl = (u) => (u ? u.replace(/^https?:\/\/(www\.)?careerviet\.vn/i, "") : "—");
 
+// Màu cố định theo brand, dùng chung cho mọi bảng / biểu đồ
 const COMP = [
-  { key: "topcv", label: "TopCV", color: "#7c3aed" },
-  { key: "vnw", label: "VietnamWorks", short: "VNW", color: "#0891b2" },
+  { key: "topcv", label: "TopCV", color: "#16a34a" },
+  { key: "vnw", label: "VietnamWorks", short: "VNW", color: "#7c3aed" },
   { key: "vl24h", label: "Vieclam24h", short: "VL24h", color: "#ea580c" },
 ];
 const CRV_COLOR = "#1d4ed8";
+const pctInt = (part, total) => (total ? Math.round((part / total) * 100) : null);
+const brandDot = (color) => `<i class="ldot" style="background:${color};display:inline-block;margin-right:5px"></i>`;
 
 // Vị trí đối thủ ở mốc di (lấy mốc gần nhất trước đó nếu bộ không quét đúng ngày)
 function compAt(kw, ck, di, allowFallback = true) {
@@ -67,7 +70,7 @@ function compsOf(setId) {
 // Chỉ số 1 domain trên tập KW: getter(k) trả vị trí (101 = ngoài Top 50)
 function domStats(kws, getter) {
   const depth = DATA.meta.depth || 50;
-  let meas = 0, t3 = 0, t10 = 0, sum = 0, cnt = 0, out = 0;
+  let meas = 0, t3 = 0, t5 = 0, t10 = 0, sum = 0, cnt = 0, out = 0, b11 = 0;
   kws.forEach((k) => {
     const v = getter(k);
     if (v == null) return;
@@ -75,13 +78,16 @@ function domStats(kws, getter) {
     if (v > depth) { out++; return; }
     sum += v; cnt++;
     if (v <= 3) t3++;
+    if (v <= 5) t5++;
     if (v <= 10) t10++;
+    else b11++;
   });
   return {
-    meas, out,
+    meas, out, t3, t5, t10, b11,
     avg: cnt ? +(sum / cnt).toFixed(1) : null,
-    top3: meas ? +((t3 / meas) * 100).toFixed(1) : null,
-    top10: meas ? +((t10 / meas) * 100).toFixed(1) : null,
+    top3: pctInt(t3, meas),
+    top5: pctInt(t5, meas),
+    top10: pctInt(t10, meas),
   };
 }
 
@@ -327,54 +333,33 @@ function renderAll() {
   document.getElementById("th-date-b").textContent = dB;
   document.getElementById("sets-sub").textContent = `So sánh ${dA} → ${dB} · Độ biến động (Volatility) = trung bình |Δ bậc| của toàn bộ KW`;
 
-  // KPI Strip
+  // KPI Strip (chỉ số chính, không dòng phụ)
   const avgDiff = st.avgA != null && st.avgB != null ? +(st.avgB - st.avgA).toFixed(2) : null;
   const avgBadge = avgDiff == null ? "" : `<span class="badge ${avgDiff > 0 ? "b-red" : avgDiff < 0 ? "b-green" : "b-muted"}">${avgDiff > 0 ? "▼ +" : avgDiff < 0 ? "▲ " : ""}${avgDiff}</span>`;
-  const t10Pct = st.n ? ((st.t10B / st.n) * 100).toFixed(1) : 0;
-  const t10Diff = st.t10B - st.t10A;
-  const t3Pct = st.n ? ((st.t3B / st.n) * 100).toFixed(1) : 0;
-  const t3Diff = st.t3B - st.t3A;
-  const outDiff = st.outB - st.outA;
-  const wrongPct = st.n ? ((st.wrong / st.n) * 100).toFixed(1) : 0;
-
-  const p1 = (st.t3B / Math.max(1, st.n)) * 100;
-  const p2 = (st.t4_10B / Math.max(1, st.n)) * 100;
-  const p3 = (st.t20B / Math.max(1, st.n)) * 100;
-  const p4 = (st.t50B / Math.max(1, st.n)) * 100;
-  const p5 = (st.outB / Math.max(1, st.n)) * 100;
+  const t3Pct = pctInt(st.t3B, st.n) ?? 0;
+  const t10Pct = pctInt(st.t10B, st.n) ?? 0;
+  const wrongPct = pctInt(st.wrong, st.n) ?? 0;
 
   document.getElementById("kpi-strip").innerHTML = `
     <div class="kpi">
       <div class="kpi-lbl">Avg Position (${dB})</div>
       <div class="kpi-val">${st.avgB ?? "—"} ${avgBadge}</div>
-      <div class="kpi-sub">Mốc ${dA}: <strong>${st.avgA ?? "—"}</strong> · ${fmt(st.n)} KW</div>
     </div>
     <div class="kpi">
-      <div class="kpi-lbl">Top 3 &amp; Top 10 (${dB})</div>
-      <div class="kpi-val">${t10Pct}% <span class="badge ${t10Diff < 0 ? "b-red" : "b-green"}">${t10Diff >= 0 ? "+" : ""}${t10Diff}</span></div>
-      <div class="kpi-sub">Top 3: <strong>${fmt(st.t3B)}</strong> (${t3Pct}%, ${t3Diff >= 0 ? "+" : ""}${t3Diff}) · Top 10: <strong>${fmt(st.t10B)}</strong></div>
-      <div class="dist-bar" title="Top 1-3 / 4-10 / 11-20 / 21-50 / >50">
-        <div class="dist-seg" style="width:${p1}%;background:#16a34a"></div>
-        <div class="dist-seg" style="width:${p2}%;background:#2563eb"></div>
-        <div class="dist-seg" style="width:${p3}%;background:#f59e0b"></div>
-        <div class="dist-seg" style="width:${p4}%;background:#f97316"></div>
-        <div class="dist-seg" style="width:${p5}%;background:#dc2626"></div>
-      </div>
+      <div class="kpi-lbl">Top 3 / Top 10 (${dB})</div>
+      <div class="kpi-val">${t3Pct}% <span style="font-size:15px;color:var(--text-light)">/</span> ${t10Pct}%</div>
     </div>
     <div class="kpi">
       <div class="kpi-lbl">Biến động Tăng / Giảm</div>
       <div class="kpi-val"><span class="up">↑${fmt(st.up)}</span> <span style="font-size:15px;color:var(--text-light)">/</span> <span class="down">↓${fmt(st.down)}</span></div>
-      <div class="kpi-sub">Rớt Top 3: <strong class="down">${st.dropT3}</strong> · Rớt Top 10: <strong class="down">${st.dropT10}</strong></div>
     </div>
     <div class="kpi">
-      <div class="kpi-lbl">Volatility &amp; Ngoài Top ${depth}</div>
+      <div class="kpi-lbl">Volatility</div>
       <div class="kpi-val">${st.volIndex} <span class="badge ${st.volIndex >= 4 ? "b-red" : st.volIndex >= 2 ? "b-amber" : "b-green"}">${st.volIndex >= 4 ? "Rung lắc mạnh" : st.volIndex >= 2 ? "Biến động vừa" : "Ổn định"}</span></div>
-      <div class="kpi-sub">Ngoài Top ${depth}: <strong>${fmt(st.outB)}</strong> (${outDiff >= 0 ? "+" : ""}${outDiff}) · Mới văng: <strong class="down">${st.dropOut}</strong></div>
     </div>
     <div class="kpi">
       <div class="kpi-lbl">Sai URL / Cannibalization</div>
       <div class="kpi-val">${fmt(st.wrong)} <span class="badge ${wrongPct >= 25 ? "b-red" : "b-amber"}">${wrongPct}%</span></div>
-      <div class="kpi-sub">URL Google đang xếp khác URL Target kế hoạch</div>
     </div>`;
 
   renderCompTable();
@@ -386,19 +371,18 @@ function renderAll() {
 }
 
 function renderCompTable() {
-  const depth = DATA.meta.depth || 50;
   const dA = shortD(DATA.dates[DATE_A]);
   document.getElementById("cmp-date-b").textContent = shortD(DATA.dates[DATE_B]);
-  const pct = (v) => (v == null ? "—" : `${v}%`);
   const dpp = (b, a) => {
     if (b == null || a == null) return "";
-    const d = +(b - a).toFixed(1);
+    const d = b - a;
     return `<span class="${d < 0 ? "down" : d > 0 ? "up" : "flat"}" title="so với ${dA}">(${d > 0 ? "+" : ""}${d})</span>`;
   };
-  const cell = (stB, stA, extra) =>
+  const cell = (stB, stA) =>
     stB.meas
-      ? `<div><strong>Top 3: ${pct(stB.top3)}</strong> ${dpp(stB.top3, stA.top3)}</div>
-         <div style="font-size:11.5px;color:var(--text-light)">Top 10: ${pct(stB.top10)} · TB ${stB.avg ?? "—"} · &gt;${depth}: ${fmt(stB.out)}</div>${extra || ""}`
+      ? `<div><strong>Top 3: ${stB.top3}%</strong> ${dpp(stB.top3, stA.top3)}</div>
+         <div>Top 5: ${stB.top5}% ${dpp(stB.top5, stA.top5)}</div>
+         <div>Top 10: ${stB.top10}% ${dpp(stB.top10, stA.top10)}</div>`
       : '<span class="flat">—</span>';
 
   const rowFor = (label, sub, kws, comps) => {
@@ -408,16 +392,7 @@ function renderCompTable() {
       if (!comps.some((x) => x.key === c.key)) return '<td class="num"><span class="flat" title="Dự án SpySERP chưa khai domain này">Chưa khai</span></td>';
       const stB = domStats(kws, (k) => compAt(k, c.key, DATE_B));
       const stA = domStats(kws, (k) => compAt(k, c.key, DATE_A));
-      let win = 0, lose = 0;
-      kws.forEach((k) => {
-        const a = rankAt(k, DATE_B), b = compAt(k, c.key, DATE_B);
-        if (a == null || b == null) return;
-        const va = Math.min(a, depth + 1), vb = Math.min(b, depth + 1);
-        if (va < vb) win++;
-        else if (va > vb) lose++;
-      });
-      const extra = `<div style="font-size:11.5px">CRV trên <strong class="up">${fmt(win)}</strong> · dưới <strong class="down">${fmt(lose)}</strong></div>`;
-      return `<td class="num">${cell(stB, stA, extra)}</td>`;
+      return `<td class="num">${cell(stB, stA)}</td>`;
     }).join("");
     return `<tr>
       <td>${label}<div style="font-size:11px;color:var(--text-light)">${sub}</div></td>
@@ -472,8 +447,8 @@ function renderTrendChart(kws) {
     pts.push({
       di, iso: DATA.dates[di], lbl: shortD(DATA.dates[di]), meas,
       avg: cnt ? +(sum / cnt).toFixed(2) : null,
-      top3: +(t3 / meas * 100).toFixed(1),
-      top10: +(t10 / meas * 100).toFixed(1),
+      top3: pctInt(t3, meas),
+      top10: pctInt(t10, meas),
       out,
     });
   });
@@ -496,7 +471,7 @@ function renderTrendChart(kws) {
         }
       });
       if (!meas) return null;
-      return { avg: cnt ? +(sum / cnt).toFixed(2) : null, top3: +((t3 / meas) * 100).toFixed(1), top10: +((t10 / meas) * 100).toFixed(1), out }[TREND_METRIC];
+      return { avg: cnt ? +(sum / cnt).toFixed(2) : null, top3: pctInt(t3, meas), top10: pctInt(t10, meas), out }[TREND_METRIC];
     }),
   }));
 
@@ -571,7 +546,7 @@ function renderTrendChart(kws) {
       const dts = s.vals
         .map((v, i) => (v == null ? "" : `<circle cx="${xOf(i)}" cy="${yOf(v)}" r="2.6" fill="${s.c.color}"><title>${s.c.label} ${pts[i].lbl}: ${v}${TREND_METRIC.startsWith("top") ? "%" : ""}</title></circle>`))
         .join("");
-      return `<polyline points="${seg.join(" ")}" fill="none" stroke="${s.c.color}" stroke-width="1.8" stroke-dasharray="5,3" stroke-linejoin="round" />${dts}`;
+      return `<polyline points="${seg.join(" ")}" fill="none" stroke="${s.c.color}" stroke-width="2.2" stroke-linejoin="round" />${dts}`;
     })
     .join("");
 
@@ -584,7 +559,7 @@ function renderTrendChart(kws) {
 
   document.getElementById("trend-legend").innerHTML =
     `<span><i class="ldot" style="background:${CRV_COLOR}"></i><strong>CareerViet</strong></span>` +
-    comps.map((c) => `<span><i class="ldot" style="background:${c.color}"></i>${c.label} (nét đứt)</span>`).join("") +
+    comps.map((c) => `<span><i class="ldot" style="background:${c.color}"></i>${c.label}</span>`).join("") +
     (DATA.milestones || [])
       .map((m) => `<span><strong style="color:#d97706">${esc(m.label)}:</strong> ${esc(m.title)}</span>`)
       .join("");
@@ -592,55 +567,42 @@ function renderTrendChart(kws) {
 
 function renderDistChart(kws) {
   const depth = DATA.meta.depth || 50;
-  const avail = getAvailableDates(ACTIVE_SET);
-  const bars = [];
-  avail.forEach((di) => {
-    let b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, meas = 0;
-    kws.forEach((k) => {
-      const v = k.h[String(di)];
-      if (v === undefined) return;
-      meas++;
-      if (v > depth) b5++;
-      else if (v <= 3) b1++;
-      else if (v <= 10) b2++;
-      else if (v <= 20) b3++;
-      else b4++;
-    });
-    if (meas < Math.max(5, kws.length * 0.45)) return;
-    bars.push({ lbl: shortD(DATA.dates[di]), b1, b2, b3, b4, b5, meas });
+  document.getElementById("dist-date").textContent = shortD(DATA.dates[DATE_B]);
+  const doms = [{ key: "crv", label: "CareerViet", color: CRV_COLOR }].concat(compsOf(ACTIVE_SET));
+  const rows = doms.map((d) => {
+    const st = domStats(kws, (k) => (d.key === "crv" ? rankAt(k, DATE_B) : compAt(k, d.key, DATE_B)));
+    return { d, st };
   });
-  const recent = bars.slice(-8);
-  const wrap = document.getElementById("chart-dist");
-  if (!recent.length) {
-    wrap.innerHTML = "";
-    return;
-  }
-  const W = 460, H = 240, pL = 16, pR = 16, pT = 16, pB = 34;
-  const iW = W - pL - pR, iH = H - pT - pB;
-  const bw = Math.min(36, iW / recent.length - 10);
-  const colors = ["#16a34a", "#2563eb", "#f59e0b", "#f97316", "#dc2626"];
-
-  const cols = recent
-    .map((b, i) => {
-      const cx = pL + ((i + 0.5) / recent.length) * iW;
-      const x = cx - bw / 2;
-      const vals = [b.b1, b.b2, b.b3, b.b4, b.b5];
-      let yCur = pT + iH;
-      const rects = vals
-        .map((v, j) => {
-          const h = (v / Math.max(1, b.meas)) * iH;
-          yCur -= h;
-          return `<rect x="${x.toFixed(1)}" y="${yCur.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(0, h).toFixed(1)}" fill="${colors[j]}"><title>${b.lbl}: ${fmt(v)} KW (${((v / b.meas) * 100).toFixed(1)}%)</title></rect>`;
-        })
-        .join("");
-      return `${rects}<text x="${cx.toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10.5" fill="var(--text-light)">${b.lbl}</text>`;
-    })
-    .join("");
-
-  wrap.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;max-height:250px">${cols}</svg>`;
+  rows.sort((a, b) => b.st.t3 - a.st.t3);
+  document.getElementById("chart-dist").innerHTML = `
+    <div class="table-wrap">
+      <table class="tbl-compact">
+        <thead><tr>
+          <th>Domain</th><th class="num">Vị trí TB</th><th class="num">Top 1–3</th><th class="num">Top 4–5</th>
+          <th class="num">Top 6–10</th><th class="num">Top 11–${depth}</th><th class="num">Ngoài ${depth}</th><th class="num">Tổng KW</th>
+        </tr></thead>
+        <tbody>${rows
+          .map(
+            ({ d, st }) => `<tr>
+          <td style="white-space:nowrap">${brandDot(d.color)}<strong>${d.label}</strong></td>
+          <td class="num">${st.avg ?? "—"}</td>
+          <td class="num"><strong>${fmt(st.t3)}</strong></td>
+          <td class="num">${fmt(st.t5 - st.t3)}</td>
+          <td class="num">${fmt(st.t10 - st.t5)}</td>
+          <td class="num">${fmt(st.b11)}</td>
+          <td class="num">${fmt(st.out)}</td>
+          <td class="num">${fmt(st.meas)}</td>
+        </tr>`
+          )
+          .join("")}</tbody>
+      </table>
+    </div>`;
 }
 
 function renderSetsTable() {
+  const card = document.getElementById("card-sets");
+  if (card) card.style.display = ACTIVE_SET === "all" ? "" : "none";
+  if (ACTIVE_SET !== "all") return;
   document.getElementById("tbl-sets").innerHTML = DATA.clusters
     .map((c) => {
       const kws = DATA.keywords.filter((k) => k.c === c.id);
@@ -882,7 +844,7 @@ function renderDrawer(k) {
               return v === undefined ? null : `${xOf(i).toFixed(1)},${yOf(v).toFixed(1)}`;
             })
             .filter(Boolean);
-          return seg.length > 1 ? `<polyline points="${seg.join(" ")}" fill="none" stroke="${c.color}" stroke-width="1.6" stroke-dasharray="5,3" />` : "";
+          return seg.length > 1 ? `<polyline points="${seg.join(" ")}" fill="none" stroke="${c.color}" stroke-width="2" />` : "";
         })
         .join("")}
       <polyline points="${pts}" fill="none" stroke="${CRV_COLOR}" stroke-width="2.4" />

@@ -64,7 +64,7 @@
       <div class="card-hdr">
         <div>
           <h2 class="card-title">CareerViet vs Đối thủ theo từng bộ (mốc <span id="cmp-date-b">—</span>)</h2>
-          <div class="card-sub" id="cmp-sub">Cùng lần quét SpySERP, cùng thiết bị với CRV · % Top 3 / Top 10 tính trên số KW có số · TB = vị trí trung bình các KW nằm trong Top 50 · Trên/Dưới = số KW CRV xếp cao hơn / thấp hơn đối thủ · ⚠ = mốc có domain tụt Top 50 bất thường (kiểm lại trên SpySERP trước khi kết luận)</div>
+          <div class="card-sub" id="cmp-sub">Cùng lần quét SpySERP, cùng thiết bị với CRV · % Top 3 / Top 5 / Top 10 tính trên số KW có số, làm tròn số nguyên · Số trong ngoặc = chênh lệch điểm % so với mốc A · ⚠ = mốc có domain tụt Top 50 bất thường (kiểm lại trên SpySERP trước khi kết luận)</div>
         </div>
       </div>
       <div class="table-wrap">
@@ -73,10 +73,10 @@
             <tr>
               <th>Bộ Keywords</th>
               <th class="num">Số KW</th>
-              <th class="num">CareerViet</th>
-              <th class="num">TopCV</th>
-              <th class="num">VietnamWorks</th>
-              <th class="num">Vieclam24h</th>
+              <th class="num"><i class="ldot" style="background:#1d4ed8;display:inline-block;margin-right:5px"></i>CareerViet</th>
+              <th class="num"><i class="ldot" style="background:#16a34a;display:inline-block;margin-right:5px"></i>TopCV</th>
+              <th class="num"><i class="ldot" style="background:#7c3aed;display:inline-block;margin-right:5px"></i>VietnamWorks</th>
+              <th class="num"><i class="ldot" style="background:#ea580c;display:inline-block;margin-right:5px"></i>Vieclam24h</th>
             </tr>
           </thead>
           <tbody id="tbl-comp"></tbody>
@@ -90,7 +90,7 @@
         <div class="card-hdr">
           <div>
             <h2 class="card-title" id="trend-title">Biến động Thứ hạng theo Thời gian</h2>
-            <div class="card-sub">Theo dõi trực tiếp chuỗi quét SpySERP · Đường nét đứt vàng = mốc Golive / Deploy</div>
+            <div class="card-sub">Mỗi brand 1 màu · Đường dọc vàng = mốc Golive / Deploy</div>
           </div>
           <div class="seg-tabs">
             <button class="seg-tab active" data-tmetric="avg" onclick="setTrendMetric('avg')">Avg Pos</button>
@@ -106,23 +106,16 @@
       <div class="card">
         <div class="card-hdr">
           <div>
-            <h2 class="card-title">Phân bổ Vùng Hạng qua các mốc đo</h2>
-            <div class="card-sub">Tỷ trọng Top 1–3 · Top 4–10 · Top 11–20 · Top 21–50 · Ngoài Top 50</div>
+            <h2 class="card-title">Phân bổ vị trí theo domain (mốc <span id="dist-date">—</span>)</h2>
+            <div class="card-sub">Số KW theo vùng hạng ở mốc B, cùng bộ keyword đang lọc · Vị trí TB tính trên KW trong Top 50</div>
           </div>
         </div>
         <div id="chart-dist"></div>
-        <div class="legend">
-          <span><i class="ldot" style="background:#16a34a"></i>Top 1–3</span>
-          <span><i class="ldot" style="background:#2563eb"></i>Top 4–10</span>
-          <span><i class="ldot" style="background:#f59e0b"></i>Top 11–20</span>
-          <span><i class="ldot" style="background:#f97316"></i>Top 21–50</span>
-          <span><i class="ldot" style="background:#dc2626"></i>Ngoài Top 50</span>
-        </div>
       </div>
     </div>
 
     <!-- 8-SET SCORECARD -->
-    <div class="card">
+    <div class="card" id="card-sets">
       <div class="card-hdr">
         <div>
           <h2 class="card-title">Tổng quan Biến động 8 Bộ Keywords (Bấm tên bộ để lọc nhanh)</h2>
