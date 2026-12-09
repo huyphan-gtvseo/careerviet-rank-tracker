@@ -847,9 +847,9 @@ function renderKwTable() {
         <td><strong>${esc(k.k)}</strong><div style="font-size:11px;color:var(--text-light)">${esc([k.i, k.l].filter(Boolean).join(" · "))}</div></td>
         <td><span class="badge b-blue">${esc((clMap[k.c] || k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
         <td class="num">${fmt(k.v)}</td>
+        <td class="num">${best ? `${rTxt(best.pos)}<div style="font-size:10.5px;color:var(--text-light)">${shortD(DATA.dates[best.di])}</div>` : '<span class="flat">—</span>'}</td>
         ${[0, 1, 2].map((i) => `<td class="num">${KW_COLS[i] == null ? "—" : rTxt(rankAt(k, KW_COLS[i], false))}</td>`).join("")}
         <td class="num">${dBadge}</td>
-        <td class="num">${best ? `${rTxt(best.pos)}<div style="font-size:10.5px;color:var(--text-light)">${shortD(DATA.dates[best.di])}</div>` : '<span class="flat">—</span>'}</td>
         <td>${miniSparkline(k)}</td>
         ${compCells}
         <td>
