@@ -49,7 +49,8 @@ COMPETITORS: dict[str, int] = {
 
 BASE_DIR = Path(__file__).resolve().parent
 PUBLIC_DATA = BASE_DIR / "public" / "data"
-CACHE_DIR = BASE_DIR / ".cache" / "spyserp"
+# Cache lượt quét đã xong (không đổi nữa) commit vào repo để GitHub Actions không phải kéo lại lịch sử
+CACHE_DIR = BASE_DIR / "spyserp-cache"
 META_SEED = BASE_DIR / "metadata_seed.json"
 
 PROJECTS: list[dict[str, Any]] = [
@@ -115,8 +116,9 @@ class SpySerpClient:
 
     def call(self, method: str, **kw) -> Any:
         last = ""
-        for i in range(5):
+        for i in range(7):
             try:
+                time.sleep(0.4)  # giãn nhịp, tránh Cloudflare 429 (error 1015)
                 r = requests.post(API_URL, json=dict(token=self.token, method=method, **kw), timeout=180)
                 self.calls += 1
                 if r.status_code == 200:
@@ -124,6 +126,9 @@ class SpySerpClient:
                 last = f"{r.status_code} {r.text[:150]}"
                 if r.status_code in (400, 401, 403, 404, 405, 422):
                     break
+                if r.status_code == 429:
+                    time.sleep(20 * (i + 1))  # 20s, 40s, 60s...
+                    continue
             except Exception as exc:
                 last = str(exc)[:150]
             time.sleep(2 + i * 3)
@@ -391,11 +396,18 @@ def main() -> None:
     client = SpySerpClient(token)
     proj_map = client.projects()
     pulled: dict[str, dict[str, Any]] = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
-        futs = {ex.submit(pull_project, client, cfg, proj_map.get(cfg["pid"], {})): cfg["id"] for cfg in PROJECTS}
-        for f in concurrent.futures.as_completed(futs):
-            cid = futs[f]
-            pulled[cid] = f.result()
+    try:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+            futs = {ex.submit(pull_project, client, cfg, proj_map.get(cfg["pid"], {})): cfg["id"] for cfg in PROJECTS}
+            for f in concurrent.futures.as_completed(futs):
+                cid = futs[f]
+                pulled[cid] = f.result()
+    except Exception as exc:
+        # Lỗi API (429, token...) thì giữ data cũ, không ghi đè, để trang vẫn deploy được
+        if (PUBLIC_DATA / "rankings.json").exists():
+            print(f"::warning::SpySERP lỗi, giữ data cũ: {str(exc)[:200]}")
+            return
+        raise
 
     # Preserve canonical cluster order & build unified date list
     clusters_meta = []
