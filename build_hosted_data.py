@@ -505,6 +505,17 @@ def main() -> None:
         "keywords": compact_kws,
     }
 
+    # Không có lượt quét mới (mọi thứ trừ meta giống bản cũ) thì giữ nguyên file, workflow không commit / deploy
+    old_path = PUBLIC_DATA / "rankings.json"
+    if old_path.exists():
+        try:
+            old = json.loads(old_path.read_text(encoding="utf-8"))
+            if {k: v for k, v in old.items() if k != "meta"} == json.loads(json.dumps({k: v for k, v in payload.items() if k != "meta"}, ensure_ascii=False)):
+                print(f"[SKIP] Không có lượt quét mới trên SpySERP · {client.calls} calls / {client.cache_hits} cache hits")
+                return
+        except Exception:
+            pass
+
     raw_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     (PUBLIC_DATA / "rankings.json").write_text(raw_json, encoding="utf-8")
     (PUBLIC_DATA / "rankings.js").write_text(f"window.__CRV_TRACKER_DATA__={raw_json};\n", encoding="utf-8")

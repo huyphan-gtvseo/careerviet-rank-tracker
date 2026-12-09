@@ -321,3 +321,5 @@ tbody tr.clickable { cursor: pointer; }
 #tbl-comp td.metric-lbl { color: var(--text-light); font-size: 12.5px; white-space: nowrap; }
 #tbl-comp td { padding-top: 7px; padding-bottom: 7px; }
 .chg { font-size: 11.5px; font-weight: 700; margin-left: 4px; }
+
+a.btn { text-decoration: none; }

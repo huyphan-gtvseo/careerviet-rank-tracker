@@ -63,6 +63,18 @@ function isAnomalous(setId, di) {
 // Tên bộ, ghi thêm (Desktop) cho bộ không đo trên mobile
 const setLabel = (c) => c.label + (c.device === "Desktop" ? " (Desktop)" : "");
 
+// Vị trí tốt nhất CRV từng đạt (trong Top 50) + ngày gần nhất đạt được
+function bestOf(kw) {
+  const depth = DATA.meta.depth || 50;
+  let best = null, di = -1;
+  Object.entries(kw.h).forEach(([i, v]) => {
+    const idx = parseInt(i, 10);
+    if (v > depth) return;
+    if (best == null || v < best || (v === best && idx > di)) { best = v; di = idx; }
+  });
+  return best == null ? null : { pos: best, di };
+}
+
 function compsOf(setId) {
   const cls = setId === "all" ? DATA.clusters : DATA.clusters.filter((c) => c.id === setId);
   const keys = new Set();
@@ -141,26 +153,46 @@ async function init() {
   renderAll();
 }
 
-async function triggerSync() {
+// Tải lại data/rankings.json (GitHub Actions kéo SpySERP mỗi giờ). manual = người bấm nút.
+async function checkUpdate(manual) {
   const btn = document.getElementById("btn-sync");
-  btn.disabled = true;
-  btn.textContent = "↻ Đang kéo SpySERP...";
+  if (manual) {
+    btn.disabled = true;
+    btn.textContent = "↻ Đang kiểm...";
+  }
   try {
-    const res = await fetch("/api/sync", { method: "POST" });
-    const body = await res.json();
-    if (!res.ok || !body.ok || !body.data) throw new Error(body.error || "Sync failed");
-    DATA = body.data;
-    setupControls();
-    presetCompare("prev", true);
-    renderAll();
-    showToast(`✓ Đã đồng bộ SpySERP (${DATA.meta.duration_sec}s · ${DATA.meta.api_calls} calls)`);
+    const res = await fetch(`data/rankings.json?ts=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const fresh = await res.json();
+    if (fresh.meta.synced_at !== DATA.meta.synced_at) {
+      const keepSet = ACTIVE_SET;
+      DATA = fresh;
+      ACTIVE_SET = DATA.clusters.some((c) => c.id === keepSet) ? keepSet : "all";
+      setupControls();
+      presetCompare("prev", true);
+      renderAll();
+      showToast(`✓ Đã có data mới, tới ngày ${shortD(latestDate())}`, 5000);
+    } else if (manual) {
+      showToast(`Chưa có lượt quét mới. Data tới ${shortD(latestDate())}, quét kế ${document.getElementById("m-next").textContent}. Cần ngay thì bấm ⚡ Kéo ngay.`, 7000);
+    }
   } catch (err) {
-    showToast("⚠ Lỗi sync: " + err.message, 5000);
+    if (manual) showToast("⚠ Không tải được data: " + err.message, 5000);
   } finally {
-    btn.disabled = false;
-    btn.textContent = "↻ Sync SpySERP Live";
+    if (manual) {
+      btn.disabled = false;
+      btn.textContent = "↻ Cập nhật";
+    }
   }
 }
+
+function latestDate() {
+  return DATA.clusters.map((c) => c.latest).filter(Boolean).sort().pop() || DATA.dates[DATA.dates.length - 1];
+}
+
+// Trang đang mở thì tự kiểm data mới 10 phút / lần
+setInterval(() => {
+  if (DATA && document.visibilityState === "visible") checkUpdate(false);
+}, 10 * 60 * 1000);
 
 function getAvailableDates(setId) {
   if (setId === "all") {
@@ -182,7 +214,8 @@ function getAvailableDates(setId) {
 
 function setupControls() {
   document.getElementById("m-depth").textContent = DATA.meta.depth || 50;
-  document.getElementById("m-synced").textContent = DATA.meta.synced_at || "—";
+  document.getElementById("m-synced").textContent = (DATA.meta.synced_at || "—").replace(" GMT+7", "");
+  document.getElementById("m-latest").textContent = shortD(latestDate());
   const running = DATA.clusters.reduce((s, c) => s + (c.running?.length || 0), 0);
   const nextC = DATA.clusters.map((c) => c.next_check).find(Boolean);
   document.getElementById("m-next").textContent = running ? `Đang quét ${running} bộ` : nextC || "—";
@@ -760,7 +793,8 @@ function renderKwTable() {
       const cMeas = cps.filter((v) => v != null).map((v) => Math.min(v, depth + 1));
       const bestC = cMeas.length ? Math.min(...cMeas) : null;
       const gap = vb != null && bestC != null ? vb - bestC : null; // + = CRV kém đối thủ tốt nhất
-      return { k, a, b, delta, cps, bestC, gap };
+      const best = bestOf(k);
+      return { k, a, b, delta, cps, bestC, gap, best };
     })
     .filter(({ k, a, b, delta, gap }) => {
       if (q && !`${k.k} ${k.ur} ${k.ut} ${k.i} ${k.l}`.toLowerCase().includes(q)) return false;
@@ -780,6 +814,7 @@ function renderKwTable() {
   else if (sort === "drop") CURRENT_ROWS.sort((x, y) => (y.delta ?? -999) - (x.delta ?? -999));
   else if (sort === "gain") CURRENT_ROWS.sort((x, y) => (x.delta ?? 999) - (y.delta ?? 999));
   else if (sort === "rank") CURRENT_ROWS.sort((x, y) => (x.b ?? 999) - (y.b ?? 999));
+  else if (sort === "best_gap") CURRENT_ROWS.sort((x, y) => ((y.b != null && y.best ? Math.min(y.b, depth + 1) - y.best.pos : -999) - (x.b != null && x.best ? Math.min(x.b, depth + 1) - x.best.pos : -999)) || (y.k.v || 0) - (x.k.v || 0));
   else if (sort === "gap") CURRENT_ROWS.sort((x, y) => (y.gap ?? -999) - (x.gap ?? -999) || (y.k.v || 0) - (x.k.v || 0));
 
   const total = CURRENT_ROWS.length;
@@ -790,7 +825,7 @@ function renderKwTable() {
   const rTxt = (v) => (v == null ? "—" : v > depth ? `<span class="badge b-red">&gt;${depth}</span>` : v <= 3 ? `<span class="badge b-green">#${v}</span>` : `#${v}`);
 
   document.getElementById("tbl-kws").innerHTML = slice
-    .map(({ k, a, b, delta, cps }, i) => {
+    .map(({ k, a, b, delta, cps, best }, i) => {
       const dBadge =
         delta == null
           ? "—"
@@ -814,6 +849,7 @@ function renderKwTable() {
         <td class="num">${fmt(k.v)}</td>
         ${[0, 1, 2].map((i) => `<td class="num">${KW_COLS[i] == null ? "—" : rTxt(rankAt(k, KW_COLS[i], false))}</td>`).join("")}
         <td class="num">${dBadge}</td>
+        <td class="num">${best ? `${rTxt(best.pos)}<div style="font-size:10.5px;color:var(--text-light)">${shortD(DATA.dates[best.di])}</div>` : '<span class="flat">—</span>'}</td>
         <td>${miniSparkline(k)}</td>
         ${compCells}
         <td>
@@ -936,9 +972,10 @@ function exportCsv() {
   const depth = DATA.meta.depth || 50;
   const dA = DATA.dates[DATE_A], dB = DATA.dates[DATE_B];
   const rr = (v) => (v == null ? "" : v > depth ? `>${depth}` : v);
-  const headers = ["Cluster", "Keyword", "Volume", "Industry", "Location", `CRV ${dA}`, `CRV ${dB}`, "Delta", ...COMP.map((c) => `${c.short || c.label} ${dB}`), "WrongURL", "TargetURL", "RankingURL"];
+  const headers = ["Cluster", "Keyword", "Volume", "Industry", "Location", `CRV ${dA}`, `CRV ${dB}`, "Delta", "Best position", "Best date", ...COMP.map((c) => `${c.short || c.label} ${dB}`), "WrongURL", "TargetURL", "RankingURL"];
   const rows = CURRENT_ROWS.map(({ k, a, b, delta }) => [
     k.c, k.k, k.v, k.i, k.l, rr(a), rr(b), delta ?? "",
+    bestOf(k) ? bestOf(k).pos : "", bestOf(k) ? DATA.dates[bestOf(k).di] : "",
     ...COMP.map((c) => rr(compAt(k, c.key, DATE_B))),
     k.w ? "YES" : "NO", k.ut, k.ur,
   ]);
