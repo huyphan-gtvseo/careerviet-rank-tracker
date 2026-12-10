@@ -1,0 +1,6401 @@
+{
+"source": "0. Bộ KW Joblisting - Tổng (cột Ngành nghề, Nhóm ngành ưu tiên)",
+"focus14": [
+"Bán hàng / Kinh doanh",
+"Bán lẻ / Bán sỉ",
+"Bất động sản",
+"Cơ khí / Ô tô / Tự động hóa",
+"Dịch vụ khách hàng",
+"Hành chính / Thư ký",
+"Kế toán / Kiểm toán",
+"Ngân hàng",
+"Nhân sự",
+"Sản xuất / Vận hành sản xuất",
+"Tiếp thị / Marketing",
+"Tài chính / Đầu tư",
+"Xây dựng",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"all": [
+"An ninh / Bảo vệ",
+"An toàn lao động",
+"Biên phiên dịch",
+"Bán hàng / Kinh doanh",
+"Bán lẻ / Bán sỉ",
+"Bưu chính viễn thông",
+"Bảo hiểm",
+"Bảo trì / Sửa chữa",
+"Bất động sản",
+"CNTT - Phần cứng / Mạng",
+"CNTT - Phần mềm",
+"Chăn nuôi / Thú y",
+"Chứng khoán",
+"Công nghệ sinh học",
+"Công nghệ thực phẩm / Dinh dưỡng",
+"Cơ khí / Ô tô / Tự động hóa",
+"Du lịch",
+"Dược phẩm / Hóa mỹ phẩm",
+"Dầu khí",
+"Dệt may / Da giày / Thời trang",
+"Dịch vụ khách hàng",
+"Giáo dục / Đào tạo",
+"Giải trí",
+"Hàng hải",
+"Hàng không",
+"Hành chính / Thư ký",
+"Hóa học",
+"In ấn / Xuất bản",
+"Kiến trúc",
+"Kế toán / Kiểm toán",
+"Lao động phổ thông",
+"Luật / Pháp lý",
+"Lâm nghiệp",
+"Môi trường",
+"Mới tốt nghiệp / Thực tập",
+"Mỹ thuật / Nghệ thuật / Thiết kế",
+"Ngân hàng",
+"Nhà hàng / Khách sạn",
+"Nhân sự",
+"Nông nghiệp",
+"Nội ngoại thất",
+"Phi chính phủ / Phi lợi nhuận",
+"Quản lý chất lượng (QA/QC)",
+"Quản lý điều hành",
+"Quảng cáo / Đối ngoại / Truyền thông",
+"Sản xuất / Vận hành sản xuất",
+"Thu mua / Vật tư",
+"Thư viện",
+"Thương mại điện tử",
+"Thống kê",
+"Thủy sản / Hải sản",
+"Thực phẩm / Đồ uống",
+"Tiếp thị / Marketing",
+"Tiếp thị trực tuyến",
+"Truyền hình / Báo chí / Biên tập",
+"Trắc địa / Địa Chất",
+"Tài chính / Đầu tư",
+"Tư vấn",
+"Tổ chức sự kiện",
+"Vận chuyển / Giao nhận / Kho vận",
+"Xuất nhập khẩu",
+"Xây dựng",
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp",
+"Đồ gỗ"
+],
+"kw": {
+"social media jobs": [
+"Tiếp thị / Marketing"
+],
+"marketing jobs": [
+"Tiếp thị / Marketing"
+],
+"tuyển video editor": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"vnvc tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"nhân viên văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển nhân viên it": [
+"CNTT - Phần mềm"
+],
+"vib tuyển dụng": [
+"Ngân hàng"
+],
+"agribank tuyển dụng": [
+"Ngân hàng"
+],
+"kế toán trưởng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kế toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng sale admin": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng seo website": [
+"Tiếp thị / Marketing"
+],
+"nab tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm tiếng trung": [
+"Biên phiên dịch"
+],
+"customer service jobs": [
+"Dịch vụ khách hàng"
+],
+"nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kế toán quận 7": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng thiết kế đồ họa": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"ocb tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển thư ký tổng giám đốc": [
+"Hành chính / Thư ký"
+],
+"data analyst tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"ngân hàng tuyển dụng": [
+"Ngân hàng"
+],
+"accountant": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tiếng nhật": [
+"Biên phiên dịch"
+],
+"nhân viên kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"vietinbank tuyển dụng": [
+"Ngân hàng"
+],
+"giám sát an toàn điện": [
+"An toàn lao động"
+],
+"fpt software tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"account manager": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng nhân viên kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng data analyst": [
+"CNTT - Phần mềm"
+],
+"tuyển kế toán hồ chí minh": [
+"Kế toán / Kiểm toán"
+],
+"giám đốc tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển kế toán trưởng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng giáo viên tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"marketing executive": [
+"Tiếp thị / Marketing"
+],
+"việc làm quản lý sản xuất tại hà nội": [
+"Sản xuất / Vận hành sản xuất"
+],
+"nhân viên ngân hàng": [
+"Ngân hàng"
+],
+"shinhan bank tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng business analyst": [
+"CNTT - Phần mềm"
+],
+"tuyển nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tiếng hàn": [
+"Biên phiên dịch"
+],
+"business analyst tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển kế toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển giáo viên tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"project manager": [
+"Quản lý điều hành"
+],
+"imexpharm tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"ssi tuyển dụng": [
+"Chứng khoán"
+],
+"ncb tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng nhân viên văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng long châu": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"virtual assistant": [
+"Hành chính / Thư ký"
+],
+"regulatory affairs tuyển dụng": [
+"Luật / Pháp lý"
+],
+"tuyển dụng seo": [
+"Tiếp thị / Marketing"
+],
+"pharmacity tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"home credit tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng pháp chế": [
+"Luật / Pháp lý"
+],
+"tuyển nhân viên kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kế toán kho": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng truyền thông nội bộ": [
+"Tiếp thị / Marketing"
+],
+"tuyển thiết kế đồ họa": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng hse": [
+"An toàn lao động"
+],
+"công ty dược tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"trade marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng tester": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng it": [
+"CNTT - Phần mềm"
+],
+"quản lý nhân sự": [
+"Nhân sự"
+],
+"bệnh viện tâm anh tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm tiếng trung đà nẵng": [
+"Biên phiên dịch"
+],
+"tuyển dụng giảng viên": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng data engineer": [
+"CNTT - Phần mềm"
+],
+"nhân viên thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng quan hệ nhà đầu tư": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng trade marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngành dược": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm công nghệ sinh học": [
+"Công nghệ sinh học"
+],
+"nhân viên nhập liệu": [
+"Hành chính / Thư ký"
+],
+"nhân viên văn phòng tiếng anh": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng vnvc": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"hd saison tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"tuyển marketing": [
+"Tiếp thị / Marketing"
+],
+"it helpdesk tuyển dụng": [
+"CNTT - Phần cứng / Mạng"
+],
+"hd bank tuyển dụng": [
+"Ngân hàng"
+],
+"nhân viên chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"nhân viên sale": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kế toán tổng hợp": [
+"Kế toán / Kiểm toán"
+],
+"bách hóa xanh tuyển dụng nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng truyền thông": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng hành chính nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"agency tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng it cần thơ": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng giáo viên": [
+"Giáo dục / Đào tạo"
+],
+"cần tuyển gấp thợ hàn": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm it": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng điều dưỡng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng kiểm soát nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"việc làm marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng logistics": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng digital marketing": [
+"Tiếp thị / Marketing"
+],
+"nhân viên tuyển dụng": [
+"Nhân sự"
+],
+"tuyển dụng thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"trợ lý giám đốc": [
+"Hành chính / Thư ký"
+],
+"fe credit tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"nhân viên hành chính": [
+"Hành chính / Thư ký"
+],
+"việc làm kế toán": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tiếng anh": [
+"Biên phiên dịch"
+],
+"nhân viên marketing": [
+"Tiếp thị / Marketing"
+],
+"trade marketing executive": [
+"Tiếp thị / Marketing"
+],
+"nhân viên xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"vps tuyển dụng": [
+"Chứng khoán"
+],
+"tuyển dụng content": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng lễ tân": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng mua hàng": [
+"Bán hàng / Kinh doanh"
+],
+"yb spa tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng kế toán trưởng": [
+"Kế toán / Kiểm toán"
+],
+"mcredit tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"shinhan finance tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm trực page online tại nhà": [
+"Tiếp thị trực tuyến"
+],
+"tuyển dụng giảng viên đại học": [
+"Giáo dục / Đào tạo"
+],
+"tester tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng admin": [
+"Hành chính / Thư ký"
+],
+"sale admin tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng c&b": [
+"Nhân sự"
+],
+"chuyên viên đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng event": [
+"Tổ chức sự kiện"
+],
+"ai engineer tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng đăng ký thuốc": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng hr": [
+"Nhân sự"
+],
+"account executive": [
+"Bán hàng / Kinh doanh"
+],
+"data engineer tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng designer": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"việc làm tiếng trung hà nội": [
+"Biên phiên dịch"
+],
+"việc làm hành chính nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng r&d thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"tuyển kế toán tổng hợp": [
+"Kế toán / Kiểm toán"
+],
+"lotte finance tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"assistant manager": [
+"Hành chính / Thư ký"
+],
+"shb finance tuyển dụng": [
+"Ngân hàng"
+],
+"mirae asset tuyển dụng": [
+"Chứng khoán"
+],
+"tuyển dụng mbbank": [
+"Ngân hàng"
+],
+"tuyển dụng ba": [
+"CNTT - Phần mềm"
+],
+"quản lý chất lượng": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển trợ giảng tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"việc làm quản lý sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng giáo viên mầm non": [
+"Giáo dục / Đào tạo"
+],
+"tuyển nhân sự": [
+"Nhân sự"
+],
+"nhà sách tuyển dụng": [
+"In ấn / Xuất bản"
+],
+"techcombank đà nẵng tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng kế toán tại hà nội": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tiếng nhật đà nẵng": [
+"Biên phiên dịch"
+],
+"việc làm it đà nẵng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng kỹ sư điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng kỹ sư cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"chuyên viên tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng trưởng phòng marketing": [
+"Tiếp thị / Marketing"
+],
+"ecommerce tuyển dụng": [
+"Thương mại điện tử"
+],
+"tuyển dụng bác sĩ": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"it support tuyển dụng": [
+"CNTT - Phần cứng / Mạng"
+],
+"tuyển dụng sale": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kế toán hà nội": [
+"Kế toán / Kiểm toán"
+],
+"techcombank career": [
+"Ngân hàng"
+],
+"tuyển dụng nhân viên hành chính": [
+"Hành chính / Thư ký"
+],
+"nhân viên it": [
+"CNTT - Phần mềm"
+],
+"seo specialist": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng tiếng trung": [
+"Biên phiên dịch"
+],
+"nhân viên hành chính nhân sự": [
+"Nhân sự"
+],
+"giám đốc nhân sự": [
+"Nhân sự"
+],
+"marketing manager": [
+"Tiếp thị / Marketing"
+],
+"nhân viên chứng từ": [
+"Xuất nhập khẩu"
+],
+"việc làm ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng tpbank": [
+"Ngân hàng"
+],
+"viec lam it": [
+"CNTT - Phần mềm"
+],
+"quản lý kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"viettel post tuyển dụng nhân viên bưu cục": [
+"Bưu chính viễn thông"
+],
+"tuyển giáo viên": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng trợ giảng tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"nhân viên tín dụng ngân hàng": [
+"Ngân hàng"
+],
+"chuyên viên thanh toán trong nước": [
+"Tài chính / Đầu tư"
+],
+"quản lý nhà hàng": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng bệnh viện": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"embedded tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng văn thư": [
+"Hành chính / Thư ký"
+],
+"marketing coordinator": [
+"Tiếp thị / Marketing"
+],
+"nhân viên triển khai phần mềm": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nhân viên mua hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển giáo viên tiểu học": [
+"Giáo dục / Đào tạo"
+],
+"việc làm văn phòng": [
+"Hành chính / Thư ký"
+],
+"j&t tuyển dụng nhân viên kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"odoo tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng tiếng anh": [
+"Biên phiên dịch"
+],
+"việc làm it cần thơ": [
+"CNTT - Phần mềm"
+],
+"giám sát công trình": [
+"Xây dựng"
+],
+"tuyển dụng kế toán đà nẵng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm thêm cho dân văn phòng": [
+"Hành chính / Thư ký"
+],
+"việc làm nông nghiệp": [
+"Nông nghiệp"
+],
+"tuyển dụng ngân hàng cần thơ": [
+"Ngân hàng"
+],
+"tuyển dụng trợ lý": [
+"Hành chính / Thư ký"
+],
+"công ty chứng khoán tuyển dụng": [
+"Chứng khoán"
+],
+"tuyển dụng java": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng rd thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"tuyển giảng viên": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"tuyển trưởng phòng marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng quản lý sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng chuyên viên đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng kiến trúc sư": [
+"Kiến trúc"
+],
+"việc làm tiếng đức": [
+"Biên phiên dịch"
+],
+"tuyển dụng content marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng it support": [
+"CNTT - Phần cứng / Mạng"
+],
+"việc làm ngành dược": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng kế toán tphcm": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng nhân viên marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng nhân viên xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"tuyển giáo viên dạy hợp đồng tại tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng dược sĩ bệnh viện tphcm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm tiếng hàn tphcm": [
+"Biên phiên dịch"
+],
+"tuyển dụng xử lý nợ": [
+"Ngân hàng"
+],
+"tuyển dụng it helpdesk": [
+"CNTT - Phần cứng / Mạng"
+],
+"truyền thông nội bộ tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng dược sĩ cần thơ": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dược sĩ": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng kiểm toán nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng cần thơ": [
+"Xây dựng"
+],
+"tuyen dung it": [
+"CNTT - Phần mềm"
+],
+"việc làm tiếng trung bình dương": [
+"Biên phiên dịch"
+],
+"việc làm marketing đà nẵng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng marketing hà nội": [
+"Tiếp thị / Marketing"
+],
+"product manager": [
+"CNTT - Phần mềm"
+],
+"trưởng phòng nhân sự": [
+"Nhân sự"
+],
+"tuyển trợ giảng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giao dịch viên": [
+"Ngân hàng"
+],
+"việc làm tiếng trung tphcm": [
+"Biên phiên dịch"
+],
+"tuyển dụng nhân viên kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng frontend": [
+"CNTT - Phần mềm"
+],
+"logistics tuyển dụng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm giáo dục": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng tâm lý": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng dược sĩ bệnh viện": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"shinhan tuyển dụng": [
+"Ngân hàng"
+],
+"đại học tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"quản lý sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng nhân viên y tế": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"công ty luật tuyển dụng": [
+"Luật / Pháp lý"
+],
+"tuyển dụng merchandiser": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển giáo viên ielts": [
+"Giáo dục / Đào tạo"
+],
+"tuyển giám đốc điều hành": [
+"Quản lý điều hành"
+],
+"tuyển dụng thu ngân": [
+"Dịch vụ khách hàng"
+],
+"tuyển giảng viên đại học": [
+"Giáo dục / Đào tạo"
+],
+"hse tuyển dụng": [
+"An toàn lao động"
+],
+"tuyển dụng trợ giảng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển trưởng phòng nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng công nghệ sinh học": [
+"Công nghệ sinh học"
+],
+"flutter tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"nhân viên lễ tân": [
+"Hành chính / Thư ký"
+],
+"nhân viên nhân sự": [
+"Nhân sự"
+],
+"tuyển giáo viên toeic": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giáo viên tiểu học": [
+"Giáo dục / Đào tạo"
+],
+"việc làm tiếng thái": [
+"Biên phiên dịch"
+],
+"việc làm xây dựng đà nẵng": [
+"Xây dựng"
+],
+"tuyển dụng hàng không": [
+"Hàng không"
+],
+"tuyển dụng ecommerce": [
+"Thương mại điện tử"
+],
+"tuyển dụng procurement": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tiếng hàn đà nẵng": [
+"Biên phiên dịch"
+],
+"tuyển dụng tài chính": [
+"Tài chính / Đầu tư"
+],
+"việc làm công nghệ thực phẩm": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"tuyển sale admin": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng qa": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng account executive": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng thiết kế thời trang": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng sales admin": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng chứng khoán": [
+"Chứng khoán"
+],
+"tuyển dụng nhân viên thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm nhân sự": [
+"Nhân sự"
+],
+"data analyst job": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng kỹ sư xây dựng": [
+"Xây dựng"
+],
+"investment banking tuyển dụng": [
+"Ngân hàng",
+"Tài chính / Đầu tư"
+],
+"tuyển dụng marketing đà nẵng": [
+"Tiếp thị / Marketing"
+],
+"tuyển kế toán nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng quản lý cửa hàng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng qc": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng ngành luật": [
+"Luật / Pháp lý"
+],
+"việc làm ngành luật": [
+"Luật / Pháp lý"
+],
+"việc làm it bình dương": [
+"CNTT - Phần mềm"
+],
+"nhân viên kế hoạch sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"manulife tuyển dụng": [
+"Bảo hiểm"
+],
+"fwd tuyển dụng": [
+"Bảo hiểm"
+],
+"tuyển dụng it hải phòng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng giáo viên tiếng anh online": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giám sát thi công nội thất": [
+"Xây dựng"
+],
+"tuyển r&d thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"tuyển designer": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyen dung php": [
+"CNTT - Phần mềm"
+],
+"bệnh viện phenikaa tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"nhân viên qc": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng du lịch": [
+"Du lịch"
+],
+"việc làm môi trường": [
+"Môi trường"
+],
+"việc làm sân bay": [
+"Hàng không"
+],
+"tuyển dụng thiết kế nội thất": [
+"Nội ngoại thất"
+],
+"tuyển phóng viên": [
+"Truyền hình / Báo chí / Biên tập"
+],
+"trung tâm tiếng anh tuyển dụng": [
+"Biên phiên dịch"
+],
+"tuyển dụng php": [
+"CNTT - Phần mềm"
+],
+"wedding planner tuyển dụng": [
+"Tổ chức sự kiện"
+],
+"tuyển dụng nhân viên hành chính nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng thư viện": [
+"Thư viện"
+],
+"tuyển dụng biên tập viên": [
+"Truyền hình / Báo chí / Biên tập"
+],
+"tuyển giám đốc nhà máy": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"việc làm xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"dragon capital tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng lập trình viên .net": [
+"CNTT - Phần mềm"
+],
+"việc làm kế toán đà nẵng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tiếng nhật hải phòng": [
+"Biên phiên dịch"
+],
+"tìm việc kế toán tại hà nội": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng hdbank": [
+"Ngân hàng"
+],
+"hr tuyển dụng": [
+"Nhân sự"
+],
+"tuyển giáo viên tiếng anh online": [
+"Giáo dục / Đào tạo"
+],
+"chứng khoán tuyển dụng": [
+"Chứng khoán"
+],
+"tuyển dụng giám đốc marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng marketing executive": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng trợ lý kiểm toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kiểm toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển it manager": [
+"CNTT - Phần mềm"
+],
+"process engineer tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng embedded": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng visual merchandiser": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng trợ lý giám đốc": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng giám đốc kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm logistics": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng product owner": [
+"CNTT - Phần mềm"
+],
+"tuyển giáo viên tphcm": [
+"Giáo dục / Đào tạo"
+],
+"việc làm ngành công nghệ thực phẩm": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"ngan hang tuyen dung": [
+"Ngân hàng"
+],
+"tuyển dụng content creator": [
+"Tiếp thị / Marketing"
+],
+"tuyển trợ lý giám đốc": [
+"Hành chính / Thư ký"
+],
+"công ty du lịch tuyển dụng": [
+"Du lịch"
+],
+"tuyển dụng c++": [
+"CNTT - Phần mềm"
+],
+"operation manager": [
+"Quản lý điều hành"
+],
+"tuyển dụng trưởng phòng nhân sự": [
+"Nhân sự"
+],
+"việc làm thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"việc làm ngành may": [
+"Dệt may / Da giày / Thời trang"
+],
+"viec lam tieng trung": [
+"Biên phiên dịch"
+],
+"tuyển dụng business analyst hcm": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng tiếng nhật": [
+"Biên phiên dịch"
+],
+"việc làm tiếng nhật cần thơ": [
+"Biên phiên dịch"
+],
+"c&b tuyển dụng": [
+"Nhân sự"
+],
+"việc làm tiếng pháp": [
+"Biên phiên dịch"
+],
+"tuyển dụng devops": [
+"CNTT - Phần mềm"
+],
+"việc làm tiếng nhật đồng nai": [
+"Biên phiên dịch"
+],
+"tuyển dụng pháp lý": [
+"Luật / Pháp lý"
+],
+"tuyển dụng vcb": [
+"Ngân hàng"
+],
+"hr manager": [
+"Nhân sự"
+],
+"trường học tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giáo viên ielts": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng thẩm định giá": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng thương mại điện tử": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển sale": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm công nghệ thực phẩm cần thơ": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"nhân viên kế toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng qc thực phẩm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển giáo viên mầm non": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng marketing cần thơ": [
+"Tiếp thị / Marketing"
+],
+"nhân viên bán hàng tiếng anh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển nhân viên kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển business analyst": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng công nghệ thực phẩm": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"tuyển dụng quản lý kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng bác sĩ da liễu": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm tự động hóa": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng quản lý dự án": [
+"Quản lý điều hành"
+],
+"tuyển dụng 3d artist": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"văn phòng công chứng tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"chăm sóc khách hàng tuyển dụng": [
+"Dịch vụ khách hàng"
+],
+"tuyển giám đốc marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng editor": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"nhân viên vận hành sàn thương mại điện tử": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"nhân viên tư vấn tuyển sinh": [
+"Tư vấn"
+],
+"account executive tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"golang tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng odoo": [
+"CNTT - Phần mềm"
+],
+"product owner tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"nhân viên thu ngân": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng dược": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng lập trình nhúng": [
+"CNTT - Phần mềm"
+],
+"tìm việc kế toán tại tphcm": [
+"Kế toán / Kiểm toán"
+],
+"nab vietnam tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng msb": [
+"Ngân hàng"
+],
+"việc làm dầu khí": [
+"Dầu khí"
+],
+"tuyển giám đốc kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng chuyên viên tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng ngân hàng đà nẵng": [
+"Ngân hàng"
+],
+"việc làm xây dựng bình dương": [
+"Xây dựng"
+],
+"tuyển legal": [
+"Luật / Pháp lý"
+],
+"tuyển dụng purchasing": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ sư tự động hóa": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"data scientist tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng kỹ sư kết cấu": [
+"Xây dựng"
+],
+"tuyển data analyst": [
+"CNTT - Phần mềm"
+],
+"content marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng photographer": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"tuyển photographer": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"tuyển dụng trưởng phòng kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm xuất nhập khẩu bình dương": [
+"Xuất nhập khẩu"
+],
+"tuyển dụng marketing tphcm": [
+"Tiếp thị / Marketing"
+],
+"tuyển content": [
+"Tiếp thị / Marketing"
+],
+"việc làm ngành dược tại tphcm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm business analyst": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng kế toán nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"visual merchandiser tuyển dụng": [
+"Dệt may / Da giày / Thời trang"
+],
+"shipping line tuyển dụng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm kế toán online tại nhà": [
+"Kế toán / Kiểm toán"
+],
+"việc làm du lịch": [
+"Du lịch"
+],
+"admin tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"tuyển phiên dịch tiếng trung": [
+"Biên phiên dịch"
+],
+"tuyển dụng marketing manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển tester": [
+"CNTT - Phần mềm"
+],
+"nhân viên chứng từ xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"tuyển dụng video editor": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"sales admin tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng thiết kế": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"giáo viên tiếng anh tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển giáo viên tiếng anh tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng quản lý": [
+"Quản lý điều hành"
+],
+"việc làm tiếng nhật tại hà nội": [
+"Biên phiên dịch"
+],
+"tuyển dụng hành chính": [
+"Hành chính / Thư ký"
+],
+"trưởng phòng kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm chuyên viên tuyển dụng": [
+"Nhân sự"
+],
+"nam á tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm cơ khí bình dương": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng qa/qc thực phẩm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm erp": [
+"CNTT - Phần mềm"
+],
+"business development manager": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kỹ sư xây dựng": [
+"Xây dựng"
+],
+"data job": [
+"CNTT - Phần mềm"
+],
+"việc làm ô tô cần thơ": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng it đà nẵng": [
+"CNTT - Phần mềm"
+],
+"tuyển nhân viên y tế": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng kế toán trưởng tại hà nội": [
+"Kế toán / Kiểm toán"
+],
+"bệnh viện tuyển dụng dược sĩ": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển giáo viên tiếng trung": [
+"Giáo dục / Đào tạo"
+],
+"tuyển lễ tân": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng it bắc ninh": [
+"CNTT - Phần mềm"
+],
+"quản lý đơn hàng": [
+"Bán hàng / Kinh doanh"
+],
+"nhân viên qa": [
+"Quản lý chất lượng (QA/QC)"
+],
+"nhân viên khai báo hải quan": [
+"Xuất nhập khẩu"
+],
+"frontend job": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng sự kiện": [
+"Tổ chức sự kiện"
+],
+"motion graphic tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"nhân viên xuất nhập khẩu bình dương": [
+"Xuất nhập khẩu"
+],
+"digital marketing executive": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng front end": [
+"CNTT - Phần mềm"
+],
+"hành chính nhân sự tuyển dụng": [
+"Nhân sự"
+],
+"tuyển dụng regulatory affairs": [
+"Luật / Pháp lý"
+],
+"việc làm ngành ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"trợ lý kiểm toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư tự động hoá": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm ngành xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng giám đốc điều hành": [
+"Quản lý điều hành"
+],
+"việc làm qc thực phẩm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng nhân viên phòng thí nghiệm": [
+"Hóa học"
+],
+"tuyển giáo viên tin học": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng chuyên viên phôi học": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"nhân viên học vụ": [
+"Giáo dục / Đào tạo"
+],
+"quản lý kho hàng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"cần tuyển người phụ bán căn tin trường học": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng hành chính văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng bảo hiểm": [
+"Bảo hiểm"
+],
+"tuyển dụng trường học": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giảng viên cao đẳng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng iso": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm chăn nuôi thú y": [
+"Chăn nuôi / Thú y"
+],
+"tuyển giám đốc sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"trưởng phòng hành chính nhân sự": [
+"Nhân sự"
+],
+"nhân viên điều phối vận tải": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"nhân viên phòng thí nghiệm": [
+"Hóa học"
+],
+"garment jobs in vietnam": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng hrbp": [
+"Nhân sự"
+],
+"business development executive": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng trưởng phòng truyền thông": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng pha chế": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng kỹ thuật viên xét nghiệm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"phòng khám tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng thẩm định tín dụng": [
+"Ngân hàng"
+],
+"việc làm nhập liệu": [
+"Hành chính / Thư ký"
+],
+"brand marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"thư viện tuyển dụng": [
+"Thư viện"
+],
+"bảo hiểm tuyển dụng": [
+"Bảo hiểm"
+],
+"tuyển gia sư": [
+"Giáo dục / Đào tạo"
+],
+"content creator tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng gia sư": [
+"Giáo dục / Đào tạo"
+],
+"nhân viên media": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng graphic design": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển nhân viên thư viện": [
+"Thư viện"
+],
+"việc làm giám đốc nhà máy": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển giáo viên tiếng nhật": [
+"Giáo dục / Đào tạo"
+],
+"viettel post tuyển dụng nhân viên kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng lễ tân khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"điện máy chợ lớn tuyển dụng": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng spa": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm it hải phòng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng it bình dương": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng giáo viên tiếng anh tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giảng viên tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng tâm lý học": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tiêm chủng long châu tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm tiếng trung online": [
+"Biên phiên dịch"
+],
+"tuyển dụng ehs": [
+"An toàn lao động"
+],
+"tuyển dụng brand manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng talent acquisition": [
+"Nhân sự"
+],
+"customer service tuyển dụng": [
+"Dịch vụ khách hàng"
+],
+"chuyên viên pháp chế": [
+"Luật / Pháp lý"
+],
+"talent acquisition tuyển dụng": [
+"Nhân sự"
+],
+"việc làm chứng khoán": [
+"Chứng khoán"
+],
+"tuyển dụng trưởng phòng hành chính nhân sự": [
+"Nhân sự"
+],
+"giám đốc marketing": [
+"Tiếp thị / Marketing"
+],
+"việc làm trade marketing": [
+"Tiếp thị / Marketing"
+],
+"chuyên viên nhân sự": [
+"Nhân sự"
+],
+"key account manager": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển admin": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng hành chính văn phòng tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng nông nghiệp": [
+"Nông nghiệp"
+],
+"tuyển dụng kế toán bình dương": [
+"Kế toán / Kiểm toán"
+],
+"digital marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"việc làm dược sĩ": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển biên tập viên": [
+"Truyền hình / Báo chí / Biên tập"
+],
+"tuyển giám đốc tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng giám đốc tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển trợ lý": [
+"Hành chính / Thư ký"
+],
+"demand planning tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"graphic design tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển kiến trúc sư": [
+"Kiến trúc"
+],
+"tuyển dụng data": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng xây dựng": [
+"Xây dựng"
+],
+"việc làm ngành may tphcm": [
+"Dệt may / Da giày / Thời trang"
+],
+"việc làm tiếng anh tphcm": [
+"Biên phiên dịch"
+],
+"tuyển content marketing": [
+"Tiếp thị / Marketing"
+],
+"việc làm cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng tiếng hàn": [
+"Biên phiên dịch"
+],
+"tuyển digital marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển trợ lý kiểm toán": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng lập trình viên": [
+"CNTT - Phần mềm"
+],
+"việc làm hành chính": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng cskh": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng nhân viên chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"tuyển brand manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng producer": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"tuyển bác sĩ": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng media": [
+"Tiếp thị / Marketing"
+],
+"sales engineer": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm kế toán cần thơ": [
+"Kế toán / Kiểm toán"
+],
+"manual tester tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng kế toán thuế": [
+"Kế toán / Kiểm toán"
+],
+"tuyển c&b": [
+"Nhân sự"
+],
+"trưởng phòng marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng dược sĩ bệnh viện tại hà nội": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng xuất nhập khẩu đà nẵng": [
+"Xuất nhập khẩu"
+],
+"việc làm ngành hóa": [
+"Hóa học"
+],
+"việc làm it helpdesk": [
+"CNTT - Phần cứng / Mạng"
+],
+"việc làm cntt đà nẵng": [
+"CNTT - Phần mềm"
+],
+"lễ tân tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"tuyển nhân viên hành chính": [
+"Hành chính / Thư ký"
+],
+"trợ lý kiểm toán tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm thương mại điện tử": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng giao dịch viên ngân hàng": [
+"Ngân hàng"
+],
+"business analyst job": [
+"CNTT - Phần mềm"
+],
+"việc làm tiếng anh đà nẵng": [
+"Biên phiên dịch"
+],
+"data engineer jobs": [
+"CNTT - Phần mềm"
+],
+"content seo tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"nhân viên pháp chế": [
+"Luật / Pháp lý"
+],
+"tuyển dụng đối soát": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng hỗ trợ tín dụng": [
+"Ngân hàng"
+],
+"tuyển dụng thanh toán quốc tế": [
+"Ngân hàng"
+],
+"purchasing tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng marketing nha trang": [
+"Tiếp thị / Marketing"
+],
+"giám đốc kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển lễ tân khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"kế toán tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"store manager": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển truyền thông nội bộ": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng nhân viên nhân sự": [
+"Nhân sự"
+],
+"kế hoạch sản xuất tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"dược sĩ tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm kỹ sư cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"nhân viên y tế": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyen dung devops": [
+"CNTT - Phần mềm"
+],
+"merchandiser tuyển dụng": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng quản lý nhà hàng": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng quản lý chất lượng": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"kiểm toán nội bộ tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"it manager tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"viec lam xay dung": [
+"Xây dựng"
+],
+"tuyển dụng legal": [
+"Luật / Pháp lý"
+],
+"tuyển dụng erp": [
+"CNTT - Phần mềm"
+],
+"việc làm rd thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"tuyển dụng đại học": [
+"Giáo dục / Đào tạo"
+],
+"tuyển quản lý cửa hàng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng giáo viên toeic": [
+"Giáo dục / Đào tạo"
+],
+"thanh toán quốc tế tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng assistant brand manager": [
+"Tiếp thị / Marketing"
+],
+"social media manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển tiếp viên hàng không": [
+"Hàng không"
+],
+"trường cao đẳng tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển thợ hàn co2 tại xưởng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển thợ may": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng giáo viên tiếng trung": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng thú y": [
+"Chăn nuôi / Thú y"
+],
+"nhân viên khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng kế toán thanh toán": [
+"Kế toán / Kiểm toán"
+],
+"kho dược tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng marketing ngân hàng": [
+"Tiếp thị / Marketing"
+],
+"bưu điện tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"công ty sản xuất bánh kẹo tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng tài chính ngân hàng": [
+"Ngân hàng"
+],
+"viec lam tieng han": [
+"Biên phiên dịch"
+],
+"tuyển it": [
+"CNTT - Phần mềm"
+],
+"devops tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển nhân viên nhập liệu": [
+"Hành chính / Thư ký"
+],
+"game tester tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng tư vấn tuyển sinh": [
+"Tư vấn"
+],
+"tuyển dụng brand marketing": [
+"Tiếp thị / Marketing"
+],
+"nhân viên kho tuyển dụng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng bếp bánh": [
+"Nhà hàng / Khách sạn"
+],
+"trợ lý tiếng trung": [
+"Hành chính / Thư ký"
+],
+"tuyển editor": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"tuyển dụng xét nghiệm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển phát triển mặt bằng": [
+"Bất động sản"
+],
+"tuyển dụng giáo viên tin học": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng r&d mỹ phẩm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"react native tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng sale bds": [
+"Bán hàng / Kinh doanh"
+],
+"trình dược viên tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"nhân viên siêu thị": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyen dung react native": [
+"CNTT - Phần mềm"
+],
+"giám sát thi công nội thất": [
+"Xây dựng"
+],
+"tuyển dụng giám đốc ngân hàng": [
+"Ngân hàng"
+],
+"tuyển điều dưỡng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"lễ tân khách sạn tuyển dụng": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"sales logistics tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng giám đốc nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng nhân viên bưu cục": [
+"Bưu chính viễn thông"
+],
+"công nghệ sinh học tuyển dụng": [
+"Công nghệ sinh học"
+],
+"việc làm sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển giáo viên tiểu học mới nhất": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng nhà sách": [
+"In ấn / Xuất bản"
+],
+"tuyển dụng giáo viên ngữ văn": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng xuất nhập khẩu bình dương": [
+"Xuất nhập khẩu"
+],
+"tuyển dụng kế toán cần thơ": [
+"Kế toán / Kiểm toán"
+],
+"việc làm kế toán bình dương": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư xây dựng đà nẵng": [
+"Xây dựng"
+],
+"việc làm it bắc ninh": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng kế toán nha trang": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng bình định": [
+"Xây dựng"
+],
+"việc làm tiếng nhật hà nội": [
+"Biên phiên dịch"
+],
+"việc làm kế toán tphcm": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tiếng trung hcm": [
+"Biên phiên dịch"
+],
+"tuyển bếp trưởng": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng giáo viên tiểu học tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng dược sĩ tphcm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm tâm lý": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng giáo viên tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển giáo viên tiếng hàn": [
+"Giáo dục / Đào tạo"
+],
+"cathay life tuyển dụng": [
+"Bảo hiểm"
+],
+"hanwha life tuyển dụng": [
+"Bảo hiểm"
+],
+"bệnh viện fv tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"generali tuyển dụng": [
+"Bảo hiểm"
+],
+"phòng khám tuyển dụng dược sĩ tại tphcm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"bệnh viện hồng ngọc tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"công ty truyền thông tuyển dụng tphcm": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kiến trúc sư đà nẵng": [
+"Kiến trúc"
+],
+"công nghệ thực phẩm tuyển dụng": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"việc làm logistics đà nẵng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"content tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng production supervisor": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm tiếng trung online tại nhà": [
+"Biên phiên dịch"
+],
+"tuyển dụng customer service": [
+"Dịch vụ khách hàng"
+],
+"hse job": [
+"An toàn lao động"
+],
+"việc làm hàng không": [
+"Hàng không"
+],
+"tuyển dụng kỹ sư điện đà nẵng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"ngân hàng vũng tàu tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng phú yên": [
+"Ngân hàng"
+],
+"tuyển dụng xử lý nợ ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng operation manager": [
+"Quản lý điều hành"
+],
+"tuyển dụng hành chính nhân sự tphcm": [
+"Nhân sự"
+],
+"tuyển dụng it hcm": [
+"CNTT - Phần mềm"
+],
+"tuyển it app hcm": [
+"CNTT - Phần mềm"
+],
+"tuyển quản lý sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"nhân viên nhân sự bình dương": [
+"Nhân sự"
+],
+"việc làm dược sĩ tphcm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"graphic designer tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng kế toán trưởng tphcm": [
+"Kế toán / Kiểm toán"
+],
+"việc làm công nghệ sinh học ở tphcm": [
+"Công nghệ sinh học"
+],
+"tuyển dụng it đồng nai": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng graphic designer tphcm": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"việc làm thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kiểm soát nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng qa/qc thực phẩm tp hcm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng ui ux designer": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng tester hcm": [
+"CNTT - Phần mềm"
+],
+"việc làm y dược cần thơ": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"data engineer job": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng chuyên viên nhân sự": [
+"Nhân sự"
+],
+"việc làm xuất nhập khẩu đồng nai": [
+"Xuất nhập khẩu"
+],
+"việc làm nhập liệu tại nhà": [
+"Hành chính / Thư ký"
+],
+"việc làm ngành dược tại hà nội": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"project coordinator tuyển dụng": [
+"Quản lý điều hành"
+],
+"giám đốc vận hành": [
+"Quản lý điều hành"
+],
+"tuyển dụng kế toán tây ninh": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng thư ký": [
+"Hành chính / Thư ký"
+],
+"tuyển giám đốc nhân sự": [
+"Nhân sự"
+],
+"việc làm y dược": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng nhân viên visa": [
+"Du lịch"
+],
+"việc làm data analyst": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng pr": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng it manager": [
+"CNTT - Phần mềm"
+],
+"đăng ký thuốc tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm quản lý kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"dầu khí tuyển dụng": [
+"Dầu khí"
+],
+"tuyển dụng account": [
+"Bán hàng / Kinh doanh"
+],
+"biên tập viên tuyển dụng": [
+"Truyền hình / Báo chí / Biên tập"
+],
+"tuyển dụng giáo viên tiếng anh trường quốc tế tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển kỹ sư điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng tự động hoá": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm ngành môi trường": [
+"Môi trường"
+],
+"tuyển dụng luật sư": [
+"Luật / Pháp lý"
+],
+"tuyển dụng văn thư lưu trữ tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng quản lý khu vực": [
+"Quản lý điều hành"
+],
+"việc làm giáo viên tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng social media": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng trưởng phòng đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng system admin": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng tester hà nội": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng pháp chế ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng vietcombank": [
+"Ngân hàng"
+],
+"tuyển dụng kế toán dịch vụ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển pháp chế": [
+"Luật / Pháp lý"
+],
+"tuyen dung hse": [
+"An toàn lao động"
+],
+"việc làm tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng phân tích dữ liệu": [
+"CNTT - Phần mềm"
+],
+"chuyên viên phân tích tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển hse": [
+"An toàn lao động"
+],
+"tuyển dụng nhân viên văn phòng tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng chuyên viên tuyển dụng": [
+"Nhân sự"
+],
+"tuyển dụng ui ux": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"project manager tuyển dụng": [
+"Quản lý điều hành"
+],
+"tuyển kỹ sư cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"supply chain tuyển dụng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"event tuyển dụng": [
+"Tổ chức sự kiện"
+],
+"chuyên viên tài chính tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"việc làm văn phòng bình dương": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kế toán hải phòng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm it nha trang": [
+"CNTT - Phần mềm"
+],
+"tuyển nhân viên xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"việc làm it vũng tàu": [
+"CNTT - Phần mềm"
+],
+"việc làm tiếng hàn hà nội": [
+"Biên phiên dịch"
+],
+"tuyển hành chính nhân sự": [
+"Nhân sự"
+],
+"3d artist tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng qa qc": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm xây dựng quảng ngãi": [
+"Xây dựng"
+],
+"việc làm kỹ sư điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng nhân viên tuyển dụng": [
+"Nhân sự"
+],
+"tuyển dụng ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng nhân viên pháp chế": [
+"Luật / Pháp lý"
+],
+"việc làm c&b": [
+"Nhân sự"
+],
+"tuyển dụng qa dược phẩm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển trưởng phòng hành chính": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng bất động sản": [
+"Bất động sản"
+],
+"tuyển dụng nhân viên kho tphcm": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm an ninh": [
+"An ninh / Bảo vệ"
+],
+"tuyển giáo viên toán": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng giáo dục": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng phiên dịch tiếng hàn": [
+"Biên phiên dịch"
+],
+"tuyển dụng reactjs": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nhân viên pháp lý": [
+"Luật / Pháp lý"
+],
+"chuyên viên c&b": [
+"Nhân sự"
+],
+"tuyển nhân viên chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng giám sát bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tiếng trung cần thơ": [
+"Biên phiên dịch"
+],
+"tuyển dụng nhân viên chứng từ": [
+"Xuất nhập khẩu"
+],
+"tuyển kế toán thuế": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng thiết kế đồ hoạ": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"quản lý tòa nhà": [
+"Bất động sản"
+],
+"tuyển dụng cửa hàng trưởng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng điều dưỡng tphcm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng bim": [
+"CNTT - Phần mềm"
+],
+"gia sư online tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"techcombank tuyển dụng tester": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng giáo viên toán": [
+"Giáo dục / Đào tạo"
+],
+"nhân viên văn phòng tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng digital marketing hà nội": [
+"Tiếp thị / Marketing"
+],
+"việc làm kế toán củ chi": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng ngành hoá": [
+"Hóa học"
+],
+"tuyển dụng wordpress": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng thời trang": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng trưởng phòng pháp chế": [
+"Luật / Pháp lý"
+],
+"tuyển dụng tự động hóa": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển quản lý nhà hàng": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng telesale": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tâm lý học": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng pháp lý dự án": [
+"Luật / Pháp lý"
+],
+"production house tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển quản lý kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển giáo viên tiểu học tphcm": [
+"Giáo dục / Đào tạo"
+],
+"việc làm event": [
+"Tổ chức sự kiện"
+],
+"việc làm bếp tphcm": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển hr": [
+"Nhân sự"
+],
+"việc làm pccc": [
+"An toàn lao động"
+],
+"tuyển dụng kiểm toán nội bộ ngân hàng": [
+"Kế toán / Kiểm toán"
+],
+"nhân viên tư vấn": [
+"Tư vấn"
+],
+"nhân viên pháp lý": [
+"Luật / Pháp lý"
+],
+"finance manager": [
+"Tài chính / Đầu tư"
+],
+"chuyên viên pháp lý": [
+"Luật / Pháp lý"
+],
+"tuyển dụng kế hoạch": [
+"Sản xuất / Vận hành sản xuất"
+],
+"assistant brand manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển kỹ sư xây dựng đà nẵng": [
+"Xây dựng"
+],
+"tuyển dụng ios": [
+"CNTT - Phần mềm"
+],
+"việc làm lập trình cnc": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm nhân viên văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng chuyên viên hành chính": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng ngành công nghệ thực phẩm": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"việc làm kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm trường học": [
+"Giáo dục / Đào tạo"
+],
+"nhân viên thư viện": [
+"Thư viện"
+],
+"tuyển marketing manager": [
+"Tiếp thị / Marketing"
+],
+"thương mại điện tử tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"sân bay tuyển dụng": [
+"Hàng không"
+],
+"tuyển trưởng phòng hành chính nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng tổ chức sự kiện": [
+"Tổ chức sự kiện"
+],
+"tuyển dụng công ty chứng khoán": [
+"Chứng khoán"
+],
+"việc làm giám đốc sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng an ninh": [
+"An ninh / Bảo vệ"
+],
+"nhân viên trực page": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng trưởng phòng chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng hướng dẫn viên du lịch": [
+"Du lịch"
+],
+"trợ lý sản xuất": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng dầu khí": [
+"Dầu khí"
+],
+"packaging tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng điều hành tour": [
+"Du lịch"
+],
+"tuyển dụng finance": [
+"Tài chính / Đầu tư"
+],
+"kế toán kho tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm hóa học": [
+"Hóa học"
+],
+"tuyển dụng kỹ sư môi trường": [
+"Môi trường"
+],
+"công ty thực phẩm tuyển dụng": [
+"Thực phẩm / Đồ uống"
+],
+"việc làm ngành thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"tuyển dụng dự toán nội thất": [
+"Nội ngoại thất"
+],
+"tuyển kế toán bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng react native": [
+"CNTT - Phần mềm"
+],
+"tuyển phiên dịch tiếng anh": [
+"Biên phiên dịch"
+],
+"tuyển dụng trình dược viên": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng công nghệ thông tin": [
+"CNTT - Phần mềm"
+],
+"tuyển giám sát bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"game designer tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nha khoa": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"phân tích dữ liệu tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng product manager": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nhân viên nhập liệu": [
+"Hành chính / Thư ký"
+],
+"nha khoa tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng văn phòng": [
+"Hành chính / Thư ký"
+],
+"spa tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng nhập liệu": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng quản lý khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"việc làm điều dưỡng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển thu ngân": [
+"Dịch vụ khách hàng"
+],
+"tuyển trưởng phòng kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng phát triển mặt bằng": [
+"Bất động sản"
+],
+"quản lý vận hành": [
+"Quản lý điều hành"
+],
+"chuyên viên phân tích dữ liệu": [
+"CNTT - Phần mềm"
+],
+"thư ký y khoa tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng y tế": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"nhân viên thống kê": [
+"Bưu chính viễn thông"
+],
+"tuyển dụng nhân viên content marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng dinh dưỡng": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"trợ lý kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng thủ kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng bác sĩ y học cổ truyền": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển nhân viên bán hàng tại shop": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển trợ giảng tiếng trung": [
+"Giáo dục / Đào tạo"
+],
+"việc làm seo": [
+"Tiếp thị / Marketing"
+],
+"game developer tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng gis": [
+"CNTT - Phần mềm"
+],
+"viec lam odoo": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng lập trình viên php": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng giám sát an ninh": [
+"An ninh / Bảo vệ"
+],
+"tuyển thợ cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm siêu thị": [
+"Bán lẻ / Bán sỉ"
+],
+"việc làm khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng supply chain": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"trung tâm anh ngữ tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng quản trị kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kế toán quản trị": [
+"Kế toán / Kiểm toán"
+],
+"tuyển nhân viên siêu thị": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng an toàn thông tin": [
+"An toàn lao động"
+],
+"nhân viên bán hàng vinamilk": [
+"Bán hàng / Kinh doanh"
+],
+"đại học fpt tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"khách sạn tuyển dụng": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng trưởng ca sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dược sĩ bệnh viện": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng phê duyệt tín dụng": [
+"Ngân hàng"
+],
+"việc làm dược sĩ cần thơ": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"golang job": [
+"CNTT - Phần mềm"
+],
+"việc làm it đồng nai": [
+"CNTT - Phần mềm"
+],
+"việc làm kế toán hải phòng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tiếng hàn bình dương": [
+"Biên phiên dịch"
+],
+"tuyển dụng kế toán hà nội": [
+"Kế toán / Kiểm toán"
+],
+"việc làm marketing hà nội": [
+"Tiếp thị / Marketing"
+],
+"việc làm tiếng hàn tại hà nội": [
+"Biên phiên dịch"
+],
+"ai job": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng shinhan bank": [
+"Ngân hàng"
+],
+"tuyển dụng imexpharm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"hdsaison tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"việc làm tiếng nga": [
+"Biên phiên dịch"
+],
+"việc làm wordpress": [
+"CNTT - Phần mềm"
+],
+"dai ichi life tuyển dụng": [
+"Bảo hiểm"
+],
+"tuyển dụng nhân viên thư viện": [
+"Thư viện"
+],
+"tuyển kế toán tphcm": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kế toán quận 7": [
+"Kế toán / Kiểm toán"
+],
+"việc làm it tphcm": [
+"CNTT - Phần mềm"
+],
+"việc làm văn phòng tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng chăm sóc khách hàng tphcm": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng bác sĩ tphcm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng giao dịch viên ngân hàng tphcm": [
+"Ngân hàng"
+],
+"tuyển dụng admin văn phòng tphcm": [
+"Hành chính / Thư ký"
+],
+"nhân viên hành chính văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng sân bay": [
+"Hàng không"
+],
+"tuyển dụng nhân viên lab vi sinh": [
+"Hóa học"
+],
+"việc làm thú y": [
+"Chăn nuôi / Thú y"
+],
+"công việc làm thêm tại nhà bằng điện thoại": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"nhân viên bán hàng part time": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng sale admin hà nội": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng thu mua bình dương": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm xây dựng nha trang": [
+"Xây dựng"
+],
+"việc làm kế toán nha trang": [
+"Kế toán / Kiểm toán"
+],
+"công ty dịch vụ kế toán tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng ngân hàng an giang": [
+"Ngân hàng"
+],
+"tuyển dụng sale online": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng giám đốc chi nhánh ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng công ty dược": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyen dung data analyst": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng an toàn lao động": [
+"An toàn lao động"
+],
+"tuyển dụng chuyên viên c&b": [
+"Nhân sự"
+],
+"viec lam tieng nhat": [
+"Biên phiên dịch"
+],
+"tuyển dụng sales logistics": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng logistics tphcm": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng nhân viên ngân hàng tphcm": [
+"Ngân hàng"
+],
+"chuyên viên mua hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm ngành công nghệ thực phẩm tại tphcm": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"junior accountant": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng nhân viên kinh doanh tphcm": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng designer hcm": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng kế toán đồng nai": [
+"Kế toán / Kiểm toán"
+],
+"financial analyst tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng du lịch tphcm": [
+"Du lịch"
+],
+"tuyển dụng it hà nội": [
+"CNTT - Phần mềm"
+],
+"kiểm soát nội bộ tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng hành chính nhân sự tại hà nội": [
+"Nhân sự"
+],
+"việc làm bảo trì bình dương": [
+"Bảo trì / Sửa chữa"
+],
+"tuyển dụng kỹ sư xây dựng tại hà nội": [
+"Xây dựng"
+],
+"purchasing staff": [
+"Bán hàng / Kinh doanh"
+],
+"công ty tài chính tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"việc làm ô tô tphcm": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyen dung tester": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng ngân hàng nam định": [
+"Ngân hàng"
+],
+"công ty logistics tuyển dụng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển nhân viên mua hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ thuật viên xét nghiệm tại tphcm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng ngân hàng đồng tháp": [
+"Ngân hàng"
+],
+"tuyển dụng planning": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển trade marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng tester đà nẵng": [
+"CNTT - Phần mềm"
+],
+"việc làm chăm sóc khách hàng tphcm": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng product marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng digital marketing tphcm": [
+"Tiếp thị / Marketing"
+],
+"việc làm nông nghiệp tphcm": [
+"Nông nghiệp"
+],
+"tuyển dụng production manager": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm phân tích dữ liệu": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng business development": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng công nghệ thực phẩm cần thơ": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"tuyển dụng đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng chuyên viên truyền thông": [
+"Tiếp thị / Marketing"
+],
+"việc làm an toàn lao động": [
+"An toàn lao động"
+],
+"tuyển dụng quản lý an ninh": [
+"An ninh / Bảo vệ"
+],
+"tuyển dụng .net developer": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng trình dược viên etc": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng lễ tân tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng employer branding": [
+"Tiếp thị / Marketing"
+],
+"product marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"việc làm ngành hoá": [
+"Hóa học"
+],
+"nhân viên tài chính": [
+"Tài chính / Đầu tư"
+],
+"chuyên viên truyền thông": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng trợ giảng tiếng anh tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng ngành may": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng kế hoạch sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm tester": [
+"CNTT - Phần mềm"
+],
+"sale logistics tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng admin văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng backend": [
+"CNTT - Phần mềm"
+],
+"việc làm tổ chức sự kiện": [
+"Tổ chức sự kiện"
+],
+"tuyển dụng marketing bất động sản": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngân hàng hải phòng": [
+"Ngân hàng"
+],
+"việc làm lễ tân khách sạn tphcm": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển dụng kế toán công nợ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng lễ tân hành chính": [
+"Hành chính / Thư ký"
+],
+"video editor tuyển dụng": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"tuyển dụng qs": [
+"Xây dựng"
+],
+"tuyển dụng kỹ sư thiết bị y tế": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm merchandiser": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng pháp chế tại hà nội": [
+"Luật / Pháp lý"
+],
+"tuyển dụng logistics hà nội": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng nodejs": [
+"CNTT - Phần mềm"
+],
+"việc làm thiết kế đồ họa": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển giám đốc vận hành": [
+"Quản lý điều hành"
+],
+"viec lam hse": [
+"An toàn lao động"
+],
+"bank tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển luật sư": [
+"Luật / Pháp lý"
+],
+"tuyển dụng operation": [
+"Quản lý điều hành"
+],
+"tuyển dụng developer": [
+"CNTT - Phần mềm"
+],
+"qa tuyển dụng": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng thiết kế cơ khí": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng điện tử viễn thông": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển nhân viên seo": [
+"Tiếp thị / Marketing"
+],
+"nhân viên kinh doanh tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"nhân viên kế hoạch": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm sales admin": [
+"Bán hàng / Kinh doanh"
+],
+"công ty mỹ phẩm tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm tiếng nhật bình dương": [
+"Biên phiên dịch"
+],
+"việc làm qa thực phẩm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng kỹ sư qs": [
+"Xây dựng"
+],
+"tìm việc làm kế toán": [
+"Kế toán / Kiểm toán"
+],
+"ui/ux designer tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng quản lý vận hành": [
+"Quản lý điều hành"
+],
+"việc làm trưởng phòng nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng kiểm soát viên ngân hàng": [
+"Ngân hàng"
+],
+"lab technician tuyển dụng": [
+"Hóa học"
+],
+"tuyển quản lý dự án": [
+"Quản lý điều hành"
+],
+"sale ô tô tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng bảo trì": [
+"Bảo trì / Sửa chữa"
+],
+"việc làm qa": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm it khánh hòa": [
+"CNTT - Phần mềm"
+],
+"tuyển lập trình viên": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng chăm sóc khách hàng hà nội": [
+"Dịch vụ khách hàng"
+],
+"tuyển nhân viên content": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kỹ sư thiết kế kết cấu": [
+"Xây dựng"
+],
+"tuyển dụng kế toán ngân hàng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng nhân viên truyền thông": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng chuyên viên pháp chế": [
+"Luật / Pháp lý"
+],
+"tuyển dụng kỹ sư hóa học": [
+"Hóa học"
+],
+"tuyển chuyên viên tuyển dụng": [
+"Nhân sự"
+],
+"tuyển dụng thiết kế đồ họa bình dương": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng chuyên viên pháp lý": [
+"Luật / Pháp lý"
+],
+"việc làm tiếng anh cần thơ": [
+"Biên phiên dịch"
+],
+"tuyển dụng qa thực phẩm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm tiếng nhật n3": [
+"Biên phiên dịch"
+],
+"việc làm lễ tân": [
+"Hành chính / Thư ký"
+],
+"việc làm it support": [
+"CNTT - Phần cứng / Mạng"
+],
+"tuyển dụng kỹ sư thiết kế điện": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng manual tester": [
+"CNTT - Phần mềm"
+],
+"cần tuyển gấp kế toán trưởng": [
+"Kế toán / Kiểm toán"
+],
+"c&b manager": [
+"Nhân sự"
+],
+"việc làm kiểm soát nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng dược sĩ đà nẵng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng nguồn vốn": [
+"Tài chính / Đầu tư"
+],
+"tuyển trưởng phòng it": [
+"CNTT - Phần mềm"
+],
+"ui ux designer tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển ba": [
+"CNTT - Phần mềm"
+],
+"việc làm kế toán kho": [
+"Kế toán / Kiểm toán"
+],
+"tuyen dung flutter": [
+"CNTT - Phần mềm"
+],
+"công ty dược phẩm tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng logistics đà nẵng": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"automation test tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"digital marketing tuyen dung": [
+"Tiếp thị / Marketing"
+],
+"farm nông nghiệp tuyển dụng": [
+"Nông nghiệp"
+],
+"tuyển dụng copywriter": [
+"Tiếp thị / Marketing"
+],
+"tìm việc thiết kế đồ họa": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển quản lý": [
+"Quản lý điều hành"
+],
+"tuyển dụng nhân viên seo": [
+"Tiếp thị / Marketing"
+],
+"tuyển content creator": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng sân bay tân sơn nhất": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm thiết kế cơ khí": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng giáo viên hà nội": [
+"Giáo dục / Đào tạo"
+],
+"việc làm xây dựng an giang": [
+"Xây dựng"
+],
+"việc làm qa qc": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng kế toán bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng content seo": [
+"Tiếp thị / Marketing"
+],
+"java job": [
+"CNTT - Phần mềm"
+],
+"việc làm trắc đạc": [
+"Trắc địa / Địa Chất"
+],
+"tuyển dụng nhân viên hành chính văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng golang": [
+"CNTT - Phần mềm"
+],
+"tuyển product owner": [
+"CNTT - Phần mềm"
+],
+"nhân viên tiếng trung": [
+"Biên phiên dịch"
+],
+"seo tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển nhân viên logistics": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển it helpdesk": [
+"CNTT - Phần cứng / Mạng"
+],
+"việc làm bảo trì": [
+"Bảo trì / Sửa chữa"
+],
+"tuyển cửa hàng trưởng": [
+"Bán lẻ / Bán sỉ"
+],
+"việc làm kế hoạch sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm qa qc thực phẩm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng giáo viên tiếng anh hà nội": [
+"Giáo dục / Đào tạo"
+],
+"tuyển kiểm toán viên": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng xnk": [
+"Xuất nhập khẩu"
+],
+"trợ giảng tiếng anh tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển thủ kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển ui ux designer": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"việc làm hàng hải": [
+"Hàng hải"
+],
+"việc làm hành chính văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng hỗ trợ tín dụng ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng trưởng nhóm chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"việc làm xây dựng tây ninh": [
+"Xây dựng"
+],
+"nodejs tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"customer service job": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng sale admin thủ đức": [
+"Bán hàng / Kinh doanh"
+],
+"hr executive": [
+"Nhân sự"
+],
+"tuyển giao dịch viên ngân hàng": [
+"Ngân hàng"
+],
+"nhân viên vận hành": [
+"Quản lý điều hành"
+],
+"tuyển dụng thiết kế đồ họa cần thơ": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"nhân viên văn phòng tiếng trung": [
+"Hành chính / Thư ký"
+],
+"việc làm khách sạn đà nẵng": [
+"Nhà hàng / Khách sạn"
+],
+"giám đốc hành chính nhân sự": [
+"Nhân sự"
+],
+"tuyển dụng kế toán mới ra trường": [
+"Kế toán / Kiểm toán"
+],
+"chuyên viên hành chính": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm quản lý sản xuất tại bình dương": [
+"Sản xuất / Vận hành sản xuất"
+],
+"nhân viên điều phối": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tìm việc content": [
+"Tiếp thị / Marketing"
+],
+"devops job": [
+"CNTT - Phần mềm"
+],
+"chủ đầu tư tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"social media executive": [
+"Tiếp thị / Marketing"
+],
+"việc làm điều phối": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng nhân viên digital marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển chuyên viên nhân sự": [
+"Nhân sự"
+],
+"kế toán tổng hợp tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển giảng viên cao đẳng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng nhân viên kế hoạch sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển graphic designer": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển 3d artist": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"chuyên viên đối soát": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng bếp trưởng": [
+"Nhà hàng / Khách sạn"
+],
+"kế toán thanh toán tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"business development tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"nhân viên kinh doanh nội thất": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng qa call center": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng warehouse": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng cnc": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng nhân viên thư viện trường học": [
+"Thư viện"
+],
+"marketing dược tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"nhân viên phòng lab": [
+"Hóa học"
+],
+"việc làm kỹ sư cầu đường": [
+"Xây dựng"
+],
+"tuyển giáo viên mỹ thuật": [
+"Giáo dục / Đào tạo"
+],
+"tuyển chỉ huy trưởng công trình": [
+"Xây dựng"
+],
+"tuyển dụng quản lý chất lượng bệnh viện": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm nhà máy": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng tài chính doanh nghiệp": [
+"Tài chính / Đầu tư"
+],
+"tuyen dung ngan hang": [
+"Ngân hàng"
+],
+"tuyển nhân viên tuyển dụng": [
+"Nhân sự"
+],
+"siêu thị tuyển dụng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển hướng dẫn viên du lịch": [
+"Du lịch"
+],
+"việc làm bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển gia sư tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"gis tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng siêu thị": [
+"Bán lẻ / Bán sỉ"
+],
+"thiết kế đồ họa tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển nhân viên thu ngân": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng cửa hàng tiện lợi": [
+"Bán lẻ / Bán sỉ"
+],
+"nhân viên giám sát camera": [
+"An ninh / Bảo vệ"
+],
+"tuyển nhân viên hành chính nhân sự": [
+"Nhân sự"
+],
+"dược sĩ bệnh viện tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"it comtor tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển sale bất động sản": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kỹ thuật viên xét nghiệm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng bartender": [
+"Nhà hàng / Khách sạn"
+],
+"việc làm công nghệ thông tin": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng chuyên viên tâm lý": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm truyền thông": [
+"Tiếp thị / Marketing"
+],
+"việc làm gia sư": [
+"Giáo dục / Đào tạo"
+],
+"nhân viên tiếng hàn": [
+"Biên phiên dịch"
+],
+"nhân viên kinh doanh bất động sản": [
+"Bán hàng / Kinh doanh"
+],
+"nhân viên đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"dược tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng điều phối": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng nhân viên lễ tân": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng trắc đạc": [
+"Trắc địa / Địa Chất"
+],
+"tuyển nhập liệu": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng phòng khám": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"cửa hàng tiện lợi tuyển dụng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển content seo": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng key account manager": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm xét nghiệm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"thu ngân tuyển dụng": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng barista": [
+"Nhà hàng / Khách sạn"
+],
+"tuyển thiết kế": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tìm việc thợ hàn": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"nhân viên văn thư": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng quản lý tòa nhà": [
+"Bất động sản"
+],
+"thiết kế website tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"nhân viên telesale": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng giám sát an toàn": [
+"An toàn lao động"
+],
+"telesale tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển nhân viên bán hàng siêu thị": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng nhân viên kế toán": [
+"Kế toán / Kiểm toán"
+],
+"nhân viên thiết kế": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển fresher java": [
+"CNTT - Phần mềm"
+],
+"tuyển telesale": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ thuật máy tính": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng thư ký dự án": [
+"Hành chính / Thư ký"
+],
+"nhân viên content marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kinh doanh quốc tế": [
+"Bán hàng / Kinh doanh"
+],
+"nhân viên kế hoạch sản xuất tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển nhân viên trực page": [
+"Tiếp thị / Marketing"
+],
+"tuyển nhân viên pha chế": [
+"Nhà hàng / Khách sạn"
+],
+"việc làm giám sát camera": [
+"An ninh / Bảo vệ"
+],
+"việc làm trợ giảng tiếng anh": [
+"Giáo dục / Đào tạo"
+],
+"công ty truyền thông tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"zeit media tuyển dụng": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"j&t express tuyển dụng nhân viên bưu cục": [
+"Bưu chính viễn thông"
+],
+"việc làm kế toán tại đà nẵng": [
+"Kế toán / Kiểm toán"
+],
+"viec lam it hai phong": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nhân viên xuất nhập khẩu bình dương": [
+"Xuất nhập khẩu"
+],
+"việc làm kế toán tại bình dương": [
+"Kế toán / Kiểm toán"
+],
+"tuyển kế toán tại hải phòng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng ngành dược tphcm": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển kế toán nha trang": [
+"Kế toán / Kiểm toán"
+],
+"việc làm it hà nội": [
+"CNTT - Phần mềm"
+],
+"việc làm kế toán đồng nai": [
+"Kế toán / Kiểm toán"
+],
+"việc làm lễ tân tphcm": [
+"Hành chính / Thư ký"
+],
+"việc làm xuất nhập khẩu tại hà nội": [
+"Xuất nhập khẩu"
+],
+"việc làm thủy sản cần thơ": [
+"Thủy sản / Hải sản"
+],
+"tuyển dụng kế toán không yêu cầu kinh nghiệm": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng lễ tân phòng khám": [
+"Hành chính / Thư ký"
+],
+"việc làm flutter": [
+"CNTT - Phần mềm"
+],
+"nhân viên cửa hàng tiện lợi": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển đầu bếp": [
+"Nhà hàng / Khách sạn"
+],
+"automation tester tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"ngân hàng cần thơ tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng văn thư lưu trữ": [
+"Hành chính / Thư ký"
+],
+"nhân viên telesales": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm bác sĩ": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng pccc": [
+"An toàn lao động"
+],
+"tuyển dụng project coordinator": [
+"Quản lý điều hành"
+],
+"tuyển dụng chăm sóc khách hàng bệnh viện": [
+"Dịch vụ khách hàng"
+],
+"việc làm nhôm kính": [
+"Xây dựng"
+],
+"tuyển dụng kế toán tiếng trung": [
+"Kế toán / Kiểm toán"
+],
+"tuyển kiểm toán nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng dược sĩ phòng khám": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm ô tô đà nẵng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"kế toán nội bộ tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"giám sát sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển kế toán tại hà nội": [
+"Kế toán / Kiểm toán"
+],
+"việc làm logistics hà nội": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"bệnh viện thẩm mỹ tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"nhân viên tư vấn bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"giáo viên tiếng anh tuyển dụng tphcm": [
+"Giáo dục / Đào tạo"
+],
+"việc làm marketing tphcm": [
+"Tiếp thị / Marketing"
+],
+"việc làm it hcm": [
+"CNTT - Phần mềm"
+],
+"việc làm hành chính nhân sự tại hà nội": [
+"Nhân sự"
+],
+"tuyển dụng ui ux designer hà nội": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"việc làm kho tphcm": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển nhân viên kho tphcm": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm hành chính nhân sự tphcm": [
+"Nhân sự"
+],
+"việc làm xuất nhập khẩu đà nẵng": [
+"Xuất nhập khẩu"
+],
+"tuyển dụng sale admin tphcm": [
+"Bán hàng / Kinh doanh"
+],
+"công ty kiểm toán tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển nhân viên thu mua tại tphcm": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng chuyên viên iso": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển trợ giảng tiếng anh hà nội": [
+"Giáo dục / Đào tạo"
+],
+"tôi muốn tìm việc làm tại nhà": [
+"Thu mua / Vật tư"
+],
+"tuyển gia sư online": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng gia sư online": [
+"Giáo dục / Đào tạo"
+],
+"sale online tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển sale online": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm online tiếng trung": [
+"Biên phiên dịch"
+],
+"nhân viên nhập liệu tại nhà": [
+"Hành chính / Thư ký"
+],
+"dạy tiếng anh online tuyển dụng": [
+"Biên phiên dịch"
+],
+"tuyển dụng kế toán an giang": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kế toán thanh hóa": [
+"Kế toán / Kiểm toán"
+],
+"việc làm c&b hcm": [
+"Nhân sự"
+],
+"việc làm kế toán bến tre": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng quảng trị": [
+"Xây dựng"
+],
+"việc làm xây dựng tphcm": [
+"Xây dựng"
+],
+"tuyển dụng kiến trúc sư hà nội": [
+"Kiến trúc"
+],
+"ngân hàng bình định tuyển dụng": [
+"Ngân hàng"
+],
+"ngân hàng tiền giang tuyển dụng": [
+"Ngân hàng"
+],
+"ngân hàng tây ninh tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển gia sư tiếng anh online": [
+"Giáo dục / Đào tạo"
+],
+"việc làm kế toán tại nghệ an": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng hse manager": [
+"An toàn lao động"
+],
+"tuyển dụng bds": [
+"Bất động sản"
+],
+"tuyển dụng ngành ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển merchandiser": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển dụng nhân viên chứng từ xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"tuyển dụng giám đốc sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng treasury": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng nhân sự tphcm": [
+"Nhân sự"
+],
+"tuyển nhân viên nhân sự không cần kinh nghiệm tphcm": [
+"Nhân sự"
+],
+"tuyển kỹ sư xây dựng tại hải phòng": [
+"Xây dựng"
+],
+"việc làm pháp lý tphcm": [
+"Luật / Pháp lý"
+],
+"việc làm giáo dục tphcm": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng kỹ sư xây dựng tại tphcm": [
+"Xây dựng"
+],
+"tuyển dụng xuất nhập khẩu tphcm": [
+"Xuất nhập khẩu"
+],
+"sale admin tuyển dụng hcm": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tại nhà hà nội": [
+"Giáo dục / Đào tạo"
+],
+"việc làm thu mua hcm": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm trợ lý giám đốc": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng hse bình dương": [
+"An toàn lao động"
+],
+"tuyển nhân viên bán hàng tphcm": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tiếng nhật tphcm": [
+"Biên phiên dịch"
+],
+"giao dịch viên tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng trade marketing hcm": [
+"Tiếp thị / Marketing"
+],
+"vinmec cần thơ tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng qc bình dương": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng customer service manager": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng c&b tphcm": [
+"Nhân sự"
+],
+"employer branding tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngành thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"việc làm thiết bị y tế": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"việc làm cần đước": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng ngân hàng hà nội": [
+"Ngân hàng"
+],
+"tuyển dụng merchandiser ngành may": [
+"Dệt may / Da giày / Thời trang"
+],
+"việc làm môi trường tphcm": [
+"Môi trường"
+],
+"việc làm ngành môi trường tại tphcm": [
+"Môi trường"
+],
+"việc làm quản lý kho tại tphcm": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm nhân sự tại hà nội": [
+"Nhân sự"
+],
+"content writer tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"việc làm xây dựng tại hà nội": [
+"Xây dựng"
+],
+"tuyển dụng điện gió": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng ux ui": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển đăng ký thuốc": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng it helpdesk tphcm": [
+"CNTT - Phần cứng / Mạng"
+],
+"tuyển dụng ngân hàng nha trang": [
+"Ngân hàng"
+],
+"tuyển dụng it ngân hàng": [
+"Ngân hàng"
+],
+"việc làm nhập liệu online": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng customer service logistics": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng kiến trúc sư tp hcm": [
+"Kiến trúc"
+],
+"tuyển nhân viên bán hàng tại hà nội": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển nhân viên kinh doanh tại hà nội": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển trình dược viên": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm kho bình dương": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm văn phòng đà nẵng": [
+"Hành chính / Thư ký"
+],
+"việc làm ngành gỗ bình dương": [
+"Đồ gỗ"
+],
+"tuyển dụng content writer": [
+"Tiếp thị / Marketing"
+],
+"việc làm công nghệ sinh học tại hà nội": [
+"Công nghệ sinh học"
+],
+"dược cửu long tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm sản xuất bình dương": [
+"Sản xuất / Vận hành sản xuất"
+],
+"quỹ đầu tư tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"viec lam hoa hoc": [
+"Hóa học"
+],
+"tuyển dụng kỹ sư cầu đường": [
+"Xây dựng"
+],
+"tuyển dụng phát triển dự án": [
+"Bất động sản"
+],
+"digital marketing job": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngân hàng tiền giang": [
+"Ngân hàng"
+],
+"tuyển dụng xuất nhập khẩu hà nội": [
+"Xuất nhập khẩu"
+],
+"việc làm freelancer nhập liệu": [
+"Hành chính / Thư ký"
+],
+"việc làm giờ hành chính": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kỹ sư cơ điện": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng trợ lý tổng giám đốc": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng business analyst hà nội": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nhân viên sale": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm kỹ sư xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng marketing dược": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng dược sĩ đại học": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển dụng kiến trúc sư quy hoạch": [
+"Kiến trúc"
+],
+"tuyển dụng hr manager": [
+"Nhân sự"
+],
+"việc làm kế toán quảng ngãi": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư xây dựng tại nghệ an": [
+"Xây dựng"
+],
+"tuyển dụng nhân viên văn phòng bình dương": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng chuyên viên thẩm định giá": [
+"Tài chính / Đầu tư"
+],
+"việc làm hr": [
+"Nhân sự"
+],
+"nhân viên kinh doanh quốc tế": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng ngân hàng huế": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng bình dương": [
+"Ngân hàng"
+],
+"tuyển dụng dịch vụ khách hàng": [
+"Dịch vụ khách hàng"
+],
+"tuyển copywriter": [
+"Tiếp thị / Marketing"
+],
+"việc làm kế toán tại huế": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm content": [
+"Tiếp thị / Marketing"
+],
+"tuyển data engineer": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng phiên dịch tiếng trung": [
+"Biên phiên dịch"
+],
+"tuyển dụng tư vấn du học": [
+"Tư vấn"
+],
+"tổ chức sự kiện tuyển dụng": [
+"Tổ chức sự kiện"
+],
+"việc làm cnc bình dương": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm admin": [
+"Hành chính / Thư ký"
+],
+"hàng không tuyển dụng": [
+"Hàng không"
+],
+"tập đoàn dầu khí việt nam tuyển dụng": [
+"Dầu khí"
+],
+"tuyển project manager": [
+"Quản lý điều hành"
+],
+"tuyển dụng quản lý toà nhà": [
+"Bất động sản"
+],
+"tuyển content writer": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kỹ sư ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng kỹ sư xây dựng tại huế": [
+"Xây dựng"
+],
+"tuyển nhân viên seo hồ chí minh": [
+"Tiếp thị / Marketing"
+],
+"tuyển nhân viên thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm tiếng anh hà nội": [
+"Biên phiên dịch"
+],
+"tuyển dụng giám đốc nhà máy": [
+"Dệt may / Da giày / Thời trang"
+],
+"business analyst fresher tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng nhân viên đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển nhân viên tiếng trung": [
+"Biên phiên dịch"
+],
+"tuyen dung giao vien tieng anh": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng it quảng ninh": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng trainer": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng data analyst hà nội": [
+"CNTT - Phần mềm"
+],
+"việc làm kiến trúc sư": [
+"Kiến trúc"
+],
+"tuyển dụng kỹ sư thiết kế cơ khí": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"việc làm xây dựng tại bà rịa vũng tàu": [
+"Xây dựng"
+],
+"việc làm hoá học": [
+"Hóa học"
+],
+"tuyển dụng bảo hiểm phi nhân thọ": [
+"Bảo hiểm"
+],
+"việc làm pháp lý": [
+"Luật / Pháp lý"
+],
+"việc làm data engineer": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng sale logistics": [
+"Bán hàng / Kinh doanh"
+],
+"kế toán dịch vụ tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm văn phòng cần thơ": [
+"Hành chính / Thư ký"
+],
+"việc làm hành chính nhân sự đà nẵng": [
+"Nhân sự"
+],
+"tuyển dụng chuyên viên xử lý nợ": [
+"Ngân hàng"
+],
+"bim tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"ngân hàng gia lai tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm tự động hoá": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng designer đà nẵng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng dược sĩ mới nhất": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyen giao vien tieng anh": [
+"Giáo dục / Đào tạo"
+],
+"tuyển nhân viên sale": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm kế toán tại hải dương": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng tại hải dương": [
+"Xây dựng"
+],
+"tuyển dụng nhân viên tài chính": [
+"Tài chính / Đầu tư"
+],
+"tuyển trưởng phòng kho vận": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm xây dựng thái nguyên": [
+"Xây dựng"
+],
+"tuyển dụng cfo": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng trưởng phòng tài chính": [
+"Tài chính / Đầu tư"
+],
+"production engineer": [
+"Sản xuất / Vận hành sản xuất"
+],
+"nhân viên admin": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kinh tế xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng nhân viên hse": [
+"An toàn lao động"
+],
+"văn phòng luật sư tuyển dụng": [
+"Luật / Pháp lý"
+],
+"reactjs tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"việc làm xây dựng phú yên": [
+"Xây dựng"
+],
+"tìm việc kế toán trưởng": [
+"Kế toán / Kiểm toán"
+],
+"tìm việc làm tiếng trung": [
+"Biên phiên dịch"
+],
+"project assistant tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"tuyển nhân viên đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng kiến trúc sư cảnh quan": [
+"Kiến trúc"
+],
+"truyền thông tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển trưởng phòng chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"việc làm sale": [
+"Bán hàng / Kinh doanh"
+],
+"công ty thiết bị y tế tuyển dụng": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng telesales": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng network engineer": [
+"CNTT - Phần cứng / Mạng"
+],
+"việc làm r&d thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"tuyển dụng kiểm toán viên": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng nhân viên iso": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển giám đốc kinh doanh miền bắc": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng nhân viên tư vấn": [
+"Tư vấn"
+],
+"tuyển quản lý khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"việc làm xây dựng khánh hòa": [
+"Xây dựng"
+],
+"tuyen dung duoc si": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"tuyển nhân viên kinh doanh thiết bị y tế": [
+"Bán hàng / Kinh doanh"
+],
+"tìm việc quản lý kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng ngành hóa": [
+"Hóa học"
+],
+"việc làm thủ kho": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"du lịch tuyển dụng": [
+"Du lịch"
+],
+"tuyển dụng sales": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ sư nông nghiệp": [
+"Nông nghiệp"
+],
+"việc làm điện tử viễn thông": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng bank": [
+"Ngân hàng"
+],
+"tìm việc sale admin": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng nhân viên qa": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm cơ khí đồng nai": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm điện tử": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tìm việc nhân viên kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"system admin tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"việc làm kỹ sư nông nghiệp": [
+"Nông nghiệp"
+],
+"ui ux tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng trợ lý dự án": [
+"Hành chính / Thư ký"
+],
+"nhân viên cskh": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng nhân viên r&d thực phẩm": [
+"Thực phẩm / Đồ uống"
+],
+"media tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"front end tuyển dụng": [
+"CNTT - Phần mềm"
+],
+"việc làm ngành hóa học": [
+"Hóa học"
+],
+"viec lam kho van": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng mep": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm thuỷ sản": [
+"Thủy sản / Hải sản"
+],
+"nhân viên tổ chức sự kiện": [
+"Tổ chức sự kiện"
+],
+"việc làm ecommerce": [
+"Thương mại điện tử"
+],
+"tuyển dụng nhân viên phòng lab": [
+"Hóa học"
+],
+"tiếng trung tuyển dụng": [
+"Biên phiên dịch"
+],
+"việc làm phiên dịch tiếng hàn": [
+"Biên phiên dịch"
+],
+"giao dịch viên ngân hàng tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng ai": [
+"CNTT - Phần mềm"
+],
+"trưởng phòng sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển producer": [
+"Quảng cáo / Đối ngoại / Truyền thông"
+],
+"nhân viên thu mua tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm marketing hải phòng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng content marketing hà nội": [
+"Tiếp thị / Marketing"
+],
+"trưởng phòng bảo trì": [
+"Bảo trì / Sửa chữa"
+],
+"việc làm tự động hóa tphcm": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng kỹ thuật điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng it helpdesk đà nẵng": [
+"CNTT - Phần cứng / Mạng"
+],
+"việc làm quản lý": [
+"Quản lý điều hành"
+],
+"việc làm sự kiện": [
+"Tổ chức sự kiện"
+],
+"tuyển seo leader": [
+"Tiếp thị / Marketing"
+],
+"sale b2b tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm thang máy": [
+"Dệt may / Da giày / Thời trang"
+],
+"tuyển thẩm định giá": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng điều dưỡng hà nội": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng pháp chế doanh nghiệp": [
+"Luật / Pháp lý"
+],
+"việc làm qc": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm thiết kế nội thất": [
+"Nội ngoại thất"
+],
+"tuyển dụng nội thất": [
+"Nội ngoại thất"
+],
+"tuyển dụng kỹ sư điện tử": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng qc cần thơ": [
+"Quản lý chất lượng (QA/QC)"
+],
+"marketing leader": [
+"Tiếp thị / Marketing"
+],
+"tìm việc digital marketing": [
+"Tiếp thị / Marketing"
+],
+"việc làm thẩm định giá": [
+"Tài chính / Đầu tư"
+],
+"tuyển phiên dịch tiếng hàn": [
+"Biên phiên dịch"
+],
+"tuyển dụng kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"trưởng phòng thu mua": [
+"Bán hàng / Kinh doanh"
+],
+"tuyen dung erp": [
+"CNTT - Phần mềm"
+],
+"việc làm nhà hàng khách sạn": [
+"Nhà hàng / Khách sạn"
+],
+"nhân viên hỗ trợ kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tuyen dung java": [
+"CNTT - Phần mềm"
+],
+"tuyển thư ký": [
+"Hành chính / Thư ký"
+],
+"nhân viên kho vận": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm hành chính nhân sự cần thơ": [
+"Nhân sự"
+],
+"tuyển dụng phiên dịch tiếng anh": [
+"Biên phiên dịch"
+],
+"tuyển dụng account manager": [
+"Bán hàng / Kinh doanh"
+],
+"tuyen dung it helpdesk": [
+"CNTT - Phần cứng / Mạng"
+],
+"chuyên viên xuất nhập khẩu": [
+"Xuất nhập khẩu"
+],
+"tuyển dụng kỹ sư kinh tế xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng data analyst fresher": [
+"CNTT - Phần mềm"
+],
+"tuyển điều phối": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng front end developer": [
+"CNTT - Phần mềm"
+],
+"thư ký giám đốc": [
+"Hành chính / Thư ký"
+],
+"thang máy tuyển dụng": [
+"Dệt may / Da giày / Thời trang"
+],
+"việc làm trắc địa": [
+"Trắc địa / Địa Chất"
+],
+"việc làm tiếng trung part time": [
+"Biên phiên dịch"
+],
+"việc làm tiếng trung quận 7": [
+"Biên phiên dịch"
+],
+"tuyển kế toán ngân hàng": [
+"Kế toán / Kiểm toán"
+],
+"trưởng phòng đào tạo": [
+"Giáo dục / Đào tạo"
+],
+"kỹ sư cơ khí tuyển dụng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng báo chí": [
+"Truyền hình / Báo chí / Biên tập"
+],
+"event executive": [
+"Tổ chức sự kiện"
+],
+"tuyển dụng giám sát xây dựng": [
+"Xây dựng"
+],
+"công ty điện tử tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"marketing director": [
+"Tiếp thị / Marketing"
+],
+"nhà máy điện tuyển dụng": [
+"Sản xuất / Vận hành sản xuất",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng kế toán kho": [
+"Kế toán / Kiểm toán"
+],
+"designer tuyển dụng": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng nhân viên tư vấn tuyển sinh": [
+"Tư vấn"
+],
+"việc làm thiết kế": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng tổng đài viên": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng back office ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng biên tập": [
+"Truyền hình / Báo chí / Biên tập"
+],
+"việc làm vận tải": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng facebook ads": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng xây dựng đà nẵng": [
+"Xây dựng"
+],
+"tuyển dụng quản lý kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"nhân viên thu mua không yêu cầu kinh nghiệm": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng full stack developer": [
+"CNTT - Phần mềm"
+],
+"tuyển kế toán công trình": [
+"Kế toán / Kiểm toán",
+"Xây dựng"
+],
+"giám sát bán hàng kênh mt": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kiểm soát nội bộ ngân hàng": [
+"Ngân hàng"
+],
+"kế toán bán hàng tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ sư cơ khí tại đà nẵng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm nodejs": [
+"CNTT - Phần mềm"
+],
+"vnvc tuyển dụng nhân viên chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng ui/ux designer hà nội": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển dụng dự toán": [
+"Xây dựng"
+],
+"việc làm ngành công nghệ thực phẩm tại hà nội": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"việc làm kết cấu thép": [
+"Xây dựng"
+],
+"nhiệt điện tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng hội sở ngân hàng": [
+"Ngân hàng"
+],
+"việc làm hành chính ở tân an": [
+"Hành chính / Thư ký"
+],
+"việc làm cơ khí đà nẵng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm ngành hóa tại thành phố hồ chí minh": [
+"Hóa học"
+],
+"tuyển dụng mua hàng bình dương": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm cnc tphcm": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng data analyst hcm": [
+"CNTT - Phần mềm"
+],
+"tuyển dụng ngân hàng quảng ninh": [
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư cơ khí chế tạo máy": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm tiếng hàn đồng nai": [
+"Biên phiên dịch"
+],
+"việc làm xây dựng bình thuận": [
+"Xây dựng"
+],
+"tuyển dụng plc": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng thu hồi nợ ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng sale b2b": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kết cấu thép": [
+"Xây dựng"
+],
+"kỹ sư công trình": [
+"Xây dựng"
+],
+"tuyển dụng kế toán logistics": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng c&b hà nội": [
+"Nhân sự"
+],
+"việc làm xây dựng đồng nai": [
+"Xây dựng"
+],
+"tuyển dụng giám sát cơ điện": [
+"Cơ khí / Ô tô / Tự động hóa",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng giám sát kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm vận hành máy bình dương": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển thư ký công trình": [
+"Hành chính / Thư ký",
+"Xây dựng"
+],
+"tuyển dụng hr không kinh nghiệm": [
+"Nhân sự"
+],
+"việc làm cơ khí hà nội": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng lễ tân hà nội": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng ba ngân hàng": [
+"Ngân hàng"
+],
+"kế toán trường học tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"ngân hàng bình thuận tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển livestream bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng it phần cứng tphcm": [
+"CNTT - Phần cứng / Mạng"
+],
+"việc làm logistics bình dương": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm sự kiện hà nội": [
+"Tổ chức sự kiện"
+],
+"tuyển dụng kế toán hà nam": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng thiết kế đồ họa tp hcm": [
+"Mỹ thuật / Nghệ thuật / Thiết kế"
+],
+"tuyển trưởng phòng dịch vụ khách hàng": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng admin officer": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng xét nghiệm tp hcm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng điện lạnh": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng kỹ sư máy xây dựng": [
+"Xây dựng"
+],
+"lễ tân toà nhà tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"việc làm xây dựng daklak": [
+"Xây dựng"
+],
+"kỹ sư sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng truyền thông nội bộ tphcm": [
+"Tiếp thị / Marketing"
+],
+"solar tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"ngân hàng đồng tháp tuyển dụng": [
+"Ngân hàng"
+],
+"kỹ sư cơ điện tử": [
+"Cơ khí / Ô tô / Tự động hóa",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng kế toán nghệ an": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng lễ tân cần thơ": [
+"Hành chính / Thư ký"
+],
+"viec lam cnc": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng cơ điện tử": [
+"Cơ khí / Ô tô / Tự động hóa",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm dự toán nội thất tại tp hcm": [
+"Xây dựng"
+],
+"tuyển dụng quản đốc sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng qa/qc xây dựng": [
+"Xây dựng"
+],
+"tuyển chỉ huy trưởng công trình tại đà nẵng": [
+"Xây dựng"
+],
+"content executive": [
+"Tiếp thị / Marketing"
+],
+"trưởng phòng tuyển dụng": [
+"Nhân sự"
+],
+"tuyển dụng chăm sóc khách hàng ngân hàng": [
+"Ngân hàng",
+"Dịch vụ khách hàng"
+],
+"việc làm xưởng in": [
+"In ấn / Xuất bản"
+],
+"tuyển dụng ngân hàng tây ninh": [
+"Ngân hàng"
+],
+"automation engineer": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm ngành may tại hà nội": [
+"Dệt may / Da giày / Thời trang"
+],
+"việc làm kế toán hưng yên": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư xây dựng ở quy nhơn": [
+"Xây dựng"
+],
+"plant manager": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng giám đốc truyền thông": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngân hàng bắc ninh": [
+"Ngân hàng"
+],
+"chủ đầu tư tuyển dụng kỹ sư mep": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng vận hành nhà máy điện": [
+"Sản xuất / Vận hành sản xuất",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"nhân viên kinh doanh vật liệu xây dựng": [
+"Bán hàng / Kinh doanh",
+"Xây dựng"
+],
+"tuyển sale thị trường": [
+"Bán hàng / Kinh doanh"
+],
+"costing accountant": [
+"Kế toán / Kiểm toán"
+],
+"recruitment consultant": [
+"Nhân sự"
+],
+"tuyển dụng bảo trì điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng giám đốc siêu thị": [
+"Bán lẻ / Bán sỉ"
+],
+"nhân viên nhập liệu tiếng anh": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kỹ sư hóa học tphcm": [
+"Hóa học"
+],
+"ngân hàng nha trang tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm ngân hàng nha trang": [
+"Ngân hàng"
+],
+"tuyển dụng hr tphcm": [
+"Nhân sự"
+],
+"việc làm ngành hóa tại hà nội": [
+"Hóa học"
+],
+"tuyển dụng kế toán trưởng tại đà nẵng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư xây dựng tại bắc ninh": [
+"Xây dựng"
+],
+"việc làm cơ khí vũng tàu": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng kế toán quảng ninh": [
+"Kế toán / Kiểm toán"
+],
+"việc làm kế toán thủ đức": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng ngân hàng số": [
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư điện tử viễn thông": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm xây dựng phú quốc": [
+"Xây dựng"
+],
+"việc làm xây dựng tiền giang": [
+"Xây dựng"
+],
+"tuyển dụng quản lý siêu thị": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng chỉ huy trưởng": [
+"Xây dựng"
+],
+"việc làm tư vấn giám sát xây dựng": [
+"Xây dựng"
+],
+"điện lực tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng giám sát xây dựng chủ đầu tư": [
+"Tài chính / Đầu tư",
+"Xây dựng"
+],
+"tuyển dụng hr admin": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"việc làm sau giờ hành chính": [
+"Hành chính / Thư ký"
+],
+"việc làm cố vấn dịch vụ ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng thủ quỹ ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng bảo trì bình dương": [
+"Bảo trì / Sửa chữa"
+],
+"việc làm y tế hà nội": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng auditor": [
+"Kế toán / Kiểm toán"
+],
+"việc làm kế toán tiền giang": [
+"Kế toán / Kiểm toán"
+],
+"tuyển kế toán xây dựng": [
+"Kế toán / Kiểm toán",
+"Xây dựng"
+],
+"tuyển dụng kĩ sư cơ khí": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"nhân viên hành chính tổng hợp": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng lập trình plc": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng kỹ sư điện bình dương": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"kỹ sư hệ thống điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"office manager": [
+"Hành chính / Thư ký"
+],
+"bệnh viện tuyển dụng nhân viên hành chính": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng quản lý dự an xây dựng": [
+"Xây dựng"
+],
+"admin manager": [
+"Hành chính / Thư ký"
+],
+"nhà máy sản xuất dược phẩm tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm ô tô hà nội": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng kỹ sư cơ khí tphcm": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"nhân viên kinh doanh bình dương": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng call center tphcm": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng lễ tân quận 7": [
+"Hành chính / Thư ký"
+],
+"trợ lý hành chính": [
+"Hành chính / Thư ký"
+],
+"marketing admin": [
+"Hành chính / Thư ký",
+"Tiếp thị / Marketing"
+],
+"tuyển dụng chứng khoán hà nội": [
+"Tài chính / Đầu tư"
+],
+"việc làm cơ khí thủ đức": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng ngân hàng tại thanh hóa": [
+"Ngân hàng"
+],
+"việc làm thu ngân tphcm": [
+"Bán lẻ / Bán sỉ"
+],
+"việc làm cơ khí cần thơ": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"ngân hàng phú yên tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng bến tre": [
+"Ngân hàng"
+],
+"việc làm cơ khí bình định": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm kỹ sư cầu đường tại tphcm": [
+"Xây dựng"
+],
+"kỹ sư điện điện tử": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"nhân viên kinh doanh tiếng trung": [
+"Bán hàng / Kinh doanh"
+],
+"seo leader": [
+"Tiếp thị / Marketing"
+],
+"tuyển giảng viên kế toán": [
+"Kế toán / Kiểm toán"
+],
+"cost accountant": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kế toán kiểm toán": [
+"Kế toán / Kiểm toán"
+],
+"việc làm nhân viên giao nhận": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng khuôn mẫu": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng văn thư lưu trữ tại hà nội": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng nhân sự nha trang": [
+"Nhân sự"
+],
+"ngân hàng thái nguyên tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư cơ điện đà nẵng": [
+"Cơ khí / Ô tô / Tự động hóa",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm quận 7 giờ hành chính": [
+"Hành chính / Thư ký"
+],
+"chuyên viên tư vấn ngân hàng": [
+"Ngân hàng"
+],
+"việc làm thực phẩm tại hà nội": [
+"Công nghệ thực phẩm / Dinh dưỡng"
+],
+"việc làm bảo trì tại bình dương": [
+"Bảo trì / Sửa chữa"
+],
+"siêu thị cần thơ tuyển dụng": [
+"Bán lẻ / Bán sỉ"
+],
+"việc làm bảo trì điện tphcm": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"admin assistant": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng nhân viên nhân sự tiền lương c&b": [
+"Nhân sự"
+],
+"tuyển dụng trưởng phòng sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"kỹ sư thiết kế kết cấu thép": [
+"Xây dựng"
+],
+"chủ đầu tư bất động sản tuyển dụng": [
+"Bất động sản",
+"Tài chính / Đầu tư"
+],
+"tuyển dụng kỹ sư xây dựng chủ đầu tư": [
+"Tài chính / Đầu tư",
+"Xây dựng"
+],
+"kiểm soát nội bộ ngân hàng tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng seo leader": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng nhà máy điện": [
+"Sản xuất / Vận hành sản xuất",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm hành chính từ thứ 2 đến thứ 6": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng sales b2b": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển giám sát sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng production house": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng kỹ sư thiết kế xây dựng": [
+"Xây dựng"
+],
+"tuyển kỹ sư thiết kế kết cấu": [
+"Xây dựng"
+],
+"c&b supervisor": [
+"Nhân sự"
+],
+"trade marketing executive tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"production engineer tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm sale engineer": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ sư điện công nghiệp": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển thủ kho công trình": [
+"Xây dựng"
+],
+"tuyển dụng kiểm soát sau ngân hàng": [
+"Ngân hàng"
+],
+"giám đốc kinh doanh miền bắc": [
+"Bán hàng / Kinh doanh"
+],
+"administrative coordinator": [
+"Hành chính / Thư ký"
+],
+"tuyển content manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng sale kênh gt": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng lễ tân ngân hàng": [
+"Hành chính / Thư ký",
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư tư vấn giám sát m&e": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"accounting staff": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng thư ký khoa trường đại học": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kiểm toán độc lập": [
+"Kế toán / Kiểm toán"
+],
+"key account manager logistics": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển nhân viên marketing không cần kinh nghiệm": [
+"Tiếp thị / Marketing"
+],
+"accountant executive": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng hỗ trợ kinh doanh ngân hàng": [
+"Bán hàng / Kinh doanh",
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm cơ khí bến lức": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"production assistant manager": [
+"Sản xuất / Vận hành sản xuất"
+],
+"bank officer": [
+"Ngân hàng"
+],
+"treasury manager": [
+"Tài chính / Đầu tư"
+],
+"phó giám đốc sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm sales manager": [
+"Bán hàng / Kinh doanh"
+],
+"head of customer service": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng quản lý chăm sóc khách hàng": [
+"Dịch vụ khách hàng"
+],
+"hr senior executive": [
+"Nhân sự"
+],
+"content qa jobs": [
+"Tiếp thị / Marketing"
+],
+"nhân viên kinh doanh kỹ thuật": [
+"Bán hàng / Kinh doanh"
+],
+"hiring quantity surveyor": [
+"Xây dựng"
+],
+"sales analyst": [
+"Bán hàng / Kinh doanh"
+],
+"senior production executive": [
+"Sản xuất / Vận hành sản xuất"
+],
+"công ty sản xuất tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng thiết kế ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng ngân hàng daklak": [
+"Ngân hàng"
+],
+"việc làm đầu tư": [
+"Tài chính / Đầu tư"
+],
+"fp&a tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng hrbp manager": [
+"Nhân sự"
+],
+"nhân viên ngân quỹ ngân hàng": [
+"Ngân hàng"
+],
+"big 4 kiểm toán tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng back office bảo hiểm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng internal audit": [
+"Kế toán / Kiểm toán"
+],
+"tuyển kế toán công trường": [
+"Kế toán / Kiểm toán"
+],
+"nhân viên kinh doanh yakult": [
+"Bán hàng / Kinh doanh"
+],
+"sales operation tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"senior brand manager": [
+"Tiếp thị / Marketing"
+],
+"production planning tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"công ty fdi tuyển dụng kế toán": [
+"Kế toán / Kiểm toán"
+],
+"ngân hàng trung quốc tuyển dụng": [
+"Ngân hàng"
+],
+"production planner manager": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng production": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng dược sĩ sản xuất": [
+"Dược phẩm / Hóa mỹ phẩm"
+],
+"việc làm quản lý xây dựng": [
+"Xây dựng"
+],
+"tuyển kế toán bệnh viện": [
+"Kế toán / Kiểm toán"
+],
+"tuyển cửa hàng trưởng xăng dầu": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng chuyên viên tài chính nguồn vốn": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng admin bất động sản": [
+"Bất động sản",
+"Hành chính / Thư ký"
+],
+"tuyển dụng sale admin dược phẩm": [
+"Hành chính / Thư ký",
+"Bán hàng / Kinh doanh"
+],
+"tuyển định giá bank": [
+"Ngân hàng"
+],
+"tuyển dụng hành chính nhân sự không kinh nghiệm": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"mechanical engineer tuyển dụng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng marketing bệnh viện": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng khối vận hành ngân hàng": [
+"Ngân hàng"
+],
+"data analyst bank": [
+"Ngân hàng"
+],
+"viec lam investment": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng pet shop": [
+"Bán lẻ / Bán sỉ"
+],
+"nhà máy xi măng kiên lương tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng qc vi sinh nhà máy dược": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển giảng viên marketing": [
+"Tiếp thị / Marketing"
+],
+"công ty tnhh sản xuất hiệp phước thành tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng giám đốc phòng giao dịch ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng marketing du lịch": [
+"Tiếp thị / Marketing"
+],
+"việc làm giám sát sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"sales support tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển lễ tân văn phòng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kế toán dự án": [
+"Kế toán / Kiểm toán"
+],
+"việc làm trưởng phòng sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"nhà máy đường cam ranh tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"crocs tuyển dụng nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm xây dựng miền tây": [
+"Xây dựng"
+],
+"tuyển dụng đấu nối tủ điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng business analyst ngân hàng": [
+"Ngân hàng"
+],
+"ngân hàng bảo lộc tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng phân tích kinh doanh": [
+"Bán hàng / Kinh doanh"
+],
+"tnex finance tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng marketing giáo dục": [
+"Tiếp thị / Marketing"
+],
+"kiểm toán nhà nước tuyển dụng 2026": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng truyền thông ngân hàng": [
+"Ngân hàng"
+],
+"chuyên viên kinh doanh ngoại hối": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng kỹ sư xây dựng tại rạch giá": [
+"Xây dựng"
+],
+"tuyển kỹ sư qs xây dựng": [
+"Xây dựng"
+],
+"tuyển kế toán tại kcn phú mỹ": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng trắc địa công trình": [
+"Xây dựng"
+],
+"thanh tra, giám sát ngân hàng nhà nước tuyển dụng": [
+"Ngân hàng"
+],
+"garment merchandiser tuyển dụng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng trader ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư thiết kế hệ thống điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"sales assistant tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"performance marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng chuyên viên thủ tục bất động sản": [
+"Bất động sản"
+],
+"hawee cơ điện tuyển dụng": [
+"Cơ khí / Ô tô / Tự động hóa",
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng giám sát bán hàng kênh mt": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng giám đốc dịch vụ khách hàng": [
+"Dịch vụ khách hàng"
+],
+"nhân viên kinh doanh hạt nhựa": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng chuyên gia phê duyệt tín dụng": [
+"Ngân hàng"
+],
+"trung tâm tài chính quốc tế ifc tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"việc làm vật liệu xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng event marketing": [
+"Tiếp thị / Marketing"
+],
+"sales planning tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"retail tuyển dụng": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng financial controller": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng hành chính trường học": [
+"Hành chính / Thư ký"
+],
+"admin kho": [
+"Hành chính / Thư ký"
+],
+"growth marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ai automation": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm thủ kho xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng sale ngân hàng": [
+"Bán hàng / Kinh doanh",
+"Ngân hàng"
+],
+"tuyển dụng pháp lý ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng quản trị rủi ro ngân hàng": [
+"Ngân hàng"
+],
+"tuyen dung ke toan thu dau mot": [
+"Kế toán / Kiểm toán"
+],
+"việc làm tổ trưởng sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển trưởng phòng kinh doanh ô tô": [
+"Bán hàng / Kinh doanh",
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng giảng viên ngành xây dựng": [
+"Xây dựng"
+],
+"việc làm lễ tân nhà hàng": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng phó tổng giám đốc xây dựng": [
+"Xây dựng"
+],
+"rockwell automation tuyển dụng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng truyền thông nội bộ ngân hàng": [
+"Ngân hàng"
+],
+"tuyển trưởng phòng kế hoạch sản xuất": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng chief accountant": [
+"Kế toán / Kiểm toán"
+],
+"chuyên viên mua hàng xây dựng": [
+"Xây dựng"
+],
+"tuyển tvgs xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng ngân hàng không cần kinh nghiệm": [
+"Ngân hàng"
+],
+"tuyển dụng trưởng phòng ngân hàng": [
+"Ngân hàng"
+],
+"chuyên viên nhân sự tổng hợp": [
+"Nhân sự"
+],
+"tuyển dụng accounting manager": [
+"Kế toán / Kiểm toán"
+],
+"ngân hàng nông nghiệp trung quốc tuyển dụng": [
+"Ngân hàng"
+],
+"dafc tuyển dụng nhân viên bán hàng": [
+"Bán hàng / Kinh doanh"
+],
+"công ty xây dựng trung quốc tuyển dụng": [
+"Xây dựng"
+],
+"sales coordinator tuyển dụng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng hành chính ngân hàng": [
+"Hành chính / Thư ký",
+"Ngân hàng"
+],
+"tuyển nhân viên kinh doanh gạch ốp lát": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng area sales manager": [
+"Bán hàng / Kinh doanh"
+],
+"production assistant tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển kỹ sư trắc địa chủ đầu tư": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng định chế tài chính": [
+"Tài chính / Đầu tư"
+],
+"ngân hàng long khánh tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển trưởng phòng kinh doanh bds": [
+"Bất động sản",
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng regional sales manager": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng giám đốc kinh doanh bất động sản": [
+"Bất động sản",
+"Bán hàng / Kinh doanh"
+],
+"trợ lý tài chính": [
+"Tài chính / Đầu tư"
+],
+"telesale ngân hàng tuyển dụng": [
+"Bán hàng / Kinh doanh",
+"Ngân hàng"
+],
+"electronic engineer": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"supervisor customer service": [
+"Dịch vụ khách hàng"
+],
+"c&b officer": [
+"Nhân sự"
+],
+"tuyển dụng ngân hàng đầu tư": [
+"Ngân hàng",
+"Tài chính / Đầu tư"
+],
+"giám sát điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng phát triển sản phẩm ngân hàng": [
+"Ngân hàng"
+],
+"tuyển kế toán nhà hàng": [
+"Kế toán / Kiểm toán"
+],
+"nhân viên bán hàng tiếng trung": [
+"Bán hàng / Kinh doanh"
+],
+"giám đốc dự án xây dựng": [
+"Xây dựng"
+],
+"tuyển dụng tư vấn giám sát cầu đường": [
+"Xây dựng"
+],
+"tuyển dụng social content": [
+"Tiếp thị / Marketing"
+],
+"việc làm shop drawing": [
+"Bán lẻ / Bán sỉ"
+],
+"trợ lý kinh doanh tiếng trung": [
+"Bán hàng / Kinh doanh"
+],
+"financial planning tuyển dụng": [
+"Tài chính / Đầu tư"
+],
+"chuyên viên xử lý tín dụng": [
+"Ngân hàng"
+],
+"receptionist tuyển dụng": [
+"Hành chính / Thư ký"
+],
+"tuyển kỹ sư xây dựng cầu đường": [
+"Xây dựng"
+],
+"tuyển dụng investment analyst": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng digital marketing manager": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kế toán tài chính": [
+"Kế toán / Kiểm toán",
+"Tài chính / Đầu tư"
+],
+"tuyển dụng audit": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng it helpdesk ngân hàng": [
+"Ngân hàng"
+],
+"tuyển dụng administrative assistant": [
+"Hành chính / Thư ký"
+],
+"tuyển nhân viên bán hàng trang sức": [
+"Bán hàng / Kinh doanh"
+],
+"influencer marketing tuyển dụng": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng thư ký y khoa bệnh viện chợ rẫy": [
+"Hành chính / Thư ký"
+],
+"công ty ug m&e tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"factory director": [
+"Sản xuất / Vận hành sản xuất"
+],
+"indefol solar tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng customer service executive": [
+"Dịch vụ khách hàng"
+],
+"tuyển kế toán giá thành": [
+"Kế toán / Kiểm toán"
+],
+"administrative officer": [
+"Hành chính / Thư ký"
+],
+"việc làm bảo hiểm ô tô": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"admin bank": [
+"Hành chính / Thư ký",
+"Ngân hàng"
+],
+"tuyển dụng kỹ sư điện nhẹ": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng phó phòng hành chính nhân sự": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"tuyển dụng kiểm toán ngân hàng": [
+"Kế toán / Kiểm toán",
+"Ngân hàng"
+],
+"giám đốc xây dựng": [
+"Xây dựng"
+],
+"giám sát m&e": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm kế toán hành chính": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng thẩm định giá ngân hàng tại đà nẵng": [
+"Ngân hàng"
+],
+"việc làm kinh doanh đà nẵng": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng tự động hóa đà nẵng": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng giám đốc ngân hàng tại đà nẵng": [
+"Ngân hàng"
+],
+"nhân viên nhập liệu đà nẵng": [
+"Hành chính / Thư ký"
+],
+"việc làm hr đà nẵng": [
+"Nhân sự"
+],
+"việc làm sản xuất đà nẵng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng content đà nẵng": [
+"Tiếp thị / Marketing"
+],
+"việc làm siêu thị đà nẵng": [
+"Bán lẻ / Bán sỉ"
+],
+"việc làm sale admin đà nẵng": [
+"Hành chính / Thư ký",
+"Bán hàng / Kinh doanh"
+],
+"tuyển dụng quản lý sản xuất tại đà nẵng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng ngân hàng quy nhơn": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng bình định": [
+"Ngân hàng"
+],
+"tuyển dụng kế toán bà rịa vũng tàu": [
+"Kế toán / Kiểm toán"
+],
+"tìm việc làm kế toán tại bà rịa vũng tàu": [
+"Kế toán / Kiểm toán"
+],
+"việc làm kế toán nghệ an": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng giao dịch viên cần thơ": [
+"Ngân hàng"
+],
+"việc làm cnc đồng nai": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển dụng kế toán hạ long": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư điện tại quảng nam": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng nhân viên hành chính tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng sản xuất củ chi": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm lễ tân gò vấp": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng lễ tân thủ đức": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng kế toán tại long biên": [
+"Kế toán / Kiểm toán"
+],
+"việc làm an toàn lao động bình dương": [
+"An toàn lao động"
+],
+"việc làm bảo hiểm tphcm": [
+"Bảo hiểm"
+],
+"việc làm nhân sự đồng nai": [
+"Nhân sự"
+],
+"việc làm kế toán bà rịa vũng tàu": [
+"Kế toán / Kiểm toán"
+],
+"công ty sản xuất gậy golf bình dương tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm admin tại tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng ngân hàng rạch giá": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng lâm đồng": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng vũng tàu": [
+"Ngân hàng"
+],
+"tuyển dụng marketing executive tphcm": [
+"Tiếp thị / Marketing"
+],
+"việc làm content tphcm": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kế toán long an": [
+"Kế toán / Kiểm toán"
+],
+"việc làm điện bình dương": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm hành chính vũng tàu": [
+"Hành chính / Thư ký"
+],
+"việc làm y tế chăm sóc sức khỏe tphcm": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng ngân hàng quảng ngãi": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng đồng nai": [
+"Ngân hàng"
+],
+"việc làm hóa học bình dương": [
+"Hóa học"
+],
+"việc làm bảo trì điện bình dương": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng nhân viên hành chính tại hà nội": [
+"Hành chính / Thư ký"
+],
+"việc làm bất động sản hà nội": [
+"Bất động sản"
+],
+"tuyển dụng chuyên viên đào tạo hà nội": [
+"Nhân sự"
+],
+"tuyển dụng chuyên viên tài chính tại hà nội": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng kế toán trưởng bình dương": [
+"Kế toán / Kiểm toán"
+],
+"việc làm chuyên viên tài chính tphcm": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng content marketing tphcm": [
+"Tiếp thị / Marketing"
+],
+"quỹ đầu tư tuyển dụng tại tphcm": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng ngân hàng long an": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng sóc trăng": [
+"Ngân hàng"
+],
+"tuyển dụng thu ngân bệnh viện tphcm": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng ngân hàng quảng nam": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng bình phước": [
+"Ngân hàng"
+],
+"tuyển dụng kế toán bình định": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng lâm đồng": [
+"Xây dựng"
+],
+"tuyển dụng bất động sản tp hcm": [
+"Bất động sản"
+],
+"tuyển dụng marketing bình dương": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngân hàng tại nghệ an": [
+"Ngân hàng"
+],
+"việc làm customer service tphcm": [
+"Dịch vụ khách hàng"
+],
+"tuyển dụng kiểm soát viên ngân hàng tphcm": [
+"Ngân hàng"
+],
+"tuyển dụng trade marketing hà nội": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kỹ sư xây dựng bình dương": [
+"Xây dựng"
+],
+"tuyển dụng marketing vũng tàu": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng kỹ sư qs tphcm": [
+"Xây dựng"
+],
+"tuyển dụng kế hoạch sản xuất bình dương": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm xây dựng quy nhơn": [
+"Xây dựng"
+],
+"tuyển dụng giám đốc tài chính tại hà nội": [
+"Tài chính / Đầu tư"
+],
+"tuyển dụng merchandiser bình dương": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng hành chính nhân sự hải phòng": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"việc làm kế toán ninh bình": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng long an": [
+"Xây dựng"
+],
+"tuyển trade marketing manager": [
+"Tiếp thị / Marketing"
+],
+"manufacturing engineer": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm giám đốc sản xuất tại đồng nai": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm finance tphcm": [
+"Tài chính / Đầu tư"
+],
+"giám sát sản xuất bình dương": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng ngân hàng ninh bình": [
+"Ngân hàng"
+],
+"tuyển dụng seo hà nội": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng ngân hàng hưng yên": [
+"Ngân hàng"
+],
+"tuyển dụng nhập liệu tphcm": [
+"Hành chính / Thư ký"
+],
+"việc làm kế toán trưởng đồng nai": [
+"Kế toán / Kiểm toán"
+],
+"tuyển giám đốc tài chính hồ chí minh": [
+"Tài chính / Đầu tư"
+],
+"việc làm quản đốc sản xuất bình dương": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng ngân hàng ninh thuận": [
+"Ngân hàng"
+],
+"tuyển dụng hành chính nhân sự nha trang": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"tuyển dụng kế toán kiên giang": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng ngân hàng tại nam định": [
+"Ngân hàng"
+],
+"việc làm cơ khí nha trang": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm xây dựng bạc liêu": [
+"Xây dựng"
+],
+"tuyển dụng hỗ trợ tín dụng hà nội": [
+"Ngân hàng"
+],
+"việc làm kế toán đồng tháp": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng merchandiser hà nội": [
+"Bán lẻ / Bán sỉ"
+],
+"tuyển dụng kế toán gia lai": [
+"Kế toán / Kiểm toán"
+],
+"kỹ sư điện đồng nai": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng ngân hàng vĩnh long": [
+"Ngân hàng"
+],
+"tuyển kế toán hà đông": [
+"Kế toán / Kiểm toán"
+],
+"ngân hàng bạc liêu tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm kế toán tại cần giuộc": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng ngân hàng trà vinh": [
+"Ngân hàng"
+],
+"việc làm quản lý sản xuất tại đồng nai": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng ngân hàng phú thọ": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng thái bình": [
+"Ngân hàng"
+],
+"việc làm kế toán bình thuận": [
+"Kế toán / Kiểm toán"
+],
+"việc làm kỹ sư xây dựng tại bắc giang": [
+"Xây dựng"
+],
+"việc làm quản lý sản xuất tại long an": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng ngân hàng đà lạt": [
+"Ngân hàng"
+],
+"tuyển dụng giao dịch viên ngân hàng tại hà nội": [
+"Ngân hàng"
+],
+"tuyển dụng kỹ thuật điện cần thơ": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"trưởng phòng chăm sóc khách hàng hồ chí minh": [
+"Dịch vụ khách hàng"
+],
+"việc làm kế toán vĩnh long": [
+"Kế toán / Kiểm toán"
+],
+"tuyển dụng kỹ sư cơ khí tại đồng nai": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"ngân hàng hà tĩnh tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng hành chính nhân sự quảng ngãi": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"tuyển dụng marketing executive hà nội": [
+"Tiếp thị / Marketing"
+],
+"việc làm xây dựng đà lạt": [
+"Xây dựng"
+],
+"việc làm marketing đà lạt": [
+"Tiếp thị / Marketing"
+],
+"ngân hàng hà nam tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm thu mua vật tư hà nội": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm hành chính nhân sự tại quảng ninh": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"viec lam xay dung soc trang": [
+"Xây dựng"
+],
+"việc làm kế toán hà tĩnh": [
+"Kế toán / Kiểm toán"
+],
+"việc làm hành chính nhân sự tại hà nam": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"ngân hàng hải dương tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng bắc giang": [
+"Ngân hàng"
+],
+"tuyển dụng ngân hàng quảng bình": [
+"Ngân hàng"
+],
+"tuyển dụng marketing huế": [
+"Tiếp thị / Marketing"
+],
+"ngân hàng nam định tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng kế toán thái bình": [
+"Kế toán / Kiểm toán"
+],
+"việc làm giám đốc sản xuất tại hưng yên": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng chuyên viên đào tạo tphcm": [
+"Nhân sự"
+],
+"việc làm xây dựng đồng tháp": [
+"Xây dựng"
+],
+"việc làm xây dựng tại vĩnh phúc": [
+"Xây dựng"
+],
+"tuyển dụng kế toán sóc trăng": [
+"Kế toán / Kiểm toán"
+],
+"việc làm cơ khí long an": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm bảo trì điện tại quảng ngãi": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"ngân hàng vĩnh phúc tuyển dụng": [
+"Ngân hàng"
+],
+"việc làm kế toán vĩnh phúc": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng tại nam định": [
+"Xây dựng"
+],
+"điện gió hà tĩnh tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng marketing quy nhơn": [
+"Tiếp thị / Marketing"
+],
+"tuyển thợ điện công nghiệp tại tphcm": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng quản lý sản xuất tại bắc ninh": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng lễ tân khách sạn hà nội": [
+"Hành chính / Thư ký"
+],
+"nhân viên nhập liệu bình dương": [
+"Hành chính / Thư ký"
+],
+"việc làm hành chính nhân sự tại vĩnh phúc": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"tuyển dụng kế toán long xuyên": [
+"Kế toán / Kiểm toán"
+],
+"việc làm cơ khí bến tre": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"tuyển kế toán quận 6": [
+"Kế toán / Kiểm toán"
+],
+"việc làm xây dựng quảng bình": [
+"Xây dựng"
+],
+"việc làm cơ khí quận 7": [
+"Cơ khí / Ô tô / Tự động hóa"
+],
+"việc làm hành chính nhân sự tại hải dương": [
+"Hành chính / Thư ký",
+"Nhân sự"
+],
+"tuyển dụng thư ký trợ lý tphcm": [
+"Hành chính / Thư ký"
+],
+"tuyển dụng marketing quận 7": [
+"Tiếp thị / Marketing"
+],
+"nhân viên kinh doanh thực phẩm": [
+"Bán hàng / Kinh doanh"
+],
+"tuyển kỹ sư điện huế": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"tuyển dụng marketing hạ long": [
+"Tiếp thị / Marketing"
+],
+"nhân viên kinh doanh quận 7": [
+"Bán hàng / Kinh doanh"
+],
+"finance director": [
+"Tài chính / Đầu tư"
+],
+"việc làm giảng viên thỉnh giảng tại hà nội": [
+"Giáo dục / Đào tạo"
+]
+}
+}

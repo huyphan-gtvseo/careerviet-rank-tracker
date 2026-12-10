@@ -323,3 +323,12 @@ tbody tr.clickable { cursor: pointer; }
 .chg { font-size: 11.5px; font-weight: 700; margin-left: 4px; }
 
 a.btn { text-decoration: none; }
+
+/* Tab Ranking keyword / Ngành */
+.view-tabs { display: flex; gap: 6px; margin-bottom: 14px; }
+.view-tab { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 8px 16px; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 13.5px; }
+.view-tab.active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+#ind-view { display: none; }
+body.view-ind main > *:not(.view-tabs):not(#ind-view) { display: none !important; }
+body.view-ind #ind-view { display: block; }
+.badge-f14 { background: #fef3c7; color: #92400e; font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 6px; margin-left: 6px; }

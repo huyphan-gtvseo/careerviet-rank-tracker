@@ -398,6 +398,7 @@ function renderAll() {
     </div>`;
 
   renderCompTable();
+  renderIndTable();
   renderTrendChart(kws);
   renderDistChart(kws);
   renderSetsTable();
@@ -455,6 +456,102 @@ function renderCompTable() {
         .join("");
     })
     .join("");
+}
+
+// ---------- Tab ngành ----------
+let VIEW = "kw";
+let IND_CHIP = "f14";
+let IND_PAGE = 1;
+const IND_SIZE = 20;
+
+function setView(v) {
+  VIEW = v;
+  document.body.classList.toggle("view-ind", v === "ind");
+  document.querySelectorAll(".view-tab").forEach((b) => b.classList.toggle("active", b.dataset.view === v));
+  if (v === "ind") renderIndTable();
+}
+
+function setIndChip(c) {
+  IND_CHIP = c;
+  IND_PAGE = 1;
+  document.querySelectorAll("[data-ichip]").forEach((b) => b.classList.toggle("active", b.dataset.ichip === c));
+  renderIndTable();
+}
+
+// Bấm 1 ngành: sang tab Ranking keyword, lọc bảng chi tiết theo ngành đó
+function openIndustry(name) {
+  setView("kw");
+  document.getElementById("f-q").value = name;
+  PAGE = 1;
+  renderKwTable();
+  document.getElementById("tbl-kws").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function renderIndTable() {
+  const inds = DATA.industries || { focus14: [], all: [] };
+  const f14 = new Set(inds.focus14);
+  document.getElementById("ind-date-b").textContent = shortD(DATA.dates[DATE_B]);
+  document.getElementById("ind-date-a").textContent = shortD(DATA.dates[DATE_A]);
+  document.getElementById("ind-chip-all").textContent = `Tất cả ${inds.all.length} ngành`;
+
+  const base = ACTIVE_SET === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === ACTIVE_SET);
+  const byInd = {};
+  base.forEach((k) => (k.n || []).forEach((n) => (byInd[n] = byInd[n] || []).push(k)));
+  const q = (document.getElementById("ind-q").value || "").trim().toLowerCase();
+
+  let rows = (IND_CHIP === "f14" ? inds.focus14 : inds.all)
+    .filter((n) => !q || n.toLowerCase().includes(q))
+    .map((n) => {
+      const kws = byInd[n] || [];
+      const crvB = domStats(kws, (k) => rankAt(k, DATE_B));
+      const crvA = domStats(kws, (k) => rankAt(k, DATE_A));
+      const comp = Object.fromEntries(COMP.map((c) => [c.key, domStats(kws, (k) => compAt(k, c.key, DATE_B))]));
+      return { n, kws, vol: kws.reduce((s, k) => s + (k.v || 0), 0), crvB, crvA, comp };
+    });
+
+  const sort = document.getElementById("ind-sort").value;
+  const t3 = (r) => (r.crvB.top3 == null ? -1 : r.crvB.top3);
+  const gap = (r) => (r.comp.topcv.top3 == null || r.crvB.top3 == null ? -999 : r.comp.topcv.top3 - r.crvB.top3);
+  if (sort === "vol") rows.sort((a, b) => b.vol - a.vol);
+  else if (sort === "t3_desc") rows.sort((a, b) => t3(b) - t3(a) || b.vol - a.vol);
+  else if (sort === "t3_asc") rows.sort((a, b) => (t3(a) < 0 ? 999 : t3(a)) - (t3(b) < 0 ? 999 : t3(b)) || b.vol - a.vol);
+  else if (sort === "gap_topcv") rows.sort((a, b) => gap(b) - gap(a) || b.vol - a.vol);
+  else if (sort === "kw") rows.sort((a, b) => b.kws.length - a.kws.length);
+  else rows.sort((a, b) => a.n.localeCompare(b.n, "vi"));
+
+  const maxP = Math.max(1, Math.ceil(rows.length / IND_SIZE));
+  if (IND_PAGE > maxP) IND_PAGE = maxP;
+  const start = (IND_PAGE - 1) * IND_SIZE;
+  const chg = (b, a) => {
+    if (b == null || a == null) return "";
+    const d = b - a;
+    if (d === 0) return '<span class="chg flat">0%</span>';
+    return `<span class="chg ${d > 0 ? "up" : "down"}">${d > 0 ? "▲" : "▼"}${Math.abs(d)}%</span>`;
+  };
+  const pct = (st) => (st.meas ? `${st.top3}%` : '<span class="flat">—</span>');
+
+  document.getElementById("tbl-ind").innerHTML =
+    rows
+      .slice(start, start + IND_SIZE)
+      .map(
+        (r, i) => `
+      <tr class="clickable" onclick="openIndustry('${esc(r.n).replace(/'/g, "\\'")}')" title="Xem keyword của ngành này">
+        <td class="num" style="color:var(--text-light)">${start + i + 1}</td>
+        <td><strong>${esc(r.n)}</strong>${f14.has(r.n) ? '<span class="badge-f14">14 ưu tiên</span>' : ""}</td>
+        <td class="num">${r.kws.length ? fmt(r.vol) : '<span class="flat">—</span>'}</td>
+        <td class="num">${r.kws.length ? fmt(r.kws.length) : '<span class="flat">0</span>'}</td>
+        <td class="num">${r.crvB.meas ? fmt(r.crvB.t3) : '<span class="flat">—</span>'}</td>
+        <td class="num">${r.crvB.meas ? `<strong>${r.crvB.top3}%</strong> ${chg(r.crvB.top3, r.crvA.top3)}` : '<span class="flat">—</span>'}</td>
+        ${COMP.map((c) => `<td class="num">${pct(r.comp[c.key])}</td>`).join("")}
+      </tr>`
+      )
+      .join("") || '<tr><td colspan="9" style="text-align:center;color:var(--text-light)">Không có ngành phù hợp</td></tr>';
+
+  document.getElementById("pg-ind").innerHTML =
+    rows.length > IND_SIZE
+      ? `<div>${start + 1}–${Math.min(start + IND_SIZE, rows.length)} / ${rows.length} ngành</div>
+         <div style="display:flex;gap:6px">${Array.from({ length: maxP }, (_, i) => `<button class="btn btn-sm ${i + 1 === IND_PAGE ? "btn-primary" : "btn-surface"}" onclick="IND_PAGE=${i + 1};renderIndTable()">${i + 1}</button>`).join("")}</div>`
+      : `<div>${rows.length} ngành</div>`;
 }
 
 function setTrendMetric(m) {
@@ -797,7 +894,7 @@ function renderKwTable() {
       return { k, a, b, delta, cps, bestC, gap, best };
     })
     .filter(({ k, a, b, delta, gap }) => {
-      if (q && !`${k.k} ${k.ur} ${k.ut} ${k.i} ${k.l}`.toLowerCase().includes(q)) return false;
+      if (q && !`${k.k} ${k.ur} ${k.ut} ${k.l} ${(k.n || []).join(" ")}`.toLowerCase().includes(q)) return false;
       if (CHIP === "down") return delta != null && delta > 0;
       if (CHIP === "up") return delta != null && delta < 0;
       if (CHIP === "out_top3") return a != null && b != null && a <= 3 && b > 3;
@@ -844,8 +941,9 @@ function renderKwTable() {
         .join("");
       return `
       <tr class="clickable" onclick="openDrawer(${start + i})">
-        <td><strong>${esc(k.k)}</strong><div style="font-size:11px;color:var(--text-light)">${esc([k.i, k.l].filter(Boolean).join(" · "))}</div></td>
+        <td><strong>${esc(k.k)}</strong>${k.l ? `<div style="font-size:11px;color:var(--text-light)">${esc(k.l)}</div>` : ""}</td>
         <td><span class="badge b-blue">${esc((clMap[k.c] || k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
+        <td style="font-size:12.5px;min-width:140px">${k.n ? esc(k.n.join(", ")) : '<span class="flat">—</span>'}</td>
         <td class="num">${fmt(k.v)}</td>
         <td class="num">${best ? `${rTxt(best.pos)}<div style="font-size:10.5px;color:var(--text-light)">${shortD(DATA.dates[best.di])}</div>` : '<span class="flat">—</span>'}</td>
         ${[0, 1, 2].map((i) => `<td class="num">${KW_COLS[i] == null ? "—" : rTxt(rankAt(k, KW_COLS[i], false))}</td>`).join("")}
@@ -972,9 +1070,9 @@ function exportCsv() {
   const depth = DATA.meta.depth || 50;
   const dA = DATA.dates[DATE_A], dB = DATA.dates[DATE_B];
   const rr = (v) => (v == null ? "" : v > depth ? `>${depth}` : v);
-  const headers = ["Cluster", "Keyword", "Volume", "Industry", "Location", `CRV ${dA}`, `CRV ${dB}`, "Delta", "Best position", "Best date", ...COMP.map((c) => `${c.short || c.label} ${dB}`), "WrongURL", "TargetURL", "RankingURL"];
+  const headers = ["Cluster", "Keyword", "Volume", "Ngành", "Location", `CRV ${dA}`, `CRV ${dB}`, "Delta", "Best position", "Best date", ...COMP.map((c) => `${c.short || c.label} ${dB}`), "WrongURL", "TargetURL", "RankingURL"];
   const rows = CURRENT_ROWS.map(({ k, a, b, delta }) => [
-    k.c, k.k, k.v, k.i, k.l, rr(a), rr(b), delta ?? "",
+    k.c, k.k, k.v, (k.n || []).join(", "), k.l, rr(a), rr(b), delta ?? "",
     bestOf(k) ? bestOf(k).pos : "", bestOf(k) ? DATA.dates[bestOf(k).di] : "",
     ...COMP.map((c) => rr(compAt(k, c.key, DATE_B))),
     k.w ? "YES" : "NO", k.ut, k.ur,

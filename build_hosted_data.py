@@ -52,6 +52,8 @@ PUBLIC_DATA = BASE_DIR / "public" / "data"
 # Cache lượt quét đã xong (không đổi nữa) commit vào repo để GitHub Actions không phải kéo lại lịch sử
 CACHE_DIR = BASE_DIR / "spyserp-cache"
 META_SEED = BASE_DIR / "metadata_seed.json"
+IND_SEED = BASE_DIR / "industry_seed.json"  # keyword -> ngành, 14 ngành ưu tiên (tools/build_industry_seed.py)
+IND_SETS = {"hub", "title", "location", "title_location", "company", "workmode"}  # chỉ gắn ngành cho Job listing
 
 PROJECTS: list[dict[str, Any]] = [
     {"id": "hub",            "pid": 255675, "se": SE_MOBILE,  "label": "1.1 Job × Hub",              "group": "Job Listing", "competitors": True},
@@ -439,6 +441,7 @@ def main() -> None:
 
     # Compact keyword representation:
     # hist stored as sparse dict {date_index_str: rank_int_or_101} to minimize JSON payload for fast web load!
+    ind_seed = json.loads(IND_SEED.read_text(encoding="utf-8")) if IND_SEED.exists() else {"kw": {}, "focus14": [], "all": []}
     compact_kws = []
     for cfg in PROJECTS:
         c = pulled[cfg["id"]]
@@ -474,6 +477,10 @@ def main() -> None:
                 "w": 1 if is_wrong_url(ut, ur) else 0,
                 "h": {str(date_to_idx[d]): r for d, r in rec["hist"].items() if d in date_to_idx},
             }
+            if c["id"] in IND_SETS:
+                inds = ind_seed["kw"].get(re.sub(r"\s+", " ", unicodedata.normalize("NFC", rec["kw"]).strip().lower()))
+                if inds:
+                    item["n"] = inds
             if comp:
                 # cp = {"topcv": {date_index: rank}, ...} (101 = ngoài Top 50)
                 item["cp"] = {ck: {str(date_to_idx[d]): r for d, r in hist.items() if d in date_to_idx} for ck, hist in comp.items()}
@@ -496,6 +503,7 @@ def main() -> None:
         },
         "dates": all_dates,
         "milestones": MILESTONES,
+        "industries": {"focus14": ind_seed.get("focus14", []), "all": ind_seed.get("all", [])},
         "competitors": [
             {"key": "topcv", "label": "TopCV", "domain": "topcv.vn"},
             {"key": "vnw", "label": "VietnamWorks", "domain": "vietnamworks.com"},

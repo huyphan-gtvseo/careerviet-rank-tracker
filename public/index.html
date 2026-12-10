@@ -59,6 +59,55 @@
 
   <main class="container">
 
+    <!-- TAB: ranking keyword / ngành -->
+    <div class="view-tabs">
+      <button class="view-tab active" data-view="kw" onclick="setView('kw')">Ranking keyword</button>
+      <button class="view-tab" data-view="ind" onclick="setView('ind')">14 ngành ưu tiên</button>
+    </div>
+
+    <!-- VIEW NGÀNH -->
+    <div class="card" id="ind-view">
+      <div class="card-hdr">
+        <div>
+          <h2 class="card-title">Ranking theo ngành: <span id="ind-date-b">—</span> so với <span id="ind-date-a">—</span></h2>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="chip-group">
+          <button class="chip active" data-ichip="f14" onclick="setIndChip('f14')">14 ngành ưu tiên</button>
+          <button class="chip" data-ichip="all" onclick="setIndChip('all')" id="ind-chip-all">Tất cả ngành</button>
+        </div>
+        <input id="ind-q" class="input" type="text" placeholder="🔍 Tìm ngành..." oninput="IND_PAGE=1;renderIndTable()" />
+        <select id="ind-sort" class="select" onchange="IND_PAGE=1;renderIndTable()">
+          <option value="vol">Sắp xếp: Total volume cao nhất</option>
+          <option value="t3_desc">Sắp xếp: Tỉ trọng Top 3 cao nhất</option>
+          <option value="t3_asc">Sắp xếp: Tỉ trọng Top 3 thấp nhất</option>
+          <option value="gap_topcv">Sắp xếp: Thua TopCV nhiều nhất</option>
+          <option value="kw">Sắp xếp: Số keyword nhiều nhất</option>
+          <option value="name">Sắp xếp: Tên ngành A–Z</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th>Ngành</th>
+              <th class="num">Total volume</th>
+              <th class="num">Số KW</th>
+              <th class="num">KW Top 3</th>
+              <th class="num"><i class="ldot" style="background:#1d4ed8;display:inline-block;margin-right:5px"></i>Tỉ trọng Top 3</th>
+              <th class="num"><i class="ldot" style="background:#16a34a;display:inline-block;margin-right:5px"></i>TopCV</th>
+              <th class="num"><i class="ldot" style="background:#7c3aed;display:inline-block;margin-right:5px"></i>VNW</th>
+              <th class="num"><i class="ldot" style="background:#ea580c;display:inline-block;margin-right:5px"></i>VL24h</th>
+            </tr>
+          </thead>
+          <tbody id="tbl-ind"></tbody>
+        </table>
+      </div>
+      <div class="pagination" id="pg-ind"></div>
+    </div>
+
     <!-- KPI STRIP -->
     <div class="kpi-grid" id="kpi-strip"></div>
 
@@ -181,7 +230,7 @@
     <div class="card">
       <div class="card-hdr">
         <div>
-          <h2 class="card-title">Bảng Chi tiết Biến động Từ khóa (Bấm dòng để mở lịch sử đầy đủ)</h2>
+          <h2 class="card-title">Bảng Chi tiết Ranking Từ khóa</h2>
         </div>
       </div>
 
@@ -215,6 +264,7 @@
             <tr>
               <th>Từ khóa</th>
               <th>Bộ</th>
+              <th>Ngành</th>
               <th class="num">Volume</th>
               <th class="num" title="Vị trí tốt nhất CRV từng đạt trong các lượt quét SpySERP (từ 16/09/2026)">Best Pos</th>
               <th class="num" id="th-d0">—</th>
