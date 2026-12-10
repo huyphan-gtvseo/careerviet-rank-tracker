@@ -250,6 +250,9 @@ function populateDateSelects() {
 
 function selectSet(setId) {
   ACTIVE_SET = setId;
+  const selI = document.getElementById("ind-intent");
+  if (selI && selI.options.length) selI.value = [...selI.options].some((o) => o.value === setId) ? setId : "all";
+  IND_PAGE = 1;
   PAGE = 1;
   setupControls();
   presetCompare("prev", true);
@@ -460,7 +463,7 @@ function renderCompTable() {
 
 // ---------- Tab ngành ----------
 let VIEW = "kw";
-let IND_CHIP = "f14";
+let IND_CHIP = "all";
 let IND_PAGE = 1;
 const IND_SIZE = 20;
 
@@ -492,9 +495,16 @@ function renderIndTable() {
   const f14 = new Set(inds.focus14);
   document.getElementById("ind-date-b").textContent = shortD(DATA.dates[DATE_B]);
   document.getElementById("ind-date-a").textContent = shortD(DATA.dates[DATE_A]);
-  document.getElementById("ind-chip-all").textContent = `Tất cả ${inds.all.length} ngành`;
-
-  const base = ACTIVE_SET === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === ACTIVE_SET);
+  // Bộ lọc intent: chỉ các bộ Job listing có ngành nghề
+  const selI = document.getElementById("ind-intent");
+  const intentSets = DATA.clusters.filter((c) => DATA.keywords.some((k) => k.c === c.id && k.n));
+  if (!selI.options.length) {
+    selI.innerHTML =
+      '<option value="all">Intent: Tất cả</option>' +
+      intentSets.map((c) => `<option value="${c.id}">Intent: ${esc(c.label.replace(/^\d+\.\d*\s*/, ""))}</option>`).join("");
+  }
+  const intent = selI.value || "all";
+  const base = intent === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === intent);
   const byInd = {};
   base.forEach((k) => (k.n || []).forEach((n) => (byInd[n] = byInd[n] || []).push(k)));
   const q = (document.getElementById("ind-q").value || "").trim().toLowerCase();
@@ -549,9 +559,9 @@ function renderIndTable() {
 
   document.getElementById("pg-ind").innerHTML =
     rows.length > IND_SIZE
-      ? `<div>${start + 1}–${Math.min(start + IND_SIZE, rows.length)} / ${rows.length} ngành</div>
+      ? `<div>${start + 1}–${Math.min(start + IND_SIZE, rows.length)} / ${rows.length} ngành nghề</div>
          <div style="display:flex;gap:6px">${Array.from({ length: maxP }, (_, i) => `<button class="btn btn-sm ${i + 1 === IND_PAGE ? "btn-primary" : "btn-surface"}" onclick="IND_PAGE=${i + 1};renderIndTable()">${i + 1}</button>`).join("")}</div>`
-      : `<div>${rows.length} ngành</div>`;
+      : `<div>${rows.length} ngành nghề</div>`;
 }
 
 function setTrendMetric(m) {
