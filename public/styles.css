@@ -342,3 +342,11 @@ body.view-ind #ind-view { margin-bottom: 18px; }
 .ind-tag button { border: 0; background: none; color: #1d4ed8; cursor: pointer; font-weight: 800; padding: 0; }
 body.view-ind #ind-view { display: block; }
 .badge-f14 { background: #fef3c7; color: #92400e; font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 6px; margin-left: 6px; }
+
+/* Khung gọn hơn, chừa lề 2 bên (không sát viền màn hình) */
+.topbar-inner, .ribbon-inner, .container {
+  max-width: 1320px;
+  padding-left: clamp(16px, 4vw, 64px);
+  padding-right: clamp(16px, 4vw, 64px);
+  box-sizing: border-box;
+}
