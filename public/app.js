@@ -228,7 +228,7 @@ function setupControls() {
   const groups = SET_GROUPS.map((g) => ({ ...g, cs: sets.filter((c) => g.test(c.id)) })).filter((g) => g.cs.length);
   pills.innerHTML =
     `<div class="pill-group"><span class="pill-group-lbl">Tất cả</span><button class="set-pill ${ACTIVE_SET === "all" ? "active" : ""}" onclick="selectSet('all')">Tất cả ${sets.length} bộ (${fmt(total)})</button></div>` +
-    groups.map((g) => `<div class="pill-group"><span class="pill-group-lbl">${g.label}</span>${g.cs.map(pill).join("")}</div>`).join("");
+    groups.map((g) => `<div class="pill-group">${VIEW === "ind" ? "" : `<span class="pill-group-lbl">${g.label}</span>`}${g.cs.map(pill).join("")}</div>`).join("");
 
   populateDateSelects();
 }
@@ -554,7 +554,7 @@ function renderIndTable() {
       <tr class="clickable" onclick="openIndustry('${esc(r.n).replace(/'/g, "\\'")}')" title="Xem keyword của ngành này">
         <td class="num" style="color:var(--text-light)">${start + i + 1}</td>
         <td><strong>${esc(r.n)}</strong></td>
-        <td class="center">${f14.has(r.n) ? '<span class="f14-yes">✓</span>' : ""}</td>
+        <td class="f14-col">${f14.has(r.n) ? '<span class="f14-yes">✔</span>' : ""}</td>
         <td class="num">${r.kws.length ? fmt(r.vol) : '<span class="flat">—</span>'}</td>
         <td class="num">${r.kws.length ? fmt(r.kws.length) : '<span class="flat">0</span>'}</td>
         <td class="num">${r.crvB.meas ? fmt(r.crvB.t3) : '<span class="flat">—</span>'}</td>

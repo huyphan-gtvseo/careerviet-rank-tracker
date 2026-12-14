@@ -143,7 +143,9 @@ body {
 .pill-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .pill-group-lbl { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-light); margin-right: 2px; }
 #tbl-ind .center, #ind-view th.center { text-align: center; }
-.f14-yes { color: #b45309; font-weight: 800; }
+.f14-yes { color: #16a34a; font-size: 17px; font-weight: 800; line-height: 1; }
+#ind-view table th:nth-child(2), #ind-view table td:nth-child(2) { width: 1%; white-space: nowrap; padding-right: 28px; }
+#ind-view .f14-col { width: 1%; white-space: nowrap; text-align: center; }
 .set-pill {
   border: 1px solid var(--border);
   background: var(--surface-alt);
