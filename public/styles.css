@@ -350,3 +350,10 @@ body.view-ind #ind-view { display: block; }
   padding-right: clamp(16px, 4vw, 64px);
   box-sizing: border-box;
 }
+
+/* Bảng chi tiết keyword: từ khóa 1 dòng, dài thì tối đa 2 dòng; bảng cuộn ngang thay vì bóp cột */
+#tbl-kws td.kw-cell { min-width: 240px; max-width: 320px; }
+#tbl-kws td.ind-cell { min-width: 170px; max-width: 230px; font-size: 12.5px; }
+#tbl-kws td.nowrap, #tbl-kws td .badge { white-space: nowrap; }
+.clamp2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.kw-loc { font-size: 11px; color: var(--text-light); white-space: nowrap; }

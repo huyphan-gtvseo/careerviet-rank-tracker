@@ -983,9 +983,9 @@ function renderKwTable() {
         .join("");
       return `
       <tr class="clickable" onclick="openDrawer(${start + i})">
-        <td><strong>${esc(k.k)}</strong>${k.l ? `<div style="font-size:11px;color:var(--text-light)">${esc(k.l)}</div>` : ""}</td>
-        <td><span class="badge b-blue">${esc((clMap[k.c] || k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
-        <td style="font-size:12.5px;min-width:140px">${k.n ? esc(k.n.join(", ")) : '<span class="flat">—</span>'}</td>
+        <td class="kw-cell"><strong class="clamp2" title="${esc(k.k)}">${esc(k.k)}</strong>${k.l ? `<div class="kw-loc">${esc(k.l)}</div>` : ""}</td>
+        <td class="nowrap"><span class="badge b-blue">${esc((clMap[k.c] || k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
+        <td class="ind-cell">${k.n ? `<span class="clamp2" title="${esc(k.n.join(", "))}">${esc(k.n.join(", "))}</span>` : '<span class="flat">—</span>'}</td>
         <td class="num">${fmt(k.v)}</td>
         <td class="num">${best ? `${rTxt(best.pos)}<div style="font-size:10.5px;color:var(--text-light)">${shortD(DATA.dates[best.di])}</div>` : '<span class="flat">—</span>'}</td>
         ${[0, 1, 2].map((i) => `<td class="num">${KW_COLS[i] == null ? "—" : rTxt(rankAt(k, KW_COLS[i], false))}</td>`).join("")}
