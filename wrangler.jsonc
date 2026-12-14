@@ -1,6 +1,6 @@
 // Cấu hình cho Cloudflare Workers (Connect GitHub): chỉ phục vụ file tĩnh trong public/
 {
-  "name": "careerviet-rank-tracker",
+  "name": "careerviet-tracker-ranking",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public" }
 }
