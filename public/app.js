@@ -462,6 +462,7 @@ function renderCompTable() {
 // ---------- Tab ngành ----------
 let VIEW = "kw";
 let IND_CHIP = "all";
+let IND_FILTER = ""; // tab Ngành nghề: ngành đang xem ở bảng chi tiết keyword
 // Nhóm intent cho hàng chọn bộ; tab Ngành nghề chỉ dùng 3 bộ có intent ngành nghề
 const IND_SET_IDS = ["title", "title_location", "company"];
 const SET_GROUPS = [
@@ -485,23 +486,35 @@ function setView(v) {
     return;
   }
   setupControls();
+  PAGE = 1;
   if (v === "ind") renderIndTable();
+  renderKwTable();
 }
 
 function setIndChip(c) {
   IND_CHIP = c;
   IND_PAGE = 1;
   document.querySelectorAll("[data-ichip]").forEach((b) => b.classList.toggle("active", b.dataset.ichip === c));
+  PAGE = 1;
   renderIndTable();
+  renderKwTable();
 }
 
 // Bấm 1 ngành: sang tab Ranking keyword, lọc bảng chi tiết theo ngành đó
+// Bấm 1 ngành: lọc bảng chi tiết keyword ngay bên dưới theo đúng ngành đó (bấm lại để bỏ lọc)
 function openIndustry(name) {
-  setView("kw");
-  document.getElementById("f-q").value = name;
+  IND_FILTER = IND_FILTER === name ? "" : name;
   PAGE = 1;
+  renderIndTable();
   renderKwTable();
-  document.getElementById("tbl-kws").scrollIntoView({ behavior: "smooth", block: "start" });
+  if (IND_FILTER) document.getElementById("card-kws").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function clearIndFilter() {
+  IND_FILTER = "";
+  PAGE = 1;
+  renderIndTable();
+  renderKwTable();
 }
 
 function renderIndTable() {
@@ -551,7 +564,7 @@ function renderIndTable() {
       .slice(start, start + IND_SIZE)
       .map(
         (r, i) => `
-      <tr class="clickable" onclick="openIndustry('${esc(r.n).replace(/'/g, "\\'")}')" title="Xem keyword của ngành này">
+      <tr class="clickable${IND_FILTER === r.n ? " row-sel" : ""}" onclick="openIndustry('${esc(r.n).replace(/'/g, "\\'")}')" title="Xem keyword của ngành này">
         <td class="num" style="color:var(--text-light)">${start + i + 1}</td>
         <td><strong>${esc(r.n)}</strong></td>
         <td class="f14-col">${f14.has(r.n) ? '<span class="f14-yes">✔</span>' : ""}</td>
@@ -895,7 +908,19 @@ function renderKwTable() {
     if (th) th.textContent = "—";
   }
 
-  const base = ACTIVE_SET === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === ACTIVE_SET);
+  // Tab Ngành nghề: chỉ 3 bộ có intent ngành nghề, lọc thêm theo ngành đang chọn
+  const inInd = VIEW === "ind";
+  const F14_SET = new Set((DATA.industries || {}).focus14 || []);
+  const base = DATA.keywords.filter(
+    (k) =>
+      (ACTIVE_SET === "all" ? !inInd || IND_SET_IDS.includes(k.c) : k.c === ACTIVE_SET) &&
+      (!inInd ||
+        (IND_FILTER ? (k.n || []).includes(IND_FILTER) : IND_CHIP !== "f14" || (k.n || []).some((n) => F14_SET.has(n))))
+  );
+  document.getElementById("kw-ind-tag").innerHTML =
+    inInd && IND_FILTER
+      ? `<span class="ind-tag">Ngành: ${esc(IND_FILTER)} <button onclick="clearIndFilter()" title="Bỏ lọc ngành">✕</button></span>`
+      : inInd && IND_CHIP === "f14" ? '<span class="ind-tag">14 ngành ưu tiên</span>' : "";
   CURRENT_ROWS = base
     .map((k) => {
       const a = rankAt(k, DATE_A);

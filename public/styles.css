@@ -335,6 +335,10 @@ a.btn { text-decoration: none; }
 .view-tab { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 8px 16px; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 13.5px; }
 .view-tab.active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
 #ind-view { display: none; }
-body.view-ind main > *:not(.view-tabs):not(#ind-view):not(.set-pills) { display: none !important; }
+body.view-ind main > *:not(.view-tabs):not(#ind-view):not(.set-pills):not(#card-kws) { display: none !important; }
+body.view-ind #ind-view { margin-bottom: 18px; }
+#tbl-ind tr.row-sel td { background: #dbeafe; }
+.ind-tag { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; background: #dbeafe; color: #1d4ed8; font-size: 12.5px; font-weight: 700; padding: 3px 10px; border-radius: 99px; vertical-align: middle; }
+.ind-tag button { border: 0; background: none; color: #1d4ed8; cursor: pointer; font-weight: 800; padding: 0; }
 body.view-ind #ind-view { display: block; }
 .badge-f14 { background: #fef3c7; color: #92400e; font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 6px; margin-left: 6px; }
