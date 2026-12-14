@@ -28,6 +28,8 @@ CRED = os.path.expanduser("~/.config/gcp/claude-sheets-credentials.json")
 ROOT = Path(__file__).resolve().parent.parent
 SEED = ROOT / "metadata_seed.json"
 EXTRA = ROOT / "extra_keywords.json"
+MEMBER = ROOT / "set_membership.json"  # keyword nào thuộc bộ nào theo Sheet; dashboard bỏ KW SpySERP không còn trên Sheet
+SIDE_TABS = {"blog": ("2. Bộ KW - Blog", "Keyword"), "tool": ("3. Bộ KW - Tool", "Keywords")}
 JOB_SETS = {"hub", "title", "location", "title_location", "company", "workmode"}
 INTENT_SET = {
     "Hub / Tất cả việc làm": "hub", "Job × Title": "title", "Job × Location": "location",
@@ -47,7 +49,8 @@ def num(s: str) -> int | None:
 
 def main() -> None:
     cred = service_account.Credentials.from_service_account_file(CRED, scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"])
-    vals = build("sheets", "v4", credentials=cred).spreadsheets().values().get(spreadsheetId=SHEET_ID, range=f"'{TAB}'").execute()["values"]
+    api = build("sheets", "v4", credentials=cred).spreadsheets().values()
+    vals = api.get(spreadsheetId=SHEET_ID, range=f"'{TAB}'").execute()["values"]
     head = vals[1]
     col = lambda name: [i for i, x in enumerate(head) if x.strip().startswith(name)][0]
     c_kw, c_int, c_vol, c_url, c_ind, c_loc, c_lbl = (col("Keyword"), col("Intent Type"), col("Volume"), col("URL Target"),
@@ -76,6 +79,18 @@ def main() -> None:
             seed[key] = {"vol": t["vol"] if t["vol"] is not None else old.get("vol", 0), "ut": t["ut"], "ind": t["ind"] or old.get("ind", ""), "loc": t["loc"] or old.get("loc", "")}
             updated += 1
     SEED.write_text(json.dumps(seed, ensure_ascii=False), encoding="utf-8")
+
+    member = {"job": {}, "blog": [], "tool": []}
+    for r in vals[2:]:
+        sid = INTENT_SET.get(get(r, c_int))
+        if get(r, c_kw) and sid:
+            member["job"].setdefault(norm(get(r, c_kw)), sid)
+    for sid, (tab, name) in SIDE_TABS.items():
+        v = api.get(spreadsheetId=SHEET_ID, range=f"'{tab}'").execute()["values"]
+        hc = next(j for j, x in enumerate(v[1]) if x.strip().startswith(name))
+        member[sid] = sorted({norm(r[hc]) for r in v[2:] if len(r) > hc and r[hc].strip()})
+    MEMBER.write_text(json.dumps(member, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"[OK] membership: job {len(member['job'])} · blog {len(member['blog'])} · tool {len(member['tool'])}")
     EXTRA.write_text(json.dumps({"source_project": 247696, "keywords": extra}, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"[OK] seed {len(seed)} dòng, làm mới {updated} dòng Job listing theo bộ tổng · extra {len(extra)} KW lấy ranking từ dự án Ưu tiên")
 

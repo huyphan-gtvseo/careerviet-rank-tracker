@@ -983,7 +983,7 @@ function renderKwTable() {
         .join("");
       return `
       <tr class="clickable" onclick="openDrawer(${start + i})">
-        <td class="kw-cell"><strong class="clamp2" title="${esc(k.k)}">${esc(k.k)}</strong>${k.l ? `<div class="kw-loc">${esc(k.l)}</div>` : ""}${k.xs ? `<div class="kw-xs" title="Keyword bổ sung từ bộ Ưu tiên, ranking lấy từ dự án SpySERP Ưu tiên (chưa có số đối thủ)">Quét tới ${k.xs.slice(8, 10)}/${k.xs.slice(5, 7)} · bộ Ưu tiên</div>` : ""}</td>
+        <td class="kw-cell"><strong class="clamp2" title="${esc(k.k)}">${esc(k.k)}</strong>${k.l ? `<div class="kw-loc">${esc(k.l)}</div>` : ""}${k.mv ? `<div class="kw-xs" title="Keyword đang được quét ở dự án SpySERP của bộ khác">Quét ở dự án ${esc(k.mv)}</div>` : ""}${k.xs ? `<div class="kw-xs" title="Keyword bổ sung từ bộ Ưu tiên, ranking lấy từ dự án SpySERP Ưu tiên (chưa có số đối thủ)">Quét tới ${k.xs.slice(8, 10)}/${k.xs.slice(5, 7)} · bộ Ưu tiên</div>` : ""}</td>
         <td class="nowrap"><span class="badge b-blue">${esc((clMap[k.c] || k.c).replace(/^\d+\.\d*\s*/, ""))}</span></td>
         <td class="ind-cell">${k.n ? `<span class="clamp2" title="${esc(k.n.join(", "))}">${esc(k.n.join(", "))}</span>` : '<span class="flat">—</span>'}</td>
         <td class="num">${fmt(k.v)}</td>

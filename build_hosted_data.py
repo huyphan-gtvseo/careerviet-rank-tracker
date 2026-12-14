@@ -53,6 +53,7 @@ PUBLIC_DATA = BASE_DIR / "public" / "data"
 CACHE_DIR = BASE_DIR / "spyserp-cache"
 META_SEED = BASE_DIR / "metadata_seed.json"
 EXTRA_SEED = BASE_DIR / "extra_keywords.json"  # KW bộ tổng chưa có ở dự án bộ con, lấy ranking từ dự án Ưu tiên (tools/build_metadata_seed.py)
+MEMBER_SEED = BASE_DIR / "set_membership.json"  # KW thuộc bộ nào theo Sheet; KW SpySERP không còn trên Sheet thì không hiện
 IND_SEED = BASE_DIR / "industry_seed.json"  # keyword -> ngành, 14 ngành ưu tiên (tools/build_industry_seed.py)
 IND_SETS = {"title", "title_location", "company"}  # chỉ 3 bộ có intent ngành nghề: Title, Title × Location, Company
 
@@ -455,6 +456,37 @@ def main() -> None:
             except Exception as exc:
                 print(f"::warning::Không lấy được KW bổ sung từ dự án {xpid}: {str(exc)[:160]}")
 
+    # Đối chiếu Sheet: bỏ KW thừa (có trên SpySERP, không còn trên Sheet); KW nằm nhầm dự án thì chuyển về bộ theo Intent bộ tổng
+    if MEMBER_SEED.exists():
+        mem = json.loads(MEMBER_SEED.read_text(encoding="utf-8"))
+        nk2 = lambda t: re.sub(r"\s+", " ", unicodedata.normalize("NFC", t).strip().lower())
+        side = {k: set(mem.get(k, [])) for k in ("blog", "tool")}
+        job = mem.get("job", {})
+        stat = {"bo": 0, "chuyen": 0, "trung": 0}
+        own = {cid: {nk2(r["kw"]) for kid, r in c["keywords"].items() if job.get(nk2(r["kw"])) == cid} for cid, c in pulled.items()}
+        for cid, c in pulled.items():
+            for kid in list(c["keywords"]):
+                rec = c["keywords"][kid]
+                n = nk2(rec["kw"])
+                if cid in side:
+                    if side[cid] and n not in side[cid]:
+                        del c["keywords"][kid]; stat["bo"] += 1
+                    continue
+                tgt = job.get(n)
+                if tgt is None:
+                    del c["keywords"][kid]; stat["bo"] += 1
+                elif tgt != cid:
+                    del c["keywords"][kid]
+                    if tgt in pulled and n not in own[tgt]:
+                        rec["mv"] = c["label"]
+                        pulled[tgt]["keywords"]["m" + kid] = rec
+                        if kid in c["competitors"]:
+                            pulled[tgt]["competitors"]["m" + kid] = c["competitors"][kid]
+                        own[tgt].add(n); stat["chuyen"] += 1
+                    else:
+                        stat["trung"] += 1
+        print(f"     Đối chiếu Sheet: bỏ {stat['bo']} KW thừa · chuyển {stat['chuyen']} KW về đúng bộ · bỏ {stat['trung']} bản trùng")
+
     # Preserve canonical cluster order & build unified date list
     clusters_meta = []
     all_dates_set: set[str] = set()
@@ -503,6 +535,8 @@ def main() -> None:
                 "w": 1 if is_wrong_url(ut, ur) else 0,
                 "h": {str(date_to_idx[d]): r for d, r in rec["hist"].items() if d in date_to_idx},
             }
+            if rec.get("mv"):
+                item["mv"] = rec["mv"]  # KW nằm ở dự án SpySERP của bộ khác
             if rec.get("xs"):
                 item["xs"] = rec["xs"]  # KW bổ sung: lượt quét cuối ở dự án Ưu tiên
             if c["id"] in IND_SETS:

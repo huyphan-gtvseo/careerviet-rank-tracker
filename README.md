@@ -44,6 +44,12 @@ python -m http.server 8780 --directory public
 
 `metadata_seed.json` chứa Volume, URL Target, Ngành, Khu vực, xuất từ bộ keyword trên Google Sheet. Keyword mới chưa có trong file này sẽ hiện Volume 0.
 
+## Đối chiếu với Sheet
+
+- `set_membership.json` (tạo bằng `tools/build_metadata_seed.py`): keyword thuộc bộ nào theo Sheet. Job listing theo cột Intent bộ tổng, Blog và Tool theo tab «2. Bộ KW - Blog», «3. Bộ KW - Tool».
+- Dashboard không hiện KW có trên SpySERP nhưng không còn trên Sheet. KW nằm ở dự án của bộ khác thì hiện ở đúng bộ theo Intent, ghi «Quét ở dự án …». Nếu bộ đúng đã có KW đó thì bỏ bản trùng.
+- KW có trên Sheet mà chưa có trên SpySERP thì chưa hiện, vì chưa có ranking.
+
 ## Keyword bổ sung từ bộ Ưu tiên
 
 - `extra_keywords.json`: keyword bộ tổng có nhãn «Thêm mới 14/12» (87 KW của bộ Ưu tiên chưa có ở dự án bộ con). Builder lấy ranking của các KW này ở dự án SpySERP Ưu tiên (247696) và gộp vào đúng bộ theo Intent bộ tổng. Bảng chi tiết ghi «Quét tới dd/mm · bộ Ưu tiên», chưa có số đối thủ.
