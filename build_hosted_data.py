@@ -53,7 +53,7 @@ PUBLIC_DATA = BASE_DIR / "public" / "data"
 CACHE_DIR = BASE_DIR / "spyserp-cache"
 META_SEED = BASE_DIR / "metadata_seed.json"
 IND_SEED = BASE_DIR / "industry_seed.json"  # keyword -> ngành, 14 ngành ưu tiên (tools/build_industry_seed.py)
-IND_SETS = {"hub", "title", "location", "title_location", "company", "workmode"}  # chỉ gắn ngành cho Job listing
+IND_SETS = {"title", "title_location", "company"}  # chỉ 3 bộ có intent ngành nghề: Title, Title × Location, Company
 
 PROJECTS: list[dict[str, Any]] = [
     {"id": "hub",            "pid": 255675, "se": SE_MOBILE,  "label": "1.1 Job × Hub",              "group": "Job Listing", "competitors": True},

@@ -44,7 +44,6 @@
   <!-- SET SWITCHER & DATE COMPARISON RIBBON -->
   <div class="ribbon">
     <div class="ribbon-inner">
-      <div class="set-pills" id="set-pills"></div>
       <div class="date-compare">
         <span>So sánh:</span>
         <select id="sel-date-a" class="select" onchange="onDateChange()"></select>
@@ -65,6 +64,9 @@
       <button class="view-tab" data-view="ind" onclick="setView('ind')">Ngành nghề</button>
     </div>
 
+    <!-- Chọn bộ theo nhóm intent -->
+    <div class="set-pills" id="set-pills"></div>
+
     <!-- VIEW NGÀNH -->
     <div class="card" id="ind-view">
       <div class="card-hdr">
@@ -78,7 +80,6 @@
           <button class="chip" data-ichip="f14" onclick="setIndChip('f14')">14 ngành ưu tiên</button>
         </div>
         <input id="ind-q" class="input" type="text" placeholder="🔍 Tìm ngành nghề..." oninput="IND_PAGE=1;renderIndTable()" />
-        <select id="ind-intent" class="select" onchange="IND_PAGE=1;renderIndTable()"></select>
         <select id="ind-sort" class="select" onchange="IND_PAGE=1;renderIndTable()">
           <option value="vol">Sắp xếp: Total volume cao nhất</option>
           <option value="t3_desc">Sắp xếp: Tỉ trọng Top 3 cao nhất</option>
@@ -94,6 +95,7 @@
             <tr>
               <th class="num">#</th>
               <th>Ngành nghề</th>
+              <th class="center">14 ngành ưu tiên</th>
               <th class="num">Total volume</th>
               <th class="num">Số KW</th>
               <th class="num">KW Top 3</th>

@@ -221,14 +221,14 @@ function setupControls() {
   document.getElementById("m-next").textContent = running ? `Đang quét ${running} bộ` : nextC || "—";
 
   const pills = document.getElementById("set-pills");
+  const pill = (c) =>
+    `<button class="set-pill ${ACTIVE_SET === c.id ? "active" : ""}" onclick="selectSet('${c.id}')">${esc(c.label)} (${fmt(c.kw_count)})</button>`;
+  const sets = VIEW === "ind" ? DATA.clusters.filter((c) => IND_SET_IDS.includes(c.id)) : DATA.clusters;
+  const total = sets.reduce((s, c) => s + (c.kw_count || 0), 0);
+  const groups = SET_GROUPS.map((g) => ({ ...g, cs: sets.filter((c) => g.test(c.id)) })).filter((g) => g.cs.length);
   pills.innerHTML =
-    `<button class="set-pill ${ACTIVE_SET === "all" ? "active" : ""}" onclick="selectSet('all')">Tất cả 8 bộ (${fmt(DATA.meta.total_kw)})</button>` +
-    DATA.clusters
-      .map(
-        (c) =>
-          `<button class="set-pill ${ACTIVE_SET === c.id ? "active" : ""}" onclick="selectSet('${c.id}')">${esc(c.label)} (${fmt(c.kw_count)})</button>`
-      )
-      .join("");
+    `<div class="pill-group"><span class="pill-group-lbl">Tất cả</span><button class="set-pill ${ACTIVE_SET === "all" ? "active" : ""}" onclick="selectSet('all')">Tất cả ${sets.length} bộ (${fmt(total)})</button></div>` +
+    groups.map((g) => `<div class="pill-group"><span class="pill-group-lbl">${g.label}</span>${g.cs.map(pill).join("")}</div>`).join("");
 
   populateDateSelects();
 }
@@ -250,8 +250,6 @@ function populateDateSelects() {
 
 function selectSet(setId) {
   ACTIVE_SET = setId;
-  const selI = document.getElementById("ind-intent");
-  if (selI && selI.options.length) selI.value = [...selI.options].some((o) => o.value === setId) ? setId : "all";
   IND_PAGE = 1;
   PAGE = 1;
   setupControls();
@@ -464,6 +462,13 @@ function renderCompTable() {
 // ---------- Tab ngành ----------
 let VIEW = "kw";
 let IND_CHIP = "all";
+// Nhóm intent cho hàng chọn bộ; tab Ngành nghề chỉ dùng 3 bộ có intent ngành nghề
+const IND_SET_IDS = ["title", "title_location", "company"];
+const SET_GROUPS = [
+  { label: "Job Listing", test: (id) => !["blog", "tool"].includes(id) },
+  { label: "Blog", test: (id) => id === "blog" },
+  { label: "Tool / CV", test: (id) => id === "tool" },
+];
 let IND_PAGE = 1;
 const IND_SIZE = 20;
 
@@ -471,6 +476,15 @@ function setView(v) {
   VIEW = v;
   document.body.classList.toggle("view-ind", v === "ind");
   document.querySelectorAll(".view-tab").forEach((b) => b.classList.toggle("active", b.dataset.view === v));
+  if (v === "ind" && ACTIVE_SET !== "all" && !IND_SET_IDS.includes(ACTIVE_SET)) {
+    ACTIVE_SET = "all";
+    IND_PAGE = 1;
+    setupControls();
+    presetCompare("prev", true);
+    renderAll();
+    return;
+  }
+  setupControls();
   if (v === "ind") renderIndTable();
 }
 
@@ -495,16 +509,8 @@ function renderIndTable() {
   const f14 = new Set(inds.focus14);
   document.getElementById("ind-date-b").textContent = shortD(DATA.dates[DATE_B]);
   document.getElementById("ind-date-a").textContent = shortD(DATA.dates[DATE_A]);
-  // Bộ lọc intent: chỉ các bộ Job listing có ngành nghề
-  const selI = document.getElementById("ind-intent");
-  const intentSets = DATA.clusters.filter((c) => DATA.keywords.some((k) => k.c === c.id && k.n));
-  if (!selI.options.length) {
-    selI.innerHTML =
-      '<option value="all">Intent: Tất cả</option>' +
-      intentSets.map((c) => `<option value="${c.id}">Intent: ${esc(c.label.replace(/^\d+\.\d*\s*/, ""))}</option>`).join("");
-  }
-  const intent = selI.value || "all";
-  const base = intent === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === intent);
+  // Chỉ 3 bộ có intent ngành nghề: Title, Title × Location, Company (theo bộ đang chọn ở hàng trên)
+  const base = DATA.keywords.filter((k) => (ACTIVE_SET === "all" ? IND_SET_IDS.includes(k.c) : k.c === ACTIVE_SET));
   const byInd = {};
   base.forEach((k) => (k.n || []).forEach((n) => (byInd[n] = byInd[n] || []).push(k)));
   const q = (document.getElementById("ind-q").value || "").trim().toLowerCase();
@@ -547,7 +553,8 @@ function renderIndTable() {
         (r, i) => `
       <tr class="clickable" onclick="openIndustry('${esc(r.n).replace(/'/g, "\\'")}')" title="Xem keyword của ngành này">
         <td class="num" style="color:var(--text-light)">${start + i + 1}</td>
-        <td><strong>${esc(r.n)}</strong>${f14.has(r.n) ? '<span class="badge-f14">14 ưu tiên</span>' : ""}</td>
+        <td><strong>${esc(r.n)}</strong></td>
+        <td class="center">${f14.has(r.n) ? '<span class="f14-yes">✓</span>' : ""}</td>
         <td class="num">${r.kws.length ? fmt(r.vol) : '<span class="flat">—</span>'}</td>
         <td class="num">${r.kws.length ? fmt(r.kws.length) : '<span class="flat">0</span>'}</td>
         <td class="num">${r.crvB.meas ? fmt(r.crvB.t3) : '<span class="flat">—</span>'}</td>
@@ -555,7 +562,7 @@ function renderIndTable() {
         ${COMP.map((c) => `<td class="num">${pct(r.comp[c.key])}</td>`).join("")}
       </tr>`
       )
-      .join("") || '<tr><td colspan="9" style="text-align:center;color:var(--text-light)">Không có ngành phù hợp</td></tr>';
+      .join("") || '<tr><td colspan="10" style="text-align:center;color:var(--text-light)">Không có ngành phù hợp</td></tr>';
 
   document.getElementById("pg-ind").innerHTML =
     rows.length > IND_SIZE

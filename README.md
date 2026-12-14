@@ -38,9 +38,10 @@ python -m http.server 8780 --directory public
 
 `metadata_seed.json` chứa Volume, URL Target, Ngành, Khu vực, xuất từ bộ keyword trên Google Sheet. Keyword mới chưa có trong file này sẽ hiện Volume 0.
 
-## Ngành (tab «14 ngành ưu tiên»)
+## Ngành nghề (tab «Ngành nghề»)
 
 - `industry_seed.json`: keyword → ngành (taxonomy careerviet.vn) và danh sách 14 ngành ưu tiên, lấy từ tab «0. Bộ KW Joblisting - Tổng» (cột Ngành nghề, Nhóm ngành ưu tiên). Có 65 ngành: 59 ngành có keyword và 6 ngành trên careerviet.vn chưa có keyword.
 - Khi bộ tổng đổi ngành hoặc thêm keyword, chạy lại trên máy có service account Google: `python tools/build_industry_seed.py`, rồi commit file này. GitHub Actions không cần quyền Google.
-- Ngành chỉ gắn cho keyword Job listing. Keyword thuộc nhiều ngành được tính vào từng ngành.
+- Ngành chỉ gắn cho 3 bộ có intent ngành nghề: 1.2 Job × Title, 1.4 Job × Title × Location, 1.5 Job × Company (công ty thuộc ngành). Các bộ khác không tính vào tab này. Keyword thuộc nhiều ngành được tính vào từng ngành.
+- Hàng chọn bộ nằm dưới 2 tab, xếp theo nhóm intent. Ở tab Ngành nghề hàng này chỉ còn 3 bộ trên.
 - Tỉ trọng Top 3 = số KW Top 3 / số KW có số ở mốc đang chọn. Total volume = tổng volume các keyword của ngành.
