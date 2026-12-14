@@ -261,6 +261,9 @@
 "tuyển nhân viên kinh doanh": [
 "Bán hàng / Kinh doanh"
 ],
+"dạy tiếng anh online tuyển dụng": [
+"Biên phiên dịch"
+],
 "tuyển kế toán kho": [
 "Kế toán / Kiểm toán"
 ],
@@ -444,9 +447,6 @@
 "shinhan finance tuyển dụng": [
 "Ngân hàng"
 ],
-"việc làm trực page online tại nhà": [
-"Tiếp thị trực tuyến"
-],
 "tuyển dụng giảng viên đại học": [
 "Giáo dục / Đào tạo"
 ],
@@ -546,6 +546,15 @@
 "việc làm it đà nẵng": [
 "CNTT - Phần mềm"
 ],
+"gia sư online tuyển dụng": [
+"Giáo dục / Đào tạo"
+],
+"tuyển gia sư online": [
+"Giáo dục / Đào tạo"
+],
+"tuyển dụng gia sư online": [
+"Giáo dục / Đào tạo"
+],
 "tuyển dụng kỹ sư điện": [
 "Điện / Điện tử / Điện lạnh / Điện công nghiệp"
 ],
@@ -606,11 +615,17 @@
 "tuyển dụng tpbank": [
 "Ngân hàng"
 ],
+"tuyển gia sư tiếng anh online": [
+"Giáo dục / Đào tạo"
+],
 "viec lam it": [
 "CNTT - Phần mềm"
 ],
 "quản lý kho": [
 "Vận chuyển / Giao nhận / Kho vận"
+],
+"tuyển dụng giáo viên tiếng anh online": [
+"Giáo dục / Đào tạo"
 ],
 "viettel post tuyển dụng nhân viên bưu cục": [
 "Bưu chính viễn thông"
@@ -671,6 +686,12 @@
 ],
 "tuyển dụng kế toán đà nẵng": [
 "Kế toán / Kiểm toán"
+],
+"tuyển giáo viên tiếng anh online": [
+"Giáo dục / Đào tạo"
+],
+"việc làm giờ hành chính": [
+"Hành chính / Thư ký"
 ],
 "việc làm thêm cho dân văn phòng": [
 "Hành chính / Thư ký"
@@ -934,6 +955,9 @@
 "tuyển dụng qc": [
 "Quản lý chất lượng (QA/QC)"
 ],
+"nhân viên bán hàng part time": [
+"Bán hàng / Kinh doanh"
+],
 "tuyển dụng ngành luật": [
 "Luật / Pháp lý"
 ],
@@ -954,9 +978,6 @@
 ],
 "tuyển dụng it hải phòng": [
 "CNTT - Phần mềm"
-],
-"tuyển dụng giáo viên tiếng anh online": [
-"Giáo dục / Đào tạo"
 ],
 "tuyển dụng giám sát thi công nội thất": [
 "Xây dựng"
@@ -1039,8 +1060,8 @@
 "hr tuyển dụng": [
 "Nhân sự"
 ],
-"tuyển giáo viên tiếng anh online": [
-"Giáo dục / Đào tạo"
+"việc làm nhập liệu tại nhà": [
+"Hành chính / Thư ký"
 ],
 "chứng khoán tuyển dụng": [
 "Chứng khoán"
@@ -1156,6 +1177,9 @@
 "tuyển dụng thẩm định giá": [
 "Tài chính / Đầu tư"
 ],
+"nhân viên nhập liệu tại nhà": [
+"Hành chính / Thư ký"
+],
 "tuyển dụng thương mại điện tử": [
 "Điện / Điện tử / Điện lạnh / Điện công nghiệp"
 ],
@@ -1176,6 +1200,9 @@
 ],
 "tuyển dụng marketing cần thơ": [
 "Tiếp thị / Marketing"
+],
+"việc làm nhập liệu online": [
+"Hành chính / Thư ký"
 ],
 "nhân viên bán hàng tiếng anh": [
 "Bán hàng / Kinh doanh"
@@ -1251,6 +1278,9 @@
 ],
 "tuyển dụng msb": [
 "Ngân hàng"
+],
+"việc làm freelancer nhập liệu": [
+"Hành chính / Thư ký"
 ],
 "việc làm dầu khí": [
 "Dầu khí"
@@ -1605,9 +1635,6 @@
 ],
 "tiêm chủng long châu tuyển dụng": [
 "Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
-],
-"việc làm tiếng trung online": [
-"Biên phiên dịch"
 ],
 "tuyển dụng ehs": [
 "An toàn lao động"
@@ -2119,8 +2146,8 @@
 "tuyển dụng production supervisor": [
 "Sản xuất / Vận hành sản xuất"
 ],
-"việc làm tiếng trung online tại nhà": [
-"Biên phiên dịch"
+"việc làm trực page online tại nhà": [
+"Tiếp thị trực tuyến"
 ],
 "tuyển dụng customer service": [
 "Dịch vụ khách hàng"
@@ -2205,9 +2232,6 @@
 ],
 "việc làm xuất nhập khẩu đồng nai": [
 "Xuất nhập khẩu"
-],
-"việc làm nhập liệu tại nhà": [
-"Hành chính / Thư ký"
 ],
 "việc làm ngành dược tại hà nội": [
 "Dược phẩm / Hóa mỹ phẩm"
@@ -2451,9 +2475,6 @@
 ],
 "tuyển dụng bim": [
 "CNTT - Phần mềm"
-],
-"gia sư online tuyển dụng": [
-"Giáo dục / Đào tạo"
 ],
 "techcombank tuyển dụng tester": [
 "CNTT - Phần mềm"
@@ -2878,8 +2899,8 @@
 "công việc làm thêm tại nhà bằng điện thoại": [
 "Điện / Điện tử / Điện lạnh / Điện công nghiệp"
 ],
-"nhân viên bán hàng part time": [
-"Bán hàng / Kinh doanh"
+"việc làm online tiếng trung": [
+"Biên phiên dịch"
 ],
 "tuyển dụng sale admin hà nội": [
 "Bán hàng / Kinh doanh"
@@ -2898,9 +2919,6 @@
 ],
 "tuyển dụng ngân hàng an giang": [
 "Ngân hàng"
-],
-"tuyển dụng sale online": [
-"Bán hàng / Kinh doanh"
 ],
 "tuyển dụng giám đốc chi nhánh ngân hàng": [
 "Ngân hàng"
@@ -3895,25 +3913,7 @@
 "tôi muốn tìm việc làm tại nhà": [
 "Thu mua / Vật tư"
 ],
-"tuyển gia sư online": [
-"Giáo dục / Đào tạo"
-],
-"tuyển dụng gia sư online": [
-"Giáo dục / Đào tạo"
-],
-"sale online tuyển dụng": [
-"Bán hàng / Kinh doanh"
-],
-"tuyển sale online": [
-"Bán hàng / Kinh doanh"
-],
-"việc làm online tiếng trung": [
-"Biên phiên dịch"
-],
-"nhân viên nhập liệu tại nhà": [
-"Hành chính / Thư ký"
-],
-"dạy tiếng anh online tuyển dụng": [
+"việc làm tiếng trung part time": [
 "Biên phiên dịch"
 ],
 "tuyển dụng kế toán an giang": [
@@ -3946,8 +3946,8 @@
 "ngân hàng tây ninh tuyển dụng": [
 "Ngân hàng"
 ],
-"tuyển gia sư tiếng anh online": [
-"Giáo dục / Đào tạo"
+"tuyển dụng sale online": [
+"Bán hàng / Kinh doanh"
 ],
 "việc làm kế toán tại nghệ an": [
 "Kế toán / Kiểm toán"
@@ -4087,8 +4087,8 @@
 "tuyển dụng it ngân hàng": [
 "Ngân hàng"
 ],
-"việc làm nhập liệu online": [
-"Hành chính / Thư ký"
+"sale online tuyển dụng": [
+"Bán hàng / Kinh doanh"
 ],
 "tuyển dụng customer service logistics": [
 "Dịch vụ khách hàng"
@@ -4147,11 +4147,8 @@
 "tuyển dụng xuất nhập khẩu hà nội": [
 "Xuất nhập khẩu"
 ],
-"việc làm freelancer nhập liệu": [
-"Hành chính / Thư ký"
-],
-"việc làm giờ hành chính": [
-"Hành chính / Thư ký"
+"tuyển sale online": [
+"Bán hàng / Kinh doanh"
 ],
 "tuyển dụng kỹ sư cơ điện": [
 "Cơ khí / Ô tô / Tự động hóa"
@@ -4287,6 +4284,9 @@
 ],
 "tuyển dụng it quảng ninh": [
 "CNTT - Phần mềm"
+],
+"việc làm tiếng trung online": [
+"Biên phiên dịch"
 ],
 "tuyển dụng trainer": [
 "Giáo dục / Đào tạo"
@@ -4582,6 +4582,9 @@
 "việc làm sự kiện": [
 "Tổ chức sự kiện"
 ],
+"việc làm tiếng trung online tại nhà": [
+"Biên phiên dịch"
+],
 "tuyển seo leader": [
 "Tiếp thị / Marketing"
 ],
@@ -4686,9 +4689,6 @@
 ],
 "việc làm trắc địa": [
 "Trắc địa / Địa Chất"
-],
-"việc làm tiếng trung part time": [
-"Biên phiên dịch"
 ],
 "việc làm tiếng trung quận 7": [
 "Biên phiên dịch"
@@ -6396,6 +6396,102 @@
 ],
 "việc làm giảng viên thỉnh giảng tại hà nội": [
 "Giáo dục / Đào tạo"
+],
+"it helpdesk": [
+"CNTT - Phần cứng / Mạng"
+],
+"truyền thông nội bộ": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng it vũng tàu": [
+"CNTT - Phần mềm"
+],
+"việc làm it cho sinh viên mới ra trường": [
+"CNTT - Phần mềm"
+],
+"việc làm qa/qc thực phẩm tại tphcm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"việc làm thu mua bình dương": [
+"Bán hàng / Kinh doanh"
+],
+"việc làm ngành gỗ": [
+"Đồ gỗ"
+],
+"việc làm qa bình dương": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển dụng qa hcm": [
+"Quản lý chất lượng (QA/QC)"
+],
+"in ấn tuyển dụng": [
+"In ấn / Xuất bản"
+],
+"công ty dầu khí vũng tàu tuyển dụng mới nhất": [
+"Dầu khí"
+],
+"xử lý nợ ngân hàng tuyển dụng": [
+"Ngân hàng"
+],
+"tuyển dụng ngành hóa tại tphcm": [
+"Hóa học"
+],
+"việc làm it helpdesk hcm": [
+"CNTT - Phần cứng / Mạng"
+],
+"hdbank tuyển dụng": [
+"Ngân hàng"
+],
+"điện gió tuyển dụng": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"việc làm kho vận bình dương": [
+"Vận chuyển / Giao nhận / Kho vận"
+],
+"việc làm ngành điện": [
+"Điện / Điện tử / Điện lạnh / Điện công nghiệp"
+],
+"production manager tuyển dụng": [
+"Sản xuất / Vận hành sản xuất"
+],
+"việc làm visa": [
+"Du lịch"
+],
+"kiểm toán nội bộ": [
+"Kế toán / Kiểm toán"
+],
+"vingroup tuyển dụng xây dựng": [
+"Xây dựng"
+],
+"big4 tuyển dụng": [
+"Kế toán / Kiểm toán"
+],
+"tuyển nhân viên y tế công ty tại biên hòa": [
+"Y tế / Chăm sóc sức khỏe / Thẩm mỹ / Làm đẹp"
+],
+"tuyển dụng nhân viên chất lượng": [
+"Quản lý chất lượng (QA/QC)"
+],
+"tuyển trợ giảng đại học": [
+"Giáo dục / Đào tạo"
+],
+"tuyển kế toán đồng nai": [
+"Kế toán / Kiểm toán"
+],
+"thực tập sinh marketing": [
+"Tiếp thị / Marketing"
+],
+"tuyển dụng sân golf": [
+"Sản xuất / Vận hành sản xuất"
+],
+"tuyển dụng marketing hồ chí minh": [
+"Tiếp thị / Marketing"
+],
+"việc làm tổ chức sự kiện tphcm": [
+"Tổ chức sự kiện"
+],
+"long châu tuyển dụng": [
+"Dược phẩm / Hóa mỹ phẩm"
 ]
 }
 }

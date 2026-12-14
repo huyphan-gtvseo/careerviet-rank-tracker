@@ -52,6 +52,7 @@ PUBLIC_DATA = BASE_DIR / "public" / "data"
 # Cache lượt quét đã xong (không đổi nữa) commit vào repo để GitHub Actions không phải kéo lại lịch sử
 CACHE_DIR = BASE_DIR / "spyserp-cache"
 META_SEED = BASE_DIR / "metadata_seed.json"
+EXTRA_SEED = BASE_DIR / "extra_keywords.json"  # KW bộ tổng chưa có ở dự án bộ con, lấy ranking từ dự án Ưu tiên (tools/build_metadata_seed.py)
 IND_SEED = BASE_DIR / "industry_seed.json"  # keyword -> ngành, 14 ngành ưu tiên (tools/build_industry_seed.py)
 IND_SETS = {"title", "title_location", "company"}  # chỉ 3 bộ có intent ngành nghề: Title, Title × Location, Company
 
@@ -430,12 +431,37 @@ def main() -> None:
             return
         raise
 
+    # KW bổ sung từ bộ Ưu tiên: lấy ranking ở dự án Ưu tiên, gộp vào đúng bộ theo Intent bộ tổng (không có số đối thủ)
+    extra_dates: set[str] = set()
+    if EXTRA_SEED.exists():
+        ex_cfg = json.loads(EXTRA_SEED.read_text(encoding="utf-8"))
+        ex_map = ex_cfg.get("keywords", {})
+        xpid = ex_cfg.get("source_project")
+        if ex_map and xpid:
+            try:
+                cx = pull_project(client, {"id": "_extra", "pid": xpid, "se": SE_MOBILE, "label": "", "group": "", "competitors": False}, proj_map.get(xpid, {}))
+                nk = lambda t: re.sub(r"\s+", " ", unicodedata.normalize("NFC", t).strip().lower())
+                have = {cid: {nk(r["kw"]) for r in c["keywords"].values()} for cid, c in pulled.items()}
+                added = 0
+                for kid, rec in cx["keywords"].items():
+                    sid = ex_map.get(nk(rec["kw"]))
+                    if sid in pulled and nk(rec["kw"]) not in have[sid] and rec["hist"]:
+                        rec["xs"] = max(rec["hist"])
+                        pulled[sid]["keywords"]["x" + kid] = rec
+                        have[sid].add(nk(rec["kw"]))
+                        extra_dates.update(rec["hist"])
+                        added += 1
+                print(f"     Extra: {added}/{len(ex_map)} KW từ dự án {xpid}")
+            except Exception as exc:
+                print(f"::warning::Không lấy được KW bổ sung từ dự án {xpid}: {str(exc)[:160]}")
+
     # Preserve canonical cluster order & build unified date list
     clusters_meta = []
     all_dates_set: set[str] = set()
     for cfg in PROJECTS:
         c = pulled[cfg["id"]]
         all_dates_set.update(c["dates"])
+    all_dates_set.update(extra_dates)
     all_dates = sorted(all_dates_set)
     date_to_idx = {d: i for i, d in enumerate(all_dates)}
 
@@ -477,6 +503,8 @@ def main() -> None:
                 "w": 1 if is_wrong_url(ut, ur) else 0,
                 "h": {str(date_to_idx[d]): r for d, r in rec["hist"].items() if d in date_to_idx},
             }
+            if rec.get("xs"):
+                item["xs"] = rec["xs"]  # KW bổ sung: lượt quét cuối ở dự án Ưu tiên
             if c["id"] in IND_SETS:
                 inds = ind_seed["kw"].get(re.sub(r"\s+", " ", unicodedata.normalize("NFC", rec["kw"]).strip().lower()))
                 if inds:

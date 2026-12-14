@@ -44,6 +44,12 @@ python -m http.server 8780 --directory public
 
 `metadata_seed.json` chứa Volume, URL Target, Ngành, Khu vực, xuất từ bộ keyword trên Google Sheet. Keyword mới chưa có trong file này sẽ hiện Volume 0.
 
+## Keyword bổ sung từ bộ Ưu tiên
+
+- `extra_keywords.json`: keyword bộ tổng có nhãn «Thêm mới 14/12» (87 KW của bộ Ưu tiên chưa có ở dự án bộ con). Builder lấy ranking của các KW này ở dự án SpySERP Ưu tiên (247696) và gộp vào đúng bộ theo Intent bộ tổng. Bảng chi tiết ghi «Quét tới dd/mm · bộ Ưu tiên», chưa có số đối thủ.
+- Dự án 247696 đang tắt quét tự động (lượt cuối 03/12/2026). Muốn số mới thì bật lại lịch quét, hoặc thêm các KW này vào dự án SpySERP của bộ con.
+- `metadata_seed.json` (Volume, URL Target, Ngành, Khu vực) và `extra_keywords.json` làm mới bằng `python tools/build_metadata_seed.py` trên máy có service account Google.
+
 ## Ngành nghề (tab «Ngành nghề»)
 
 - `industry_seed.json`: keyword → ngành (taxonomy careerviet.vn) và danh sách 14 ngành ưu tiên, lấy từ tab «0. Bộ KW Joblisting - Tổng» (cột Ngành nghề, Nhóm ngành ưu tiên). Có 65 ngành: 59 ngành có keyword và 6 ngành trên careerviet.vn chưa có keyword.
