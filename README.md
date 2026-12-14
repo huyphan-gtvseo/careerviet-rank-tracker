@@ -21,6 +21,12 @@ Dashboard tĩnh theo dõi ranking 8 bộ keyword CareerViet và 3 đối thủ (
 | 2. Blog | 248493 | Mobile | TopCV |
 | 3. Tool / Tạo CV | 253381 | Mobile | TopCV, VNW, VL24h |
 
+## Địa chỉ
+
+- Cloudflare Pages: https://careerviet-tracker-ranking.pages.dev/ (project `careerviet-tracker-ranking`, nối repo này, nhánh `main`, thư mục `public`, không có build command). Mỗi commit lên `main` thì Cloudflare tự deploy lại, kể cả commit data của workflow.
+- GitHub Pages: https://huyphan-gtvseo.github.io/careerviet-rank-tracker/ (chạy song song).
+- `public/_headers`: header `X-Robots-Tag: noindex` cho bản Cloudflare, data không cache.
+
 ## Tự cập nhật
 
 Workflow `.github/workflows/sync-rankings.yml` chạy lúc 08:30 và 14:30 (giờ Việt Nam), sau lượt quét tự động 07:00 của SpySERP. Workflow kéo data mới, commit `public/data/`, rồi deploy lên Pages. Muốn chạy ngay thì vào tab Actions, chọn workflow này và bấm Run workflow.
