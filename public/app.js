@@ -237,15 +237,19 @@ function populateDateSelects() {
   const avail = getAvailableDates(ACTIVE_SET);
   const selA = document.getElementById("sel-date-a");
   const selB = document.getElementById("sel-date-b");
-  const opts = avail
-    .map((di) => `<option value="${di}">${shortD(DATA.dates[di])} (${DATA.dates[di]})${isAnomalous(ACTIVE_SET, di) ? " ⚠ bất thường" : ""}</option>`)
+  // «mới nhất» = mốc Hiện tại mặc định (bộ «Tất cả»: lượt quét mới nhất mà đủ bộ cùng có)
+  const last = latestB();
+  const lastTag = ACTIVE_SET === "all" && last !== avail[avail.length - 1] ? " · mới nhất đủ bộ" : " · mới nhất";
+  const opts = (markLatest) => avail
+    .map((di) => `<option value="${di}">${shortD(DATA.dates[di])} (${DATA.dates[di]})${markLatest && di === last ? lastTag : ""}${isAnomalous(ACTIVE_SET, di) ? " ⚠ bất thường" : ""}</option>`)
     .join("");
-  selA.innerHTML = opts;
-  selB.innerHTML = opts;
+  selA.innerHTML = opts(false);
+  selB.innerHTML = opts(true);
   if (!avail.includes(DATE_B)) DATE_B = avail[avail.length - 1];
   if (!avail.includes(DATE_A) || DATE_A >= DATE_B) DATE_A = avail[Math.max(0, avail.length - 2)];
   selA.value = String(DATE_A);
   selB.value = String(DATE_B);
+  updateCompareUI();
 }
 
 function selectSet(setId) {
@@ -257,36 +261,68 @@ function selectSet(setId) {
   renderAll();
 }
 
-function presetCompare(mode, silent = false) {
+// Cặp mốc {a, b} của từng nút chọn nhanh (không đổi state) — dùng cho cả bấm nút lẫn tô nút đang bật
+function presetDates(mode) {
   const avail = getAvailableDates(ACTIVE_SET);
-  if (avail.length < 2) return;
+  if (avail.length < 2) return null;
   // For "all", pick latest common date (>=5 sets) so comparison is apples-to-apples
   const counts = {};
   DATA.clusters.forEach((c) => c.dates.forEach((di) => (counts[di] = (counts[di] || 0) + 1)));
   const fullDates = ACTIVE_SET === "all" ? avail.filter((di) => (counts[di] || 0) >= 5) : avail;
-  const endIdx = fullDates.length ? fullDates[fullDates.length - 1] : avail[avail.length - 1];
-
-  DATE_B = endIdx;
+  const b = fullDates.length ? fullDates[fullDates.length - 1] : avail[avail.length - 1];
+  let a = null;
   if (mode === "prev") {
-    const pos = fullDates.indexOf(endIdx);
-    DATE_A = pos > 0 ? fullDates[pos - 1] : avail[Math.max(0, avail.length - 2)];
+    const pos = fullDates.indexOf(b);
+    a = pos > 0 ? fullDates[pos - 1] : avail[Math.max(0, avail.length - 2)];
     // bỏ qua mốc A có cảnh báo bất thường (vd lượt quét 03/12), lùi về mốc bình thường gần nhất
     for (let p = pos - 1; p >= 0; p--) {
-      if (!isAnomalous(ACTIVE_SET, fullDates[p])) { DATE_A = fullDates[p]; break; }
+      if (!isAnomalous(ACTIVE_SET, fullDates[p])) { a = fullDates[p]; break; }
     }
   } else if (mode === "oct15") {
-    DATE_A = avail.find((di) => DATA.dates[di] >= "2026-10-15") ?? avail[0];
+    a = avail.find((di) => DATA.dates[di] >= "2026-10-15") ?? avail[0];
   } else if (mode === "oct22") {
-    DATE_A = avail.find((di) => DATA.dates[di] >= "2026-10-22") ?? avail[0];
+    a = avail.find((di) => DATA.dates[di] >= "2026-10-22") ?? avail[0];
   }
+  return { a, b };
+}
+
+function presetCompare(mode, silent = false) {
+  const p = presetDates(mode);
+  if (!p) return;
+  DATE_A = p.a;
+  DATE_B = p.b;
   document.getElementById("sel-date-a").value = String(DATE_A);
   document.getElementById("sel-date-b").value = String(DATE_B);
   if (!silent) renderAll();
 }
 
+// Tô nút chọn nhanh khớp cặp mốc đang xem; báo khi «Hiện tại» không phải lượt quét mới nhất
+function updateCompareUI() {
+  document.querySelectorAll(".dc-preset").forEach((btn) => {
+    const p = presetDates(btn.dataset.preset);
+    btn.classList.toggle("active", !!p && p.a === DATE_A && p.b === DATE_B);
+  });
+  const boxNew = document.querySelector(".dc-new");
+  if (boxNew) boxNew.classList.toggle("not-latest", DATE_B !== latestB());
+}
+
+function latestB() {
+  const p = presetDates("prev");
+  const avail = getAvailableDates(ACTIVE_SET);
+  return p ? p.b : avail[avail.length - 1];
+}
+
 function onDateChange() {
   DATE_A = parseInt(document.getElementById("sel-date-a").value, 10);
   DATE_B = parseInt(document.getElementById("sel-date-b").value, 10);
+  // Mốc cũ phải trước Hiện tại: trùng hoặc sau thì lùi Mốc cũ về lượt quét liền trước
+  if (DATE_A >= DATE_B) {
+    const prev = getAvailableDates(ACTIVE_SET).filter((di) => di < DATE_B);
+    if (prev.length) {
+      DATE_A = prev[prev.length - 1];
+      document.getElementById("sel-date-a").value = String(DATE_A);
+    }
+  }
   PAGE = 1;
   renderAll();
 }
@@ -368,6 +404,7 @@ function renderAll() {
   const depth = DATA.meta.depth || 50;
 
   document.getElementById("th-delta").textContent = `Δ ${dA}→${dB}`;
+  updateCompareUI();
 
   // KPI Strip: Tổng KW · Top 3 / tổng · Biến động Top 3 · Vị trí TB · Sai URL
   const avgDiff = st.avgA != null && st.avgB != null ? +(st.avgB - st.avgA).toFixed(2) : null;
@@ -694,7 +731,9 @@ function renderTrendChart(kws) {
       const showVal = i === 0 || i === pts.length - 1 || i % step === 0;
       const valTxt = TREND_METRIC === "top3" || TREND_METRIC === "top10" ? `${vals[i]}%` : vals[i];
       const hi = p.di === DATE_A || p.di === DATE_B;
-      return `<circle cx="${cx}" cy="${cy}" r="${hi ? 5.5 : 3.8}" fill="${hi ? col : "var(--surface)"}" stroke="${col}" stroke-width="2.2">
+      // vòng màu khớp thanh So sánh: cam = Mốc cũ, xanh dương = Hiện tại
+      const ring = p.di === DATE_B ? "var(--accent)" : p.di === DATE_A ? "var(--amber)" : "";
+      return `${ring ? `<circle cx="${cx}" cy="${cy}" r="9.5" fill="none" stroke="${ring}" stroke-width="2.4"><title>${p.di === DATE_B ? "Hiện tại" : "Mốc cũ"}: ${p.lbl}</title></circle>` : ""}<circle cx="${cx}" cy="${cy}" r="${hi ? 5.5 : 3.8}" fill="${hi ? col : "var(--surface)"}" stroke="${col}" stroke-width="2.2">
                 <title>${p.lbl} (${p.meas} KW): Avg ${p.avg} · Top 3: ${p.top3}% · Top 10: ${p.top10}% · >${depth}: ${p.out}</title>
               </circle>
               ${showVal ? `<text x="${cx}" y="${cy - 9}" text-anchor="middle" font-size="10" font-weight="700" fill="${col}">${valTxt}</text>` : ""}

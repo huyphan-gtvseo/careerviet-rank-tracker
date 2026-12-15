@@ -45,13 +45,21 @@
   <div class="ribbon">
     <div class="ribbon-inner">
       <div class="date-compare">
-        <span>So sánh:</span>
-        <select id="sel-date-a" class="select" onchange="onDateChange()"></select>
-        <span>→</span>
-        <select id="sel-date-b" class="select" onchange="onDateChange()"></select>
-        <button class="btn btn-surface btn-sm" onclick="presetCompare('prev')">Tuần gần nhất</button>
-        <button class="btn btn-surface btn-sm" onclick="presetCompare('oct15')">vs 15/10</button>
-        <button class="btn btn-surface btn-sm" onclick="presetCompare('oct22')">vs 22/10</button>
+        <label class="dc-box dc-old" title="Mốc cũ: ngày dùng làm gốc để so. Mọi số ▲▼ trên trang = Hiện tại trừ Mốc cũ">
+          <span class="dc-tag">Mốc cũ (để so)</span>
+          <select id="sel-date-a" class="select" onchange="onDateChange()"></select>
+        </label>
+        <span class="dc-arrow">→</span>
+        <label class="dc-box dc-new" title="Hiện tại: ngày đang xem ranking. Mặc định là lượt quét mới nhất">
+          <span class="dc-tag">Hiện tại</span>
+          <select id="sel-date-b" class="select" onchange="onDateChange()"></select>
+        </label>
+        <div class="dc-presets">
+          <span class="dc-presets-lbl">Chọn nhanh mốc cũ:</span>
+          <button class="btn btn-surface btn-sm dc-preset" data-preset="prev" onclick="presetCompare('prev')">Tuần trước</button>
+          <button class="btn btn-surface btn-sm dc-preset" data-preset="oct15" onclick="presetCompare('oct15')">15/10</button>
+          <button class="btn btn-surface btn-sm dc-preset" data-preset="oct22" onclick="presetCompare('oct22')">22/10</button>
+        </div>
       </div>
     </div>
   </div>
@@ -71,7 +79,7 @@
     <div class="card" id="ind-view">
       <div class="card-hdr">
         <div>
-          <h2 class="card-title">Ranking theo ngành nghề: <span id="ind-date-b">—</span> so với <span id="ind-date-a">—</span></h2>
+          <h2 class="card-title">Ranking theo ngành nghề: <span id="ind-date-b" class="d-new">—</span> so với <span id="ind-date-a" class="d-old">—</span></h2>
         </div>
       </div>
       <div class="filter-row">
@@ -118,7 +126,7 @@
     <div class="card">
       <div class="card-hdr">
         <div>
-          <h2 class="card-title">CareerViet vs Đối thủ theo từng bộ: <span id="cmp-date-b">—</span> so với <span id="cmp-date-a">—</span></h2>
+          <h2 class="card-title">CareerViet vs Đối thủ theo từng bộ: <span id="cmp-date-b" class="d-new">—</span> so với <span id="cmp-date-a" class="d-old">—</span></h2>
         </div>
       </div>
       <div class="table-wrap">
