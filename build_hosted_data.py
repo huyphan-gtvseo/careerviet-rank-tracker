@@ -462,8 +462,40 @@ def main() -> None:
         nk2 = lambda t: re.sub(r"\s+", " ", unicodedata.normalize("NFC", t).strip().lower())
         side = {k: set(mem.get(k, [])) for k in ("blog", "tool")}
         job = mem.get("job", {})
-        stat = {"bo": 0, "chuyen": 0, "trung": 0}
-        own = {cid: {nk2(r["kw"]) for kid, r in c["keywords"].items() if job.get(nk2(r["kw"])) == cid} for cid, c in pulled.items()}
+        stat = {"bo": 0, "chuyen": 0, "trung": 0, "noi": 0}
+        def nod(t: str) -> str:
+            t = unicodedata.normalize("NFD", t).replace("đ", "d")
+            return "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
+        job_nod = {nod(k): k for k in job}
+        # chỉ mục KW đúng bộ: norm -> key trong cluster
+        idx = {cid: {nk2(r["kw"]): kid for kid, r in c["keywords"].items() if job.get(nk2(r["kw"])) == cid} for cid, c in pulled.items()}
+
+        def attach(tgt: str, n: str, rec: dict, comp: dict | None, src_label: str) -> str:
+            """Gắn KW (lịch sử) vào bộ tgt. Bộ tgt đã có KW thì chỉ nối các mốc trước mốc đầu của nó (KW mới thêm lại vào dự án đúng)."""
+            tc = pulled[tgt]
+            if n in idx[tgt]:
+                cur = tc["keywords"][idx[tgt][n]]
+                first = min(cur["hist"]) if cur["hist"] else "9999"
+                old = {d: v for d, v in rec["hist"].items() if d < first}
+                if not old:
+                    return "trung"
+                cur["hist"].update(old)
+                cur["mv"] = f"{src_label} (trước {first[8:10]}/{first[5:7]})"
+                if comp:
+                    cc = tc["competitors"].setdefault(idx[tgt][n], {})
+                    for ck, hh in comp.items():
+                        for d, v in hh.items():
+                            if d < first:
+                                cc.setdefault(ck, {}).setdefault(d, v)
+                return "noi"
+            rec["mv"] = src_label
+            key = "m" + str(len(tc["keywords"])) + "_" + n[:20]
+            tc["keywords"][key] = rec
+            if comp:
+                tc["competitors"][key] = comp
+            idx[tgt][n] = key
+            return "chuyen"
+
         for cid, c in pulled.items():
             for kid in list(c["keywords"]):
                 rec = c["keywords"][kid]
@@ -473,19 +505,28 @@ def main() -> None:
                         del c["keywords"][kid]; stat["bo"] += 1
                     continue
                 tgt = job.get(n)
+                if tgt is None and job.get(job_nod.get(nod(n), "")) is not None:
+                    alias = job_nod[nod(n)]  # bản không dấu / sai chính tả của KW trên Sheet
+                    old_kw = rec["kw"]
+                    tgt, n = job[alias], alias
+                    rec["kw"] = alias
+                    if tgt == cid and alias not in idx[cid]:
+                        rec["mv"] = f"bản cũ: {old_kw}"
+                        idx[cid][alias] = kid
+                        continue
+                    if tgt == cid:
+                        del c["keywords"][kid]
+                        stat[attach(cid, n, rec, c["competitors"].get(kid), f"bản cũ: {old_kw}")] += 1
+                        continue
                 if tgt is None:
                     del c["keywords"][kid]; stat["bo"] += 1
                 elif tgt != cid:
                     del c["keywords"][kid]
-                    if tgt in pulled and n not in own[tgt]:
-                        rec["mv"] = c["label"]
-                        pulled[tgt]["keywords"]["m" + kid] = rec
-                        if kid in c["competitors"]:
-                            pulled[tgt]["competitors"]["m" + kid] = c["competitors"][kid]
-                        own[tgt].add(n); stat["chuyen"] += 1
+                    if tgt in pulled:
+                        stat[attach(tgt, n, rec, c["competitors"].get(kid), c["label"])] += 1
                     else:
-                        stat["trung"] += 1
-        print(f"     Đối chiếu Sheet: bỏ {stat['bo']} KW thừa · chuyển {stat['chuyen']} KW về đúng bộ · bỏ {stat['trung']} bản trùng")
+                        stat["bo"] += 1
+        print(f"     Đối chiếu Sheet: bỏ {stat['bo']} KW thừa · chuyển {stat['chuyen']} KW về đúng bộ · nối lịch sử {stat['noi']} KW · bỏ {stat['trung']} bản trùng")
 
     # Preserve canonical cluster order & build unified date list
     clusters_meta = []
