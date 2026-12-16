@@ -2,8 +2,13 @@ name: Sync CareerViet SpySERP Rankings & Deploy Pages
 
 on:
   schedule:
-    # Mỗi giờ 07:15 -> 20:15 giờ Việt Nam (UTC 00:15 -> 13:15): bắt cả lượt quét tự động 07:00 lẫn lượt bấm tay trên SpySERP
-    - cron: "15 0-13 * * *"
+    # SpySERP quét thứ 4 07:00 giờ VN. Luật: thứ 4 09:30 kéo số (UTC 02:30), thêm 2 lượt bù 11:30 + 14:30
+    # vì bộ lớn (1.2, 1.5) quét xong muộn hơn. Lượt nào không có số mới thì không deploy.
+    # Lịch GitHub có thể trễ vài giờ hoặc bị bỏ lúc máy chủ đông, nên có lượt bù + 1 lượt tối mỗi ngày (bắt lượt quét tay).
+    - cron: "30 2 * * 3"
+    - cron: "30 4 * * 3"
+    - cron: "30 7 * * 3"
+    - cron: "37 12 * * *"
   workflow_dispatch: {}
 
 permissions:

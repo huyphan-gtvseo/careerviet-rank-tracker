@@ -153,7 +153,7 @@ async function init() {
   renderAll();
 }
 
-// Tải lại data/rankings.json (GitHub Actions kéo SpySERP mỗi giờ). manual = người bấm nút.
+// Tải lại data/rankings.json (GitHub Actions kéo SpySERP thứ 4 09:30 + lượt bù, xem sync-rankings.yml). manual = người bấm nút.
 async function checkUpdate(manual) {
   const btn = document.getElementById("btn-sync");
   if (manual) {
