@@ -237,11 +237,11 @@ function populateDateSelects() {
   const avail = getAvailableDates(ACTIVE_SET);
   const selA = document.getElementById("sel-date-a");
   const selB = document.getElementById("sel-date-b");
-  // «mới nhất» = mốc Hiện tại mặc định (bộ «Tất cả»: lượt quét mới nhất mà đủ bộ cùng có)
-  const last = latestB();
-  const lastTag = ACTIVE_SET === "all" && last !== avail[avail.length - 1] ? " · mới nhất đủ bộ" : " · mới nhất";
+  // ô Hiện tại: mốc mới nhất ghi «mới nhất» (số bộ đã quét hiện ở nhãn HIỆN TẠI, xem updateCompareUI)
+  const newest = avail[avail.length - 1];
+  const tagOf = (di) => (di === newest ? " · mới nhất" : "");
   const opts = (markLatest) => avail
-    .map((di) => `<option value="${di}">${shortD(DATA.dates[di])} (${DATA.dates[di]})${markLatest && di === last ? lastTag : ""}${isAnomalous(ACTIVE_SET, di) ? " ⚠ bất thường" : ""}</option>`)
+    .map((di) => `<option value="${di}">${shortD(DATA.dates[di])} (${DATA.dates[di]})${markLatest ? tagOf(di) : ""}${isAnomalous(ACTIVE_SET, di) ? " ⚠ bất thường" : ""}</option>`)
     .join("");
   selA.innerHTML = opts(false);
   selB.innerHTML = opts(true);
@@ -302,14 +302,22 @@ function updateCompareUI() {
     const p = presetDates(btn.dataset.preset);
     btn.classList.toggle("active", !!p && p.a === DATE_A && p.b === DATE_B);
   });
+  // «chưa phải mới nhất» chỉ khi còn ngày mới hơn; đang xem ngày mới nhất mà SpySERP chưa quét đủ bộ thì ghi số bộ đã quét
+  const avail = getAvailableDates(ACTIVE_SET);
+  const stale = DATE_B !== avail[avail.length - 1];
+  const sc = stale ? "" : scannedSets(DATE_B);
   const boxNew = document.querySelector(".dc-new");
-  if (boxNew) boxNew.classList.toggle("not-latest", DATE_B !== latestB());
+  if (boxNew) boxNew.classList.toggle("not-latest", stale);
+  const note = document.getElementById("dc-new-note");
+  if (note) note.textContent = stale ? "(chưa phải mới nhất)" : sc ? `(${sc} bộ đã quét)` : "";
 }
 
-function latestB() {
-  const p = presetDates("prev");
-  const avail = getAvailableDates(ACTIVE_SET);
-  return p ? p.b : avail[avail.length - 1];
+// Bộ «Tất cả»: ngày `di` mới có bao nhiêu bộ quét xong, dạng "5/8"; đủ bộ hoặc đang xem 1 bộ thì trả ""
+function scannedSets(di) {
+  if (ACTIVE_SET !== "all") return "";
+  const cs = DATA.clusters.filter((c) => VIEW !== "ind" || IND_SET_IDS.includes(c.id)); // tab Ngành nghề chỉ tính 3 bộ
+  const n = cs.filter((c) => c.dates.includes(di)).length;
+  return n < cs.length ? `${n}/${cs.length}` : "";
 }
 
 function onDateChange() {
