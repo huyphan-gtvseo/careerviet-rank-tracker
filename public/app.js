@@ -1023,8 +1023,8 @@ function renderKwTable() {
   const q = (document.getElementById("f-q").value || "").trim().toLowerCase();
   const sort = document.getElementById("f-sort").value;
 
-  // 3 mốc gần nhất (tính tới mốc B) của bộ đang xem
-  const KW_COLS = getAvailableDates(ACTIVE_SET).filter((di) => di <= DATE_B).slice(-3);
+  // 3 mốc gần nhất (tính tới mốc B) của bộ đang xem, xếp mới nhất trước: ngay sau Best Pos là ngày mới nhất → cũ nhất
+  const KW_COLS = getAvailableDates(ACTIVE_SET).filter((di) => di <= DATE_B).slice(-3).reverse();
   KW_COLS.forEach((di, i) => {
     const th = document.getElementById(`th-d${i}`);
     if (th) th.textContent = shortD(DATA.dates[di]) + (isAnomalous(ACTIVE_SET, di) ? " ⚠" : "");
