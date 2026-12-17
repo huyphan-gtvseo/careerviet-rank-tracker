@@ -57,13 +57,13 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      # Lượt nào cũng deploy (lịch chỉ còn vài lượt/tuần): lượt trước lỗi deploy phía GitHub
+      # (vd 16/12 «No artifacts named github-pages») thì lượt sau tự bù, không kẹt bản cũ.
       - name: Upload Pages artifact
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
       - name: Deploy to GitHub Pages
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         id: deployment
         uses: actions/deploy-pages@v4
