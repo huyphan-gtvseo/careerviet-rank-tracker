@@ -401,3 +401,11 @@ body.view-ind #ind-view { display: block; }
 .kw-loc { font-size: 11px; color: var(--text-light); white-space: nowrap; }
 
 .kw-xs { font-size: 10.5px; color: #b45309; white-space: nowrap; }
+
+/* Sắp xếp theo đầu cột: mũi tên ↕ xám mờ, cột đang sắp ▼/▲ màu xanh */
+th[data-sort] { cursor: pointer; user-select: none; }
+th[data-sort]:hover { color: var(--text); }
+.sort-ic { display: inline-block; margin-left: 4px; font-size: 10.5px; color: var(--text-light); opacity: 0.45; transition: opacity 0.12s; }
+th[data-sort]:hover .sort-ic { opacity: 0.85; }
+th.sort-on { color: var(--accent); }
+th.sort-on .sort-ic { color: var(--accent); opacity: 1; }

@@ -586,7 +586,13 @@ function renderIndTable() {
   const sort = document.getElementById("ind-sort").value;
   const t3 = (r) => (r.crvB.top3 == null ? -1 : r.crvB.top3);
   const gap = (r) => (r.comp.topcv.top3 == null || r.crvB.top3 == null ? -999 : r.comp.topcv.top3 - r.crvB.top3);
-  if (sort === "vol") rows.sort((a, b) => b.vol - a.vol);
+  const t3v = (st) => (st.meas ? st.top3 : null);
+  if (sortByCol("ind", rows, {
+    name: (r) => r.n, f14: (r) => (f14.has(r.n) ? 1 : 0), vol: (r) => (r.kws.length ? r.vol : null), kw: (r) => r.kws.length,
+    t3n: (r) => (r.crvB.meas ? r.crvB.t3 : null), t3: (r) => t3v(r.crvB),
+    c0: (r) => t3v(r.comp[COMP[0].key]), c1: (r) => t3v(r.comp[COMP[1].key]), c2: (r) => t3v(r.comp[COMP[2].key]),
+  }));
+  else if (sort === "vol" || sort === "col") rows.sort((a, b) => b.vol - a.vol);
   else if (sort === "t3_desc") rows.sort((a, b) => t3(b) - t3(a) || b.vol - a.vol);
   else if (sort === "t3_asc") rows.sort((a, b) => (t3(a) < 0 ? 999 : t3(a)) - (t3(b) < 0 ? 999 : t3(b)) || b.vol - a.vol);
   else if (sort === "gap_topcv") rows.sort((a, b) => gap(b) - gap(a) || b.vol - a.vol);
@@ -627,6 +633,7 @@ function renderIndTable() {
       ? `<div>${start + 1}–${Math.min(start + IND_SIZE, rows.length)} / ${rows.length} ngành nghề</div>
          <div style="display:flex;gap:6px">${Array.from({ length: maxP }, (_, i) => `<button class="btn btn-sm ${i + 1 === IND_PAGE ? "btn-primary" : "btn-surface"}" onclick="IND_PAGE=${i + 1};renderIndTable()">${i + 1}</button>`).join("")}</div>`
       : `<div>${rows.length} ngành nghề</div>`;
+  paintSortHeads();
 }
 
 function setTrendMetric(m) {
@@ -785,13 +792,16 @@ function renderDistChart(kws) {
     const st = domStats(kws, (k) => (d.key === "crv" ? rankAt(k, DATE_B) : compAt(k, d.key, DATE_B)));
     return { d, st };
   });
-  rows.sort((a, b) => b.st.t3 - a.st.t3);
+  if (!sortByCol("dist", rows, {
+    dom: (r) => r.d.label, avg: (r) => r.st.avg, t3: (r) => r.st.t3, t5: (r) => r.st.t5 - r.st.t3, t10: (r) => r.st.t10 - r.st.t5,
+    b11: (r) => r.st.b11, out: (r) => r.st.out, meas: (r) => r.st.meas,
+  })) rows.sort((a, b) => b.st.t3 - a.st.t3);
   document.getElementById("chart-dist").innerHTML = `
     <div class="table-wrap">
       <table class="tbl-compact">
         <thead><tr>
-          <th>Domain</th><th class="num">Vị trí TB</th><th class="num">Top 1–3</th><th class="num">Top 4–5</th>
-          <th class="num">Top 6–10</th><th class="num">Top 11–${depth}</th><th class="num">Ngoài ${depth}</th><th class="num">Tổng KW</th>
+          <th data-sort="dist:dom" data-text>Domain</th><th class="num" data-sort="dist:avg">Vị trí TB</th><th class="num" data-sort="dist:t3">Top 1–3</th><th class="num" data-sort="dist:t5">Top 4–5</th>
+          <th class="num" data-sort="dist:t10">Top 6–10</th><th class="num" data-sort="dist:b11">Top 11–${depth}</th><th class="num" data-sort="dist:out">Ngoài ${depth}</th><th class="num" data-sort="dist:meas">Tổng KW</th>
         </tr></thead>
         <tbody>${rows
           .map(
@@ -809,16 +819,21 @@ function renderDistChart(kws) {
           .join("")}</tbody>
       </table>
     </div>`;
+  paintSortHeads();
 }
 
 function renderSetsTable() {
   const card = document.getElementById("card-sets");
   if (card) card.style.display = ACTIVE_SET === "all" ? "" : "none";
   if (ACTIVE_SET !== "all") return;
-  document.getElementById("tbl-sets").innerHTML = DATA.clusters
-    .map((c) => {
-      const kws = DATA.keywords.filter((k) => k.c === c.id);
-      const st = evalSetStats(kws, DATE_A, DATE_B);
+  const setRows = DATA.clusters.map((c) => ({ c, st: evalSetStats(DATA.keywords.filter((k) => k.c === c.id), DATE_A, DATE_B) }));
+  sortByCol("sets", setRows, {
+    name: (r) => setLabel(r.c), latest: (r) => r.c.latest || "", kw: (r) => r.c.kw_count, avg: (r) => r.st.avgB,
+    t3: (r) => r.st.t3B, t10: (r) => r.st.t10B, out: (r) => r.st.outB, up: (r) => r.st.up - r.st.down,
+    vol: (r) => r.st.volIndex, wrong: (r) => r.st.wrong,
+  });
+  document.getElementById("tbl-sets").innerHTML = setRows
+    .map(({ c, st }) => {
       const avgD = st.avgA != null && st.avgB != null ? +(st.avgB - st.avgA).toFixed(2) : null;
       const dT3 = st.t3B - st.t3A;
       const dT10 = st.t10B - st.t10A;
@@ -843,6 +858,7 @@ function renderSetsTable() {
       </tr>`;
     })
     .join("");
+  paintSortHeads();
 }
 
 let MOVERS = { losers: [], gainers: [] };
@@ -880,7 +896,11 @@ function renderMoverList(which) {
   const clMap = Object.fromEntries(DATA.clusters.map((c) => [c.id, c.label]));
   const rTxt = (v) => (v > depth ? `>${depth}` : v);
   const isLoser = which === "losers";
-  const arr = MOVERS[which];
+  const arr = MOVERS[which].slice(); // giữ thứ tự gốc (volume cao nhất) khi chưa chọn cột
+  sortByCol(which, arr, {
+    kw: (x) => x.k.k, set: (x) => clMap[x.k.c] || x.k.c, v: (x) => x.k.v ?? null,
+    b: (x) => Math.min(x.b, depth + 1), d: (x) => Math.abs(x.delta),
+  });
   const maxP = Math.max(1, Math.ceil(arr.length / MOVER_SIZE));
   const p = Math.min(MOVER_PAGE[which], maxP);
   const start = (p - 1) * MOVER_SIZE;
@@ -904,6 +924,7 @@ function renderMoverList(which) {
       ? `<div>${start + 1}–${Math.min(start + MOVER_SIZE, arr.length)} / ${arr.length}</div>
          <div style="display:flex;gap:6px">${Array.from({ length: maxP }, (_, i) => `<button class="btn btn-sm ${i + 1 === p ? "btn-primary" : "btn-surface"}" onclick="MOVER_PAGE.${which}=${i + 1};renderMoverList('${which}')">${i + 1}</button>`).join("")}</div>`
       : "";
+  paintSortHeads();
 }
 
 function setChip(c) {
@@ -916,6 +937,64 @@ function setChip(c) {
 function resetPageAndRenderTable() {
   PAGE = 1;
   renderKwTable();
+}
+
+// ---------- Sắp xếp theo đầu cột ----------
+// <th data-sort="bảng:cột">: bấm lần 1 cao → thấp (cột chữ: A → Z), bấm lại đảo chiều. Ô trống luôn nằm cuối.
+// Dropdown «Sắp xếp» vẫn dùng được: chọn dropdown thì bỏ sort đầu cột của bảng đó.
+const COL_SORT = {}; // bảng -> { key, dir: "desc" | "asc" }
+const SORT_RERENDER = {
+  ind: () => { IND_PAGE = 1; renderIndTable(); },
+  kw: () => resetPageAndRenderTable(),
+  sets: () => renderSetsTable(),
+  dist: () => renderDistChart(ACTIVE_SET === "all" ? DATA.keywords : DATA.keywords.filter((k) => k.c === ACTIVE_SET)),
+  losers: () => { MOVER_PAGE.losers = 1; renderMoverList("losers"); },
+  gainers: () => { MOVER_PAGE.gainers = 1; renderMoverList("gainers"); },
+};
+const SORT_SELECT = { ind: "ind-sort", kw: "f-sort" };
+
+// Sắp `rows` theo cột đang chọn của bảng `tbl`; trả false nếu bảng chưa chọn cột (để dùng sort mặc định / dropdown)
+function sortByCol(tbl, rows, getters) {
+  const s = COL_SORT[tbl];
+  const g = s && getters[s.key];
+  if (!g) return false;
+  const m = s.dir === "asc" ? 1 : -1;
+  rows.sort((x, y) => {
+    const a = g(x), b = g(y);
+    if (a == null || a === "") return b == null || b === "" ? 0 : 1;
+    if (b == null || b === "") return -1;
+    return (typeof a === "string" ? a.localeCompare(b, "vi") : a - b) * m;
+  });
+  return true;
+}
+
+document.addEventListener("click", (e) => {
+  const th = e.target.closest("th[data-sort]");
+  if (!th) return;
+  const [tbl, key] = th.dataset.sort.split(":");
+  const cur = COL_SORT[tbl];
+  const first = th.hasAttribute("data-text") ? "asc" : "desc";
+  COL_SORT[tbl] = { key, dir: cur && cur.key === key ? (cur.dir === "desc" ? "asc" : "desc") : first };
+  if (SORT_SELECT[tbl]) document.getElementById(SORT_SELECT[tbl]).value = "col";
+  SORT_RERENDER[tbl]();
+});
+
+// Mũi tên trên đầu cột: ↕ xám mờ khi chưa chọn, ▼ / ▲ màu xanh ở cột đang sắp
+function paintSortHeads() {
+  document.querySelectorAll("th[data-sort]").forEach((th) => {
+    const [tbl, key] = th.dataset.sort.split(":");
+    const s = COL_SORT[tbl];
+    const on = s && s.key === key;
+    let ic = th.querySelector(":scope > .sort-ic");
+    if (!ic) {
+      ic = document.createElement("span");
+      ic.className = "sort-ic";
+      th.appendChild(ic);
+      th.title = th.title ? th.title + " · Bấm để sắp xếp" : "Bấm để sắp xếp";
+    }
+    ic.textContent = on ? (s.dir === "desc" ? "▼" : "▲") : "↕";
+    th.classList.toggle("sort-on", !!on);
+  });
 }
 
 function miniSparkline(kw) {
@@ -996,7 +1075,17 @@ function renderKwTable() {
       return true;
     });
 
-  if (sort === "vol") CURRENT_ROWS.sort((x, y) => (y.k.v || 0) - (x.k.v || 0));
+  const rk = (v) => (v == null ? null : Math.min(v, depth + 1)); // >50 tính là 51 khi sắp
+  if (sortByCol("kw", CURRENT_ROWS, {
+    kw: (x) => x.k.k, set: (x) => clMap[x.k.c] || x.k.c, ind: (x) => (x.k.n || []).join(", "), v: (x) => x.k.v ?? null,
+    best: (x) => (x.best ? x.best.pos : null),
+    d0: (x) => (KW_COLS[0] == null ? null : rk(rankAt(x.k, KW_COLS[0], false))),
+    d1: (x) => (KW_COLS[1] == null ? null : rk(rankAt(x.k, KW_COLS[1], false))),
+    d2: (x) => (KW_COLS[2] == null ? null : rk(rankAt(x.k, KW_COLS[2], false))),
+    delta: (x) => x.delta, c0: (x) => rk(x.cps[0]), c1: (x) => rk(x.cps[1]), c2: (x) => rk(x.cps[2]),
+    url: (x) => x.k.ur || x.k.ut || "",
+  }));
+  else if (sort === "vol" || sort === "col") CURRENT_ROWS.sort((x, y) => (y.k.v || 0) - (x.k.v || 0));
   else if (sort === "drop") CURRENT_ROWS.sort((x, y) => (y.delta ?? -999) - (x.delta ?? -999));
   else if (sort === "gain") CURRENT_ROWS.sort((x, y) => (x.delta ?? 999) - (y.delta ?? 999));
   else if (sort === "rank") CURRENT_ROWS.sort((x, y) => (x.b ?? 999) - (y.b ?? 999));
@@ -1054,6 +1143,7 @@ function renderKwTable() {
       <span>Trang ${PAGE} / ${maxP}</span>
       <button class="btn btn-surface btn-sm" ${PAGE >= maxP ? "disabled" : ""} onclick="PAGE++;renderKwTable()">Sau →</button>
     </div>`;
+  paintSortHeads();
 }
 
 function openDrawer(idx) {

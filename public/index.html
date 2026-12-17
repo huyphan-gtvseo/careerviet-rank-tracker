@@ -88,8 +88,9 @@
           <button class="chip" data-ichip="f14" onclick="setIndChip('f14')">14 ngành ưu tiên</button>
         </div>
         <input id="ind-q" class="input" type="text" placeholder="🔍 Tìm ngành nghề..." oninput="IND_PAGE=1;renderIndTable()" />
-        <select id="ind-sort" class="select" onchange="IND_PAGE=1;renderIndTable()">
-          <option value="vol">Sắp xếp: Total volume cao nhất</option>
+        <select id="ind-sort" class="select" onchange="delete COL_SORT.ind;IND_PAGE=1;renderIndTable()">
+          <option value="col" hidden>Sắp xếp: theo cột đang chọn</option>
+          <option value="vol" selected>Sắp xếp: Total volume cao nhất</option>
           <option value="t3_desc">Sắp xếp: Tỉ trọng Top 3 cao nhất</option>
           <option value="t3_asc">Sắp xếp: Tỉ trọng Top 3 thấp nhất</option>
           <option value="gap_topcv">Sắp xếp: Thua TopCV nhiều nhất</option>
@@ -102,15 +103,15 @@
           <thead>
             <tr>
               <th class="num">#</th>
-              <th>Ngành nghề</th>
-              <th class="f14-col">14 ngành ưu tiên</th>
-              <th class="num">Total volume</th>
-              <th class="num">Số KW</th>
-              <th class="num">KW Top 3</th>
-              <th class="num"><i class="ldot" style="background:#1d4ed8;display:inline-block;margin-right:5px"></i>Tỉ trọng Top 3</th>
-              <th class="num"><i class="ldot" style="background:#16a34a;display:inline-block;margin-right:5px"></i>TopCV</th>
-              <th class="num"><i class="ldot" style="background:#7c3aed;display:inline-block;margin-right:5px"></i>VNW</th>
-              <th class="num"><i class="ldot" style="background:#ea580c;display:inline-block;margin-right:5px"></i>VL24h</th>
+              <th data-sort="ind:name" data-text>Ngành nghề</th>
+              <th class="f14-col" data-sort="ind:f14">14 ngành ưu tiên</th>
+              <th class="num" data-sort="ind:vol">Total volume</th>
+              <th class="num" data-sort="ind:kw">Số KW</th>
+              <th class="num" data-sort="ind:t3n">KW Top 3</th>
+              <th class="num" data-sort="ind:t3"><i class="ldot" style="background:#1d4ed8;display:inline-block;margin-right:5px"></i>Tỉ trọng Top 3</th>
+              <th class="num" data-sort="ind:c0"><i class="ldot" style="background:#16a34a;display:inline-block;margin-right:5px"></i>TopCV</th>
+              <th class="num" data-sort="ind:c1"><i class="ldot" style="background:#7c3aed;display:inline-block;margin-right:5px"></i>VNW</th>
+              <th class="num" data-sort="ind:c2"><i class="ldot" style="background:#ea580c;display:inline-block;margin-right:5px"></i>VL24h</th>
             </tr>
           </thead>
           <tbody id="tbl-ind"></tbody>
@@ -186,16 +187,16 @@
         <table>
           <thead>
             <tr>
-              <th>Bộ Keywords (SpySERP)</th>
-              <th>Mốc mới nhất</th>
-              <th class="num">Số KW</th>
-              <th class="num">Avg Pos (A → B)</th>
-              <th class="num">Top 3 (Δ)</th>
-              <th class="num">Top 10 (Δ)</th>
-              <th class="num">&gt;50 (Δ)</th>
-              <th class="num">↑ Tăng / ↓ Giảm</th>
-              <th class="num">Volatility</th>
-              <th class="num">Sai URL</th>
+              <th data-sort="sets:name" data-text>Bộ Keywords (SpySERP)</th>
+              <th data-sort="sets:latest" data-text>Mốc mới nhất</th>
+              <th class="num" data-sort="sets:kw">Số KW</th>
+              <th class="num" data-sort="sets:avg">Avg Pos (A → B)</th>
+              <th class="num" data-sort="sets:t3">Top 3 (Δ)</th>
+              <th class="num" data-sort="sets:t10">Top 10 (Δ)</th>
+              <th class="num" data-sort="sets:out">&gt;50 (Δ)</th>
+              <th class="num" data-sort="sets:up">↑ Tăng / ↓ Giảm</th>
+              <th class="num" data-sort="sets:vol">Volatility</th>
+              <th class="num" data-sort="sets:wrong">Sai URL</th>
               <th>Lịch quét</th>
             </tr>
           </thead>
@@ -214,7 +215,7 @@
         </div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th class="num">#</th><th>Từ khóa</th><th>Bộ</th><th class="num">Vol</th><th class="num">A → B</th><th class="num">Δ</th></tr></thead>
+            <thead><tr><th class="num">#</th><th data-sort="losers:kw" data-text>Từ khóa</th><th data-sort="losers:set" data-text>Bộ</th><th class="num" data-sort="losers:v">Vol</th><th class="num" data-sort="losers:b">A → B</th><th class="num" data-sort="losers:d">Δ</th></tr></thead>
             <tbody id="tbl-losers"></tbody>
           </table>
         </div>
@@ -229,7 +230,7 @@
         </div>
         <div class="table-wrap">
           <table>
-            <thead><tr><th class="num">#</th><th>Từ khóa</th><th>Bộ</th><th class="num">Vol</th><th class="num">A → B</th><th class="num">Δ</th></tr></thead>
+            <thead><tr><th class="num">#</th><th data-sort="gainers:kw" data-text>Từ khóa</th><th data-sort="gainers:set" data-text>Bộ</th><th class="num" data-sort="gainers:v">Vol</th><th class="num" data-sort="gainers:b">A → B</th><th class="num" data-sort="gainers:d">Δ</th></tr></thead>
             <tbody id="tbl-gainers"></tbody>
           </table>
         </div>
@@ -259,8 +260,9 @@
           <button class="chip" data-chip="comp_ahead" onclick="setChip('comp_ahead')">Đối thủ xếp trên CRV</button>
           <button class="chip" data-chip="crv_lead" onclick="setChip('crv_lead')">CRV dẫn đầu</button>
         </div>
-        <select id="f-sort" class="select" onchange="resetPageAndRenderTable()">
-          <option value="vol">Sắp xếp: Volume cao nhất</option>
+        <select id="f-sort" class="select" onchange="delete COL_SORT.kw;resetPageAndRenderTable()">
+          <option value="col" hidden>Sắp xếp: theo cột đang chọn</option>
+          <option value="vol" selected>Sắp xếp: Volume cao nhất</option>
           <option value="drop">Sắp xếp: Tụt mạnh nhất</option>
           <option value="gain">Sắp xếp: Tăng mạnh nhất</option>
           <option value="rank">Sắp xếp: Thứ hạng cao nhất</option>
@@ -273,20 +275,20 @@
         <table>
           <thead>
             <tr>
-              <th>Từ khóa</th>
-              <th>Bộ</th>
-              <th>Ngành</th>
-              <th class="num">Volume</th>
-              <th class="num" title="Vị trí tốt nhất CRV từng đạt trong các lượt quét SpySERP (từ 16/09/2026)">Best Pos</th>
-              <th class="num" id="th-d0">—</th>
-              <th class="num" id="th-d1">—</th>
-              <th class="num" id="th-d2">—</th>
-              <th class="num" id="th-delta">Δ</th>
+              <th data-sort="kw:kw" data-text>Từ khóa</th>
+              <th data-sort="kw:set" data-text>Bộ</th>
+              <th data-sort="kw:ind" data-text>Ngành</th>
+              <th class="num" data-sort="kw:v">Volume</th>
+              <th class="num" data-sort="kw:best" title="Vị trí tốt nhất CRV từng đạt trong các lượt quét SpySERP (từ 16/09/2026)">Best Pos</th>
+              <th class="num" data-sort="kw:d0"><span id="th-d0">—</span></th>
+              <th class="num" data-sort="kw:d1"><span id="th-d1">—</span></th>
+              <th class="num" data-sort="kw:d2"><span id="th-d2">—</span></th>
+              <th class="num" data-sort="kw:delta"><span id="th-delta">Δ</span></th>
               <th>Biến động (Sparkline)</th>
-              <th class="num">TopCV</th>
-              <th class="num">VNW</th>
-              <th class="num">VL24h</th>
-              <th>URL đang xếp</th>
+              <th class="num" data-sort="kw:c0">TopCV</th>
+              <th class="num" data-sort="kw:c1">VNW</th>
+              <th class="num" data-sort="kw:c2">VL24h</th>
+              <th data-sort="kw:url" data-text>URL đang xếp</th>
             </tr>
           </thead>
           <tbody id="tbl-kws"></tbody>
