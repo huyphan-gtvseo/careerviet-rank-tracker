@@ -409,3 +409,9 @@ th[data-sort]:hover { color: var(--text); }
 th[data-sort]:hover .sort-ic { opacity: 0.85; }
 th.sort-on { color: var(--accent); }
 th.sort-on .sort-ic { color: var(--accent); opacity: 1; }
+
+/* Ô KPI đầu: Tổng keyword + Tổng volume chia đôi, 2 số cùng cỡ */
+.kpi-split { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: 8px; }
+.kpi-split > div + div { border-left: 1px solid var(--border); padding-left: 9px; }
+.kpi-split .kpi-lbl { white-space: nowrap; letter-spacing: 0.2px; }
+.kpi-split .kpi-val { font-size: 21px; }

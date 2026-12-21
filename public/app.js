@@ -422,9 +422,15 @@ function renderAll() {
   const t3Net = st.t3B - st.t3A;
 
   document.getElementById("kpi-strip").innerHTML = `
-    <div class="kpi">
-      <div class="kpi-lbl">Tổng keyword</div>
-      <div class="kpi-val">${fmt(st.n)}</div>
+    <div class="kpi kpi-split">
+      <div>
+        <div class="kpi-lbl">Tổng keyword</div>
+        <div class="kpi-val">${fmt(st.n)}</div>
+      </div>
+      <div>
+        <div class="kpi-lbl" title="Cộng Search volume của các keyword đang xem (keyword chưa có volume tính 0)">Tổng volume</div>
+        <div class="kpi-val">${fmt(kws.reduce((s, k) => s + (k.v || 0), 0))}</div>
+      </div>
     </div>
     <div class="kpi">
       <div class="kpi-lbl">Top 3 / Tổng keyword (${dB})</div>
